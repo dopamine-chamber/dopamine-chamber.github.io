@@ -134,7 +134,6 @@ Finally, we set the acceleration of the system to zero, which is in contrast wit
 In reality, in fact, the vertical is not a system defined by two equal and opposite forces, but by one force that varies according to the system's configuration in the gravitational field, and the other that must sense, interpret, and respond to these variations in a process that will take a certain amount of time.
 
 Handstands  aren't just about mechanics: it's a matter of timing, too.
----
 
 This post is part of *[the rigid body hypothesis](/series/).
 [Next: a more accurate handstand balance model →](https://www.slowconvergence.com/2026/10/20/straight-two-arm-handstand-model.html)* 
