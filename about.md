@@ -3,6 +3,7 @@ layout: page
 title: About
 permalink: /about/
 description: "About Slow Convergence: a handstand practitioner's project where personal experience meets science communication."
+published: false
 ---
 
 <style>
