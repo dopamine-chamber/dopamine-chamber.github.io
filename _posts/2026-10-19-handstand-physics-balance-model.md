@@ -88,7 +88,7 @@ Newton's second  law expressed in rotational form is by definition the product o
 \sum M_{O} = I_{O}\,\alpha
 $$
 
-When we hold a handstand, we want no accelerations, meaning that the wrists must produce a torque that counteract the effect of gravity.
+When we hold a handstand, we want no accelerations, meaning that the wrists must produce a torque that counteract the effect of gravity:
 
 $$
 mgh \sin\theta+\tau = 0 \Rightarrow mgh \sin\theta = - \tau 
