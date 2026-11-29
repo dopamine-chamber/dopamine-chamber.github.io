@@ -173,8 +173,6 @@ Every movement begins as a hallucination, a guess about the world. The nervous s
 </div>
 <p><a href="{{ '/blog/series/' | relative_url }}">See the whole series</a></p>
 
-  <p><em>It’s also a quiet Sisyphus. No handstand is final: it always ends. Camus asks us to imagine Sisyphus happy. But Sisyphus is condemned to his rock, while we choose our handstands, and that may be the whole point. Anyone who practices knows the value lies not in the arrival but in the repeated attempt.</em></p>
-
   <!-- Who writes this -->
   <h2>Who writes this</h2>
   <p>Biomedical engineer, independent writer and circus amateur, exploring movement as a meeting place between science, art and philosophy. At its core, this project is not about the clinical physics of handstands. It’s a window into how complex human systems mobilize and dialectically negotiate their physical, emotional and intellectual dimensions to learn, adapt and remain stable in changing environments. There are no answers here, only questions to navigate, and each one opens onto another in a never-ending why. <em><a href="{{ '/about/' | relative_url }}">More about the project</a>.</em></p>
