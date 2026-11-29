@@ -206,5 +206,3 @@ Every movement begins as a hallucination, a guess about the world. The nervous s
       <a href="https://fontainesdc.bandcamp.com/album/dopamine-chamber">Dopamine Chamber by Fontaines D.C.</a>
     </iframe>
   </div>
-
-</div>
