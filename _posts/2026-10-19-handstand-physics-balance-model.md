@@ -36,7 +36,7 @@ I tend to be an anxious person, and when irrational fears creep into my mind, I 
 
 The same applies to finding motivation in others' experiences. Finding reassurance in one thing or another depends on how a person is wired. 
 
-In both cases, in handstands, time is a decisive variable in reaching one's goal.
+In both cases, in handstands, time spent practicing is a decisive variable in reaching one's goal.
 
 For this reason, it's important to go across this journey with the right amount of self-denial.
 And a bit of rage.
