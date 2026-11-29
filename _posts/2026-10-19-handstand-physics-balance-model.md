@@ -74,13 +74,13 @@ We can also admit that a strict handstand (a two-hand handstand with legs togeth
 
 If the centre of mass were directly above the center of the hands, the hands would have to produce an upward, vertical push equal and opposite to the downward force produced by gravity on the center of mass. 
 
-In reality, the position of the center of mass is subject to physiological swings, and gravity will produce a turning effect (a torque) about the wrists (the pivoting point):
+In reality, the position of the center of mass is subject to physiological swings, and gravity will produce a turning effect (a torque) about the wrists (the pivoting point)
 
 $$
 mgh \sin\theta
 $$
 
-being \theta the tilt angle.
+being $$\theta$$ the tilt angle.
 
 Newton's second  law expressed in rotational form is by definition the product of the moment of inertia of the body and the angular acceleration of the system, $$\sum M_{O} = I_{O}\,\alpha$$
 
