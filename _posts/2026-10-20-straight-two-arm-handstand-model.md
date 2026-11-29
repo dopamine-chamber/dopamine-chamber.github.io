@@ -8,7 +8,6 @@ image:
   alt: "Single rigid-body model of a handstand, seen from the sagittal plane"
 description: "The physics behind handstands: use a simplified handstand balance model to start understanding why handstands are intrinsically unstable."
 tags: [handstand, biomechanics, inverted pendulum, movement, human movement, model, handstand balance model]
-author: Benedetta Giglio
 date: 2026-10-20
 last_modified_at: 2026-11-01
 series_order: 2
