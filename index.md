@@ -175,7 +175,7 @@ Every movement begins as a hallucination, a guess about the world. The nervous s
 
   <!-- Who writes this -->
   <h2>Who writes this</h2>
-  <p>Biomedical engineer, independent writer and circus amateur, exploring movement as a meeting place between science, art and philosophy. The aim of this project is to give a voice to my questioning on how complex human systems dialectically organize their physical, emotional and intellectual dimensions to learn and adapt in unusual environments. There are no answers here, just a never-ending 'why'. <em><a href="{{ '/about/' | relative_url }}">More about the project</a>.</em></p>
+  <p>Biomedical engineer, independent writer and circus amateur, exploring movement as a meeting place between science, art and philosophy. The aim of this project is to give a voice to my questioning on how complex human systems dialectically organize their physical, emotional and intellectual dimensions to learn and adapt in unusual environments. There are no answers here, just a never-ending 'why'.
 
   <!-- Latest posts -->
   <h2>Latest posts</h2>
