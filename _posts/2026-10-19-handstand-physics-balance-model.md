@@ -141,7 +141,7 @@ In reality, in fact, the vertical is not a system defined by two equal and oppos
 
 Handstands  aren't just about mechanics: it's a matter of timing, too.
 
-This post is part of *[the rigid body hypothesis](/series/).
+This post is part of *[the rigid body hypothesis](https://www.slowconvergence.com/blog/series/).
 [Next: a more accurate handstand balance model →](https://www.slowconvergence.com/2026/10/20/straight-two-arm-handstand-model.html)* 
 
 #### Sources and references
