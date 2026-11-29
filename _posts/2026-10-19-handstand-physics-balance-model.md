@@ -94,13 +94,15 @@ $$
 mgh \sin\theta+\tau = 0 \Rightarrow mgh \sin\theta = - \tau 
 $$
 
-The point is not to define that this torque from wrists exist, but to understand how it's built.
-
-This is what moves us from a purely explanatory level to the actual experience of how you work with your hands, and on your hands and it makes the work more captivating.
+The point is not to define that this torque from wrists exist, but to understand how it's built and make it possible to balance on hands.
 
 In a first mainstream simplification, we say that when we're falling toward our back, we press with our fingers to generate a force opposite to the fall, and when we're falling toward our stomach, we press with our palms for the same goal. How hard, for how long, and with which exact spot on the hand are all the questions that essentially describe the art of handbalancing.
 
-This is the deeply experiential, not spelled out part, and complexity is part of the game. Actually, being upside down is not what we evolved for, but I'm fascinated by its ability to reorganize and adapt, even when faced with such an unusual, functionally useless, mentally draining and frustrating task.
+This is what moves us from a purely explanatory level to the actual experience of how you work with your hands, and on your hands and it makes the work more captivating.
+
+This is the deeply experiential, not spelled out part, and complexity is part of the game.
+
+Actually, being upside down is not what we evolved for, and I'm fascinated by its ability to reorganize and adapt, even when faced with such an unusual, functionally useless, mentally draining and frustrating task.
 
 ## Understanding models 
 
