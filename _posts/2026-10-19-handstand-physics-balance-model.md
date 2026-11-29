@@ -26,7 +26,7 @@ So it’s perhaps understandable that, to shrink that distance, I wanted to gras
 Yet, what people generally say about handstands sound similar to what my Physics I professor said on the first day of the course:
 *"Sorry if this first lecture may sound complicated. Physics has no beginner level."*
 
-Maybe that was the point of contact. Maybe subconsciously, the mental association pushed me to adopt the same lens for both things.
+Maybe that was the point of contact that, subconsciously, pushed me to adopt the same lens for both things.
 
 Therefore, the aim of this blog is neither to provide a method for practicing handstands nor to teach how to perform them. What follows is a diary of the conceptual rabbit hole I have been exploring during the journey.
 
