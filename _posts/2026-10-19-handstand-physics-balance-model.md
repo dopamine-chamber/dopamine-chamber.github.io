@@ -70,7 +70,7 @@ We can also admit that a strict handstand (a two-hand handstand with legs togeth
 
 * the concept of centre of mass ($$CoM$$): the point where the whole mass of a body can be considered concentrated, and which moves like a single particle subject to the total external force.
 
-* the Newton’s second law $$\sum \mathbf{F} = m\mathbf{a}_{CoM}$$
+* the Newton’s second law, $$\sum \mathbf{F} = m\mathbf{a}_{CoM}$$, which states that a body experiences a force equal to the product of its mass and the acceleration due to gravity.
 
 If the centre of mass were directly above the center of the hands, the hands would have to produce an upward, vertical push equal and opposite to the downward force produced by gravity on the center of mass. 
 
