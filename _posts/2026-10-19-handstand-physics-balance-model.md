@@ -6,40 +6,40 @@ image:
   width: 1200
   height: 630
   alt: "Single rigid-body model of a handstand, seen from the sagittal plane"
-description: "Handstands are far from stationary. A first physical model of handstand balance, and why holding one is so hard."
-tags: [handstand, biomechanics, inverted pendulum, movement, handbalancing, balance, human movement, model]
-author: Benedetta Giglio
+description: "A first physical model of handstand balance"
+tags: [handstand, biomechanics, movement, balance, movement, models]
 date: 2026-10-19
 last_modified_at: 2026-11-01
 series_order: 1
 ---
 
-There is a simple physical truth behind the ability to hold a handstand: the constant, *inevitable* pull of gravity. In fact, beneath the apparent absence of motion, a vibrant orchestra of variables contribute to the balance. To attempt to barely understand them and how they play their role in the symphony, we need a model that captures the real situation. This will be the research that, starting from there, will take place here.
+Just like everything else on Earth, handstands are bound by gravity, and being upside down makes it way more annoying.
 
-*A friendly disclaimer: I am not a professional hand balancer, and the aim of this project is neither to provide a method for practicing handstands nor to teach how to perform them. Its purpose is to observe the phenomenon and describe the underlying principles that make it possible. What follows is a summary of the conceptual rabbit hole I have been exploring so far.*
+In my early years, my approach to the practice was very mechanical: I wanted to understand handstands as if they were a physics problem to solve - a problem of finding the right configuration within the gravitational field.
 
-## Is the handstand a dilemma?
+It won’t come as a surprise to say that understanding the physics behind a handstand wasn’t much help in understanding how to actually learn it. Maybe, since I couldn’t rely on experience, I wanted to make sense of it intellectually first.
 
-For a long time, my engineering background led me to think of handbalancing as a problem of mechanical equilibrium. And for years, practicing handstands felt remarkably similar to solving a physics problem. 
+In a discipline like handstands, the reality check with your body is almost immediate: if you’ve never practiced them, the initial gap between where you are and your goal is huge, and closing that gap usually takes a very long time.
 
-*Which muscles should I recruit for a given task? (Which variables compose this system?)*<br>
-*Which is the most important? (Which is the key variable?)*<br>
-*How can I engage the strongest and most natural kinetic chain without introducing compensations? (Which method is the most effective?)*
+So it’s perhaps understandable that, to shrink that distance, I wanted to grasp it on a different level.
 
-And yet, what people generally say about handstands sound similar to what my Physics I professor said on the first day of the course:
+Yet, what people generally say about handstands sound similar to what my Physics I professor said on the first day of the course:
 *"Sorry if this first lecture may sound complicated. Physics has no beginner level."*
 
-Talking of handstands, it's undeniable that **the human body is not designed to balance itself on hands**, nor for holding handstands for that long. Being upside down is not exactly what we evolved for. Anyway, I'm still fascinated by its **ability to reorganize and adapt**, even when faced with such an *unusual, functionally useless, mentally draining and frustrating task*. 
+Maybe that was the point of contact. Maybe subconsciously, the mental association pushed me to adopt the same lens for both things.
 
-But it's important to go across this journey with the right amount of self-denial.
+Therefore, the aim of this blog is neither to provide a method for practicing handstands nor to teach how to perform them. What follows is a diary of the conceptual rabbit hole I have been exploring during the journey.
+
+Sure, observing the phenomenon and describing the underlying principles that make it possible can be somewhat reassuring. Although my mind doesn't love them, formulas help a lot to support and clarify what often exists only in our mind as a confused cloud.
+
+I tend to be an anxious person, and when irrational fears creep into my mind, I like to keep them in check by using numbers to anchor myself in reality. Almost always, I find that the anxiety was only in my head, not in the facts. 
+
+The same applies to finding motivation in others' experiences. Finding reassurance in one thing or another depends on how a person is wired. 
+
+In both cases, in handstands, time is a decisive variable in reaching one's goal.
+
+For this reason, it's important to go across this journey with the right amount of self-denial.
 And a bit of rage.
-
-## Understanding models (understanding handstands?)
-
-To understand how these beautiful things (these that happen on hands) happen, we need a **model** that can be grasped on the cognitive level. Therefore, over the years, my all-consuming side project has been refining this model to make it fit the handstand dilemma, and ultimately to find the perfect solution to the system. <br>
-*And practicing handstands, of course*. 
-
-*Editorial note: in this blog there will be a fair amount of maths. Although they're very elegant, my mind doesn't love formulas. But they help a lot to support and clarify what often exists only in our mind as a confused cloud. Maths can also be remarkably relaxing at times. I tend to be an anxious person, and when irrational fears creep into my mind, I like to keep them in check by using numbers to anchor myself in reality. Almost always, I find that the anxiety was only in my head, not in the facts. If something doesn't make sense, check the toolbox and look up the relevant definition.*
 
 ---
 
@@ -48,23 +48,13 @@ To understand how these beautiful things (these that happen on hands) happen, we
 
 * **Rigid body**: an idealisation in which the distance between any two points of the body stays constant: the body does not deform and can only translate and rotate. In biomechanics, the human body is often represented as a rigid-body model.
 
-* **Angular velocity** (ω): how fast the tilt angle changes over time [rad/s]. It is the time derivative of θ.
-
 * **Angular acceleration** (α): how fast the angular velocity changes over time [rad/s²].
 
 * **Centre of mass** (CoM): the point where the whole mass of a body can be considered concentrated, and which moves like a single particle subject to the total external force.
 
-* **Lever arm**: the perpendicular distance between the line of action of a force and the axis of rotation [m].
-
 * **Pivot**: the fixed point about which the body rotates. In the model it is the wrists.
 
-* **Amplitude** (θ₀): the maximum angle reached during the oscillation.
-
-* **Angular frequency** (ω₀): how fast the oscillation cycles [rad/s]. It is related to the period by T = 2π/ω₀.
-
-* **Period** (T): the time taken for one complete oscillation [s].
-
-* **Moment of inertia** (I₀): a measure of a body's resistance to changes in its rotation, here about the pivot (the wrists) [kg·m²].
+* **Moment of inertia** (I₀): a measure of a body's resistance to changes in its rotation about a pivot [kg·m²].
 
 * **Control torque** (τ): torque generated by the muscles, equal to the force times its lever arm [N·m].
 
@@ -74,20 +64,60 @@ To understand how these beautiful things (these that happen on hands) happen, we
 
 ---
 
-Let's then use maths to prove that handstands can be held, and also why they are so difficult. And for the scope, we will give a *little* definition of what a model is.
+## A first model of handstand balance
 
-A model is a simplified formalization of a real phenomenon or problem, expressed in a language that can be analyzed and that retains only the relevant variables. The first step is therefore choosing the **level of abstraction**: we need to determine which variables are relevant. Then we have to represent them in a language that allows precise treatment (e.g. equations). On the other hand, models are valid *only within the domain they were built for*, and if reality departs from their assumptions, the model must be revised.
+We can also admit that a strict handstand (a two-hand handstand with legs together) has a fairly simple physical model built around:
 
-Therefore, if someone asked you: *“What is the best model for mathematically describing how to do a handstand?”*, the first answer would be: *“Which type of handstand?”*<br>
-And even before that: *what actually is a handstand?* 
+* the concept of centre of mass ($$CoM$$): the point where the whole mass of a body can be considered concentrated, and which moves like a single particle subject to the total external force.
 
-While we were able to give a clear, agreed-upon definition for the model, the same cannot be done for the handstand. Not only because there are many different handstand variations (even if this must be considered in the model, of course), but because it is hard to define the problem itself without relying on personal experience.
-*Handbalancing is deeply experiential, not spelled out. And complexity is part of the game.*
+* the Newton’s second law $$\sum \mathbf{F} = m\mathbf{a}_{CoM}$$
 
-Therefore, modelling something that is hard to describe in explicit terms is no walk in the park. 
-Regarding the level of abstraction, actually, I have trouble leaving out irrelevant aspects. I have a mind that tends to dwell on everything, analyzing it for so long that the rest of the world starts to flow past behind it while I end up *down the rabbit hole*, carrying along everything I found on the way. In short, for me, it calls for an in-depth study.
+If the centre of mass were directly above the center of the hands, the hands would have to produce an upward, vertical push equal and opposite to the downward force produced by gravity on the center of mass. 
 
-Anyway, from now on, trying to model the problem will happen on the three **anatomical planes** onto which **human movement** can be projected: the frontal (or coronal) plane, the transverse (or horizontal) plane, and the sagittal (or median) plane (Figure 1).
+In reality, the position of the center of mass is subject to physiological swings, and gravity will produce a turning effect (a torque) about the wrists (the pivoting point):
+
+$$
+mgh \sin\theta
+$$
+
+being \theta the tilt angle.
+
+Newton's second  law expressed in rotational form is by definition the product of the moment of inertia of the body and the angular acceleration of the system, $$\sum M_{O} = I_{O}\,\alpha$$
+
+When we hold a handstand, we want no accelerations, meaning that the wrists must produce a torque that counteract the effect of gravity.
+
+$$
+mgh \sin\theta+\tau = 0 \Rightarrow mgh \sin\theta = - \tau 
+$$
+
+The point is not to define that this torque from wrists exist, but to understand how it's built.
+
+This is what moves us from a purely explanatory level to the actual experience of how you work with your hands, and on your hands and it makes the work more captivating.
+
+In a first mainstream simplification, let's say that when we're falling toward our back, we press with our fingers to generate a force opposite to the fall, and when we're falling toward our stomach, we press with our palms for the same goal. How hard, for how long, and with which exact spot on the hand are all the questions that essentially describe the art of handbalancing.
+
+This is the deeply experiential, not spelled out. And complexity is part of the game. Actually, being upside down is not what we evolved for, but I'm fascinated by its ability to reorganize and adapt, even when faced with such an unusual, functionally useless, mentally draining and frustrating task.
+
+## Understanding models 
+
+What we just did above is describe a problem through a model - a simplified formalization of a real phenomenon, expressed in a language that can be analyzed and that retains only the relevant variables, and that works only under certain conditions. 
+
+Therefore, when we use a model, we also:
+
+* choose the level of abstraction: we need to determine which variables are relevant;
+
+* make assumptions: models are valid only within the domain they were built for - if reality departs from these assumptions, the model must be revised.
+
+For the model above, we have implicitly done these assumptions:
+
+* the handstand system is perfectly symmetrical, meaning the two arms pushing with the same force and in the same direction
+* the human body is a single rigid body, an idealisation in which the distance between any two points of the body stays constant
+* the problem is the two arm straight handstand 
+* the stationarity: acceleration is zero and the wrists torque is constant and perfectly equal and opposite to the gravity torque 
+
+In practice, we first assumed that the elbows, shoulders, pelvis, and knees are completely straight and still and don't influence the position of the centre of mass, meaning the athlet of the model is a very good athlet (you know if you know).
+
+Furthermore, we assumed looking at the handstand from the side view, which in anatomy and biomechanics is the sagittal plane (Figure 1).
 
 <figure>
   <img src="/assets/img/planes_of_human_movement.png"
@@ -95,47 +125,15 @@ Anyway, from now on, trying to model the problem will happen on the three **anat
   <figcaption>Figure 1. Anatomical body planes.</figcaption>
 </figure>
 
-*Armed with these colorful hopes*, we will analyse all the problems of the handstand and try to isolate them, study them one by one, and then combine them into a cocktail party that should be our handstand. We will use formulas, see with our own eyes the dependence on the parameters, and make some assumptions. And, as we know, answers will be valid only within the assumptions we chose. 
+Finally, we set the acceleration of the system to zero, which is in contrast with the center-of-mass movements we described. In reality, it is never truly zero, even when the movements are very subtle, and the difference between the torque generated by the wrists and that produced by gravity is what causes the oscillations and can lead to a fall.
 
-## A pinch of assumptions and a first model: the body is a stick
+In reality, in fact, the vertical is not a system defined by two equal and opposite forces, but by one force that varies according to the system's configuration in the gravitational field, and the other that must sense, interpret, and respond to these variations in a process that will take a certain amount of time.
 
-Let's start with a first extremely simplified model. First, we have to make our **boring but necessary assumptions**: don't worry, these are the most relevant and we will treat them as given in the next posts.
+Handstands  aren't just about mechanics: it's a matter of timing, too.
+---
 
-- First, we suppose that the handstand system is perfectly symmetrical, with two arms pushing with the same force and in the same direction.<br>
-- We assume zero inclination in the frontal plane, and consider only the inclination that occurs in the sagittal plane when we push with both fingers and palms to adjust the balance.<br>
-- We also assume that arms, shoulders, hips and legs work identically and do not generate twists. 
-- We initially treat the human body as a **single rigid body**, so that we can describe its motion through the position of its **centre of mass**.<br>
-- We see its motion from the sagittal plane, which divides the head (or brain) from the rest of the body into right and left sections (Figure 2):
-
-<figure>
-  <img src="{{ '/assets/img/single_segment_handstand_pendulum_model.png' | relative_url }}"
-       alt="Handstand modelled as a single rigid segment pivoting about the wrists, with the centre of mass marked">
-  <figcaption>Figure 2. The body modelled as a single element described by its center of mass.</figcaption>
-</figure>
-
-In this easy but not simple body configuration, the governing equation is Newton’s second law:
-
-$$
-\sum \mathbf{F} = m\mathbf{a}_{CM}
-$$
-
-When the centre of mass translates in the sagittal plane due to physiological handstand revocery swings, gravity will produce a moment about the wrists we can write this way: 
-
-$$
-\sum M_{O} = I_{O}\,\alpha = mgh+\tau
-$$
-
-where $$\tau$$ is the active control of the wrists. 
-When we hold a handstand, the net moment must be zero, meaning there are no accelerations and the moment generated by gravity is perfectly counteracted by the torque generated by the wrists:
-
-$$
-mgh+\tau = 0 \Rightarrow mgh = - \tau 
-$$
-
-In a real handstand, however, the body is never perfectly stationary and perpendicular to the floor. Small adjustments are performed at the hand level, which means the acceleration is not zero. In the next post, we will introduce dynamics and analyze the torques that keep the body (barely) upright.
-
-This post is part of *[the handstand balance model](/series/).
-[Next: a more accurate handstand balance model →](https://dopamine-chamber.github.io/2026/10/20/straight-two-arm-handstand-model.html)* 
+This post is part of *[the rigid body hypothesis](/series/).
+[Next: a more accurate handstand balance model →](https://www.slowconvergence.com/2026/10/20/straight-two-arm-handstand-model.html)* 
 
 #### Sources and references
 
