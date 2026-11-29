@@ -82,7 +82,11 @@ $$
 
 being $$\theta$$ the tilt angle.
 
-Newton's second  law expressed in rotational form is by definition the product of the moment of inertia of the body and the angular acceleration of the system, $$\sum M_{O} = I_{O}\,\alpha$$
+Newton's second  law expressed in rotational form is by definition the product of the moment of inertia of the body and the angular acceleration of the system
+
+ $$
+\sum M_{O} = I_{O}\,\alpha
+$$
 
 When we hold a handstand, we want no accelerations, meaning that the wrists must produce a torque that counteract the effect of gravity.
 
