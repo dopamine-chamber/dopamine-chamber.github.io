@@ -13,6 +13,8 @@ last_modified_at: 2026-11-01
 series_order: 1
 ---
 
+## Foreword
+
 Just like everything else on Earth, handstands are bound by gravity, and being upside down makes it way more annoying.
 
 In my early years, my approach to the practice was very mechanical: I wanted to understand handstands as if they were a physics problem to solve - a problem of finding the right configuration within the gravitational field.
@@ -41,6 +43,8 @@ In both cases, in handstands, time spent practicing is a decisive variable in re
 For this reason, it's important to go across this journey with the right amount of self-denial.
 And a bit of rage.
 
+## A first model of handstand balance
+
 ---
 
 <details markdown="1">
@@ -63,8 +67,6 @@ And a bit of rage.
 </details>
 
 ---
-
-## A first model of handstand balance
 
 We can also admit that a strict handstand (a two-hand handstand with legs together) has a fairly simple physical model built around:
 
