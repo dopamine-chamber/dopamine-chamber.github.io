@@ -3,6 +3,7 @@ layout: page
 title: Collaborations
 permalink: /collaborations/
 description: Science writer for professionals. Research to content, interview to article, newsletters, editorial plans, multimedia, ghostwriting and scientific copywriting, in English and Italian.
+published: false
 ---
 
 As a child, I lived on bread and the thesaurus. For more than ten years, before specialising in engineering, I wrote about everything. Turning abstract concepts into clear written text is what comes most naturally to me: I take research, data and expert knowledge and make it something specialists can trust and everyone else can follow, without flattening the science on the way.
