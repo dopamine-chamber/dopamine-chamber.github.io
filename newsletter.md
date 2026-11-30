@@ -59,10 +59,10 @@ description: "A newsletter from signals from noise is on its way: new posts on m
 
   <div class="liner">
     <p class="liner-kicker">Channel opening soon</p>
-    <p class="liner-lead">A newsletter on motor learning and the physics of balance is on its way.</p>
+    <p class="liner-lead">Subscribe to the newsletter</p>
   </div>
 
-  <p>New posts and the occasional note that doesn’t fit in an article, delivered straight to your inbox. Think of it as a low-bandwidth channel: the signal, without the noise, sent when there is something worth sending.</p>
+  <p>New posts and the occasional note that doesn’t fit in an article, delivered straight to your inbox. Sent when there is something worth sending.</p>
 
   <p class="payload-label">Payload</p>
   <ol class="payload">
@@ -70,7 +70,7 @@ description: "A newsletter from signals from noise is on its way: new posts on m
     <li>Side notes that don’t fit in an article <small>every now and then</small></li>
   </ol>
 
-  <p>Leave your email address and I’ll let you know when the channel opens.</p>
+  <p>Leave your email to join the channel.</p>
 
  <p style="text-align: center;">
     <a class="btn"
