@@ -142,7 +142,7 @@ The situation we want to reproduce, depicted below (Figure 3), introduces the th
 
    <img src="{{ '/assets/img/shm_top_view.gif' | relative_url }}"
        alt="Simple harmonic oscillator">
-  <figcaption>Figure 3. Kinematic and dynamic model of a straight-arm handstand represented as an inverted pendulum. Left: Diagram of the model where the wrists act as a pivot point, while the center of mass (CM) oscillates relative to the vertical equilibrium line in lateral view (top) and top view (bottom). Top right: Graph of simple harmonic motion showing the tilt angle as a function of time (which is a cosine function), with a period T = 2.0 s. Bottom right: Plot of angular velocity, which is the time derivative of the position function and it's magnitude reaches its maximum when the body crosses the vertical.</figcaption>
+  <figcaption>Figure 3. Warning: this handstand model is only possible with active wrists control. Top left: Single inverted pendulum oscillating about the vertical axis in the sagittal plane; lateral view of the motion of the centre of mass. Bottom left: top view of the motion of the centre of mass (what we would see from the handstand if we were able to see the projection of centre of mass motion). Top right: Graph of simple harmonic motion showing the tilt angle as a function of time (a cosine function), with a period T = 2.0 s. Bottom right: Plot of angular velocity, which is the time derivative of the position function; its magnitude reaches its maximum when the body crosses the vertical.</figcaption>
 </figure>
 
 ## If in doubt, be a pendulum
