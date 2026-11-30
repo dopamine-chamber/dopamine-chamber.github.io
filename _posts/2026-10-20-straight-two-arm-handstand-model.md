@@ -128,11 +128,13 @@ Long story short, gravity is against you, and the system you most resemble is un
 
 Therefore, in a hanging pendulum, harmonic motion (which is what we want our centre of mass to do around the vertical) is the natural behaviour of the system and needs no control, because gravity provides the restoring torque that brings it back to equilibrium. In an inverted pendulum, *gravity pushes us away from equilibrium*, so we have to *counteract it and recreate the harmonic oscillations ourselves*. 
 
-Luckily, in reality, you are not a hanging pendulum, nor a inverted one, and you can train your muscles to describe what type of motion you want (differently from mechanic pendulums, they learn). 
-
-With active wrist control, we can create behaviour that resembles simple harmonic motion. (Figure 3)
+Luckily, in reality, you are not a hanging pendulum, nor a inverted one, and you can train your muscles to describe what type of motion you want - differently from mechanic pendulums, they learn. 
 
 In other words, *nature will not produce restoring torques for you, but at least has provided you with the neuromotor control system which can learn how to generate them*.
+
+With active wrist control and solid training  resulting in a very good handstand — we can create small oscillations that model simple harmonic motion.
+
+The situation we want to reproduce, depicted below (Figure 3), introduces the theme of **control**, which will be the topic of the next post.
 
 <figure>
   <img src="{{ '/assets/img/handstand_shm.gif' | relative_url }}"
