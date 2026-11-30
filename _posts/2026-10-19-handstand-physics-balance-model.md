@@ -6,7 +6,7 @@ image:
   width: 1200
   height: 630
   alt: "Single rigid-body model of a handstand, seen from the sagittal plane"
-description: "A first physical model of handstand balance"
+description: "Just like everything else on Earth, handstands are bound by gravity, and being upside down makes it way more annoying. In biomechanics and balance dynamics studies, handstands are described by a very simple initial model."
 tags: [handstand, biomechanics, movement, balance, movement, models]
 date: 2026-10-19
 last_modified_at: 2026-11-01
