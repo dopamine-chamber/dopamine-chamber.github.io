@@ -2,7 +2,7 @@
 layout: page
 title: Newsletter
 permalink: /newsletter/
-description: "A newsletter from signals from noise is on its way: new posts on motor learning and the physics of balance, plus the occasional note. Join the list to hear when the channel opens."
+description: "A newsletter from signals from noise is on its way: new posts on motor learning and the physics of balance, plus the occasional note."
 ---
 
 <style>
