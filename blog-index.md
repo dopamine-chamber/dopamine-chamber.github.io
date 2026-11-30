@@ -23,7 +23,7 @@ All the signals collected from the noise of learning, perception and reality.
   <li>
     <span class="post-meta">{{ post.date | date: "%b %-d, %Y" }}</span>
     <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
-    {% if post.excerpt %}<p>{{ post.excerpt | strip_html | truncatewords: 40 }}</p>{% endif %}
+    {% if post.description %}<p>{{ post.description | strip_html | truncatewords: 40 }}</p>{% endif %}
   </li>
 {% endfor %}
 </ul>
