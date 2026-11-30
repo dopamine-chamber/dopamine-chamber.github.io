@@ -47,7 +47,7 @@ A body possesses gravitational potential energy when it is part of a gravitation
 
 We modeled it using an inverted pendulum, a system that would fall almost instantaneously without active control. Since in the handstand position the center of mass is at its highest point, the handstand is also the maximum of potential energy. In this configuration ($$\theta = 0$$), the body is like a ball on top of a hill - potential energy is an upside-down parabola. Any small displacement releases potential energy, which turns into kinetic energy (KE): the upright position is an unstable equilibrium (Figure 1).
 
-figure>
+<figure>
   <img src="/assets/img/fig_hilltop.gif" alt="Conservation of energy for the inverted pendulum with no control torque">
   <figcaption markdown="span">Figure 1. Single inverted pendulum with no control torque ($$\tau = 0$$). The upright position is a maximum of $$E_p$$, so the body falls away from it.</figcaption>
 </figure>
