@@ -7,7 +7,7 @@ permalink: /blog/
 description: Notes on biologial systems updating their models through experience, error and feedback.
 ---
 
-All the signals collected from the noise of learning, perception and reality.
+All the signals collected from the noise.
 
 <style>
   .post-list li h2 {
