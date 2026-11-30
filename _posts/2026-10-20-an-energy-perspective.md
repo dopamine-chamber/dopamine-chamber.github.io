@@ -58,7 +58,7 @@ Kinetic energy is the energy of motion: a body possesses kinetic energy when it 
 
 When a handstand begins to fall, gravity does work on the system. Gravitational potential energy is converted into rotational kinetic energy, causing the body to rotate. 
 
-## The fix: Introducing angular impulse 
+## The fix: the angular impulse 
 
 As rotational kinetic energy increases, the body acquires angular momentum, the physical quantity that describes an object's rotational state with respect to a pivot or an axis. It depends on body inertia: $$L = I \,\omega$$.
 
