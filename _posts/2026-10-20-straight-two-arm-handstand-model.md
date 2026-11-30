@@ -78,7 +78,7 @@ Note that a minus sign in front of a term does not mean that term is necessarily
 
 The sign is indeed just a convention: once the reference frame and sign convention are chosen, it is the body (along with its center of mass) that moves and changes within a fixed reference frame. When the system changes, the forces involved are always the same, but they produce different effects.
 
-If I initially consider a positive tilt angle when the body is leaning to the right, and take this to be the overbalance tilt (toward the back), gravity will produce a clockwise effect, and the wrists will have to counterbalance with a counterclockwise force.
+If we initially consider a positive tilt angle when the body is leaning to the right, and take this to be the overbalance tilt (toward the back), gravity will produce a clockwise effect, and the wrists will have to counterbalance with a counterclockwise force.
 
 When the tilt angle becomes negative relative to the reference frame and the body is tilting into underbalance (toward the belly), the gravitational contribution produces the opposite effect (it becomes counterclockwise), and as a result, the effect at the wrists becomes positive to counterbalance it.
 
