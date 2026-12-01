@@ -4,7 +4,7 @@ title: "Error is data: the damped oscillator"
 description: "How the wrists keep a handstand upright: a damped-oscillator model with PD control, stability conditions, energy analysis and the effect of delay."
 tags: [handstand, biomechanics, inverted pendulum, control theory]
 image: /assets/img/damped-inverted-pendulum.png
-date: 2026-10-25 12:00:00 +0200
+date: 2026-10-18
 series_order: 4
 ---
 
