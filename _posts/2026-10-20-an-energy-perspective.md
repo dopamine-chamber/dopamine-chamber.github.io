@@ -81,6 +81,31 @@ The body is like a ball on top of a hill: any small perturbation would make it r
   <figcaption markdown="span">Figure 1. Single inverted pendulum with no control torque ($$\tau = 0$$). The upright position is a maximum of $$E_p$$, so the body falls away from it.</figcaption>
 </figure>
 
+## Considerations on handstand instability 
+
+The stability of the configuration can be analyzed by considering the relationship between gravitational potential energy and gravitational torque. For a rotational system, the torque is equal to the negative derivative of the potential energy with respect to the angular coordinate:
+
+$$
+\tau = -\frac{dEP}{d\theta}.
+$$
+
+From the approximation $$
+EP \approx mgh\left(1-\frac{\theta^2}{2}\right),$$
+
+the derivative of the potential energy is $$
+\frac{dEP}{d\theta} = -mgh\,\theta,$$
+
+which is zero in handstand ($$\theta = 0$$) and has the opposite sign to $$\theta$$ for small perturbations. Consequently,
+
+$$
+\tau = -\frac{dEP}{d\theta} = mgh\,\theta,
+$$
+
+meaning that the gravitational torque has the same sign as the angular displacement and therefore tends to amplify, rather than oppose, deviations from equilibrium. 
+
+This indicates that the handstand position corresponds to a local maximum of gravitational potential energy and thus represents an unstable equilibrium. Even a small deviation from the vertical generates a torque that drives the system farther away from its equilibrium configuration. 
+
+
 ## Conservation of energy
 
 Potential energy is also stored energy that is completely recoverable. Any small displacement from balance position releases potential energy, which turns into rotational kinetic energy, causing the body to rotate.
@@ -106,28 +131,6 @@ This term quantifies the kinetic contribution arising from the rotational motion
 E = KE + PE$$.
 
 This energy transfer explains why the fall accelerates: the reduction in gravitational potential energy provides the energy required to increase the rotational motion of the system. Therefore, the farther the body moves from the handstand, the greater the conversion of potential energy into kinetic energy and the larger the resulting angular velocity. 
-
-## Considerations on handstand instability 
-
-The stability of the configuration can be analyzed by considering the relationship between gravitational potential energy and gravitational torque. For a rotational system, the torque is equal to the negative derivative of the potential energy with respect to the angular coordinate:
-
-$$
-\tau = -\frac{dEP}{d\theta}.
-$$
-
-From the approximation $$
-EP \approx mgh\left(1-\frac{\theta^2}{2}\right),$$
-
-the derivative of the potential energy is $$
-\frac{dEP}{d\theta} = -mgh\,\theta,$$
-
-which is zero at the vertical position ($\theta = 0$) and has the opposite sign to $\theta$ for small perturbations. Consequently,
-
-$$
-\tau = -\frac{dEP}{d\theta} = mgh\,\theta,
-$$
-
-meaning that the gravitational torque has the same sign as the angular displacement and therefore tends to amplify, rather than oppose, deviations from equilibrium. This indicates that the vertical position corresponds to a local maximum of gravitational potential energy and thus represents an unstable equilibrium. Even a small deviation from the vertical generates a torque that drives the system farther away from its equilibrium configuration. 
 
 ## The fix: the angular impulse 
 
