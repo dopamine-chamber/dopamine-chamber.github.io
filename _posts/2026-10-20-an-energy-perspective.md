@@ -66,7 +66,7 @@ And little by little as we fall:
 * $$\text{PE}(\theta) = mgh \cdot 0,8$$
 * etc.
 
-Near $$\theta = 0$$ the cosine function can be approximated by an upside down-parabola, che ha equazione  $$1 - \frac{\theta^2}{2}$$
+Near $$\theta = 0$$ the cosine function can be approximated by an upside down-parabola, which has equation  $$1 - \frac{\theta^2}{2}$$
 
 This means that for small angles, as in the case of small handstands adjustments, potential energy:
 
