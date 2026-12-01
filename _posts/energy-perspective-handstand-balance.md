@@ -10,6 +10,7 @@ description: "Why is a handstand unstable? In an energy perspective, the body si
 date: 2026-10-20 12:00:00 +0200
 last_modified_at: 2026-12-01
 tags: [handstand, handstand physics, inverted pendulum, balance, angular impulse, angular momentum]
+categories: [rigid-body, handstand]
 series_order: 3
 ---
 
@@ -175,7 +176,7 @@ In fact, since the upward push is not fixed, but is made up of many small pushes
 Here's another way to describe what happens at the level of our hands when handbalancing. Without this active control, the system is bound to fail.
 
 This post is part of *[the handstand balance model](/series/).
-[Next post: cooming soon →](https://dopamine-chamber.github.io/2026-10-25-handstand-balance-damped-oscillator.html)*
+[Next post: cooming soon →](https://www.slowconvergence.com/handstand-balance-adjustments.html)*
 
 #### Sources and references
 - Sciencing - [*Impulse (Physics): Definition, Equation, Calculation *](https://www.sciencing.com/impulse-physics-definition-equation-calculation-w-examples-13720443/)
