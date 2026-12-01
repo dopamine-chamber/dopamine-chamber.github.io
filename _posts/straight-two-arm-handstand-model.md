@@ -8,8 +8,9 @@ image:
   alt: "Single rigid-body model of a handstand, seen from the sagittal plane"
 description: "The physics behind handstands: use a simplified handstand balance model to start understanding why handstands are intrinsically unstable."
 tags: [handstand, biomechanics, inverted pendulum, movement, human movement, model, handstand balance model]
-date: 2026-10-20
-last_modified_at: 2026-11-01
+categories: [rigid-body, handstand]
+date: 2026-11-20
+last_modified_at: 2026-01-12
 series_order: 2
 ---
 
@@ -169,5 +170,5 @@ This post is part of *[the handstand balance model](/series/).
 #### Sources and references
 * Frontiers - [*Biomechanical analyses of the handstand: a systematic review*](https://www.frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2025.1694648/full){:target="_blank" rel="noopener noreferrer"}
 * Chris Gatti - [*A simple model of the handstand*](https://www.chrisgatti.com/blog/2019/10/6/a-simple-model-of-the-handstand){:target="_blank" rel="noopener noreferrer"}
-* Figures 1 and 2 - *AI-generated illustration created with Claude (Anthropic) for* [*dopamine-chamber.github.io*](https://dopamine-chamber.github.io/){:target="_blank" rel="noopener noreferrer"} 
-* Figures 3, 4 and 5 - *Generated via Python for* [*dopamine-chamber.github.io*](https://dopamine-chamber.github.io/){:target="_blank" rel="noopener noreferrer"}
+* Figures 1 and 2 - *AI-generated illustration created with Claude (Anthropic) for* [*dopamine-chamber.github.io*](https://www.slowconvergence.com/){:target="_blank" rel="noopener noreferrer"} 
+* Figures 3 and 4 - *Generated via Python for* [*dopamine-chamber.github.io*](https://www.slowconvergence.com/){:target="_blank" rel="noopener noreferrer"}
