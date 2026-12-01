@@ -81,7 +81,7 @@ The body is like a ball on top of a hill: any small perturbation would make it r
   <figcaption markdown="span">Figure 1. Single inverted pendulum with no control torque ($$\tau = 0$$). The upright position is a maximum of $$E_p$$, so the body falls away from it.</figcaption>
 </figure>
 
-## Conservation of energy is not satisfied 
+## Conservation of energy
 
 Potential energy is also stored energy that is completely recoverable. Any small displacement from balance position releases potential energy, which turns into rotational kinetic energy, causing the body to rotate.
 
