@@ -57,13 +57,13 @@ In the handstand position the center of mass is at its highest point, so the han
 
 
 $$
-\text{PE}(\theta) = mgh \cdot 1
+\text{PE} = mgh \cdot 1
 $$
 
 And little by little as we fall:
 
-* $$\text{PE}(\theta) = mgh \cdot 0,9$$
-* $$\text{PE}(\theta) = mgh \cdot 0,8$$
+* $$\text{PE} = mgh \cdot 0,9$$
+* $$\text{PE} = mgh \cdot 0,8$$
 * etc.
 
 Near $$\theta = 0$$ the cosine function can be approximated by an upside down-parabola, which has equation  $$1 - \frac{\theta^2}{2}$$
