@@ -9,7 +9,7 @@ image:
 description: "Just like everything else on Earth, handstands are bound by gravity, and being upside down makes it way more annoying. In biomechanics and balance dynamics studies, handstands are described by a very simple initial model."
 tags: [handstand, biomechanics, movement, balance, movement, models]
 categories: [rigid-body, handstand]
-date: 2026-10-19
+date: 2026-10-10
 last_modified_at: 2026-01-12
 series_order: 1
 ---
