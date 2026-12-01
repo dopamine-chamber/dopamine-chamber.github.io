@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Outside in: embody the theory"
+title: "Outside in: embody the theory, take control"
 description: "Control theory and the wrist strategy: where handstand collapses?"
 tags: [handstand, biomechanics, inverted pendulum, control theory, embodiment]
 categories: [rigid-body, handstand]
