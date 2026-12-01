@@ -103,7 +103,7 @@ E_k = \frac{1}{2} I \dot{\theta}^{\,2}.
 $$
 
 This term quantifies the kinetic contribution arising from the rotational motion of the body and is always non-negative. The rotational kinetic energy increases with the square of the angular velocity, reaching its maximum value when the rate of angular motion is greatest. Together with the gravitational potential energy, it contributes to the total mechanical energy of the system $$
-E = E_k + EP$$.
+E = KE + PE$$.
 
 This energy transfer explains why the fall accelerates: the reduction in gravitational potential energy provides the energy required to increase the rotational motion of the system. Therefore, the farther the body moves from the handstand, the greater the conversion of potential energy into kinetic energy and the larger the resulting angular velocity. 
 
