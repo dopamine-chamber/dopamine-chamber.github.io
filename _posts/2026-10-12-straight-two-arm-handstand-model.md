@@ -49,7 +49,7 @@ series_order: 2
 
 ---
 
-The gravitational effects on center-of-mass oscillations - [described in the introductory post](https://www.slowconvergence.com/handstand-balance-model.html) - supports a model widely used in balance-related biomechanics, including gait analysis, upright posture, and athletic skills such as handstands.
+The gravitational effects on center-of-mass oscillations - [described in the introductory post](https://www.slowconvergence.com/handstand-balance-model/) - supports a model widely used in balance-related biomechanics, including gait analysis, upright posture, and athletic skills such as handstands.
 
 This model is known as **single inverted pendulum** (SIP), a pendulum where the centre of mass is above the pivot point, just like with a handstand (Figure 1).
 
@@ -165,7 +165,7 @@ Moreover, because of the dependence of $$\tau$$ on $$h$$, this result also sugge
 In the next posts, we will see that other parameters also play a role and that the wrists can exert only a limited torque, bounded by the size of the contact area under the hands: if $$mgh\sin\theta$$ exceeds that limit, the fall can no longer be stopped.
 
 This post is part of *[the rigid body hypothesis](/series/).
-[Next: an energy perspective on handstands balance →](https://www.slowconvergence.com/energy-perspective-handstand-balance.html)*
+[Next: an energy perspective on handstands balance →](https://www.slowconvergence.com/energy-perspective-handstand-balance/)*
 
 #### Sources and references
 * Frontiers - [*Biomechanical analyses of the handstand: a systematic review*](https://www.frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2025.1694648/full){:target="_blank" rel="noopener noreferrer"}
