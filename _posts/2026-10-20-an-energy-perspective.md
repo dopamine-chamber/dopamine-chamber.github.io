@@ -1,15 +1,15 @@
 ---
 layout: post
-title: "Why a handstand is unstable: an energy perspective"
+title: "Interlude: an energy perspective on handstand instability"
 image:
   path: /assets/img/fig1_undamped.gif
   width: 1200
   height: 630
   alt: "Single rigid-body model of a handstand, seen from the sagittal plane"
-description: "Why is a handstand unstable? In an energy perspective, the body sits on top of a potential-energy hill: almost motionless, yet in unstable equilibrium."
+description: "Why is a handstand unstable? In an energy perspective, the body sits on top of a potential-energy hill. Without active control, the system is bound to fall."
 date: 2026-10-20 12:00:00 +0200
-last_modified_at: 2026-11-01
-tags: [handstand, handstand physics, inverted pendulum, balance]
+last_modified_at: 2026-12-01
+tags: [handstand, handstand physics, inverted pendulum, balance, angular impulse, angular momentum]
 series_order: 3
 ---
 
@@ -41,22 +41,93 @@ series_order: 3
 
 When we hold a handstand, we are intuitively in a state of unstable equilibrium: we are almost motionless, but because of the unfavorable configuration we occupy within the gravitational field, our potential energy is at its maximum.
 
-Potential energy (PE) is the energy a system has due to position, shape, or configuration. It is stored energy that is completely recoverable. We can define a potential energy for any conservative force, such as gravity.
+Potential energy (PE) is the energy a system has due to position, shape, or configuration. We can define a potential energy for any conservative force, such as gravity.
 
-A body possesses gravitational potential energy when it is part of a gravitational field with a certain configuration. In the case of the vertical, this configuration is the relative position between the center of mass and the center of rotation (the pivot).
+A body possesses gravitational potential energy when it is part of a gravitational field with a certain configuration. In the handstand position, this configuration is the relative position between the center of mass and the center of rotation (the pivot).
 
-We modeled it using an inverted pendulum, a system that would fall almost instantaneously without active control. Since in the handstand position the center of mass is at its highest point, the handstand is also the maximum of potential energy. In this configuration ($$\theta = 0$$), the body is like a ball on top of a hill - potential energy is an upside-down parabola. Any small displacement releases potential energy, which turns into kinetic energy (KE): the upright position is an unstable equilibrium (Figure 1).
+In the inverted pendulum model with the center of mass at a distance h from the pivot (where \theta = 0 corresponds to the upright position): 
+
+$$
+\text{PE}(\theta) = mgh \cos\theta
+$$
+
+Basically, the potential energy has the shape of a cosine curve, that is designed to be maximal when the angle $$\theta$$ is zero (where $$\cos\theta = 1$$) and decreases, taking values smaller than one as the angle increases.
+
+In the handstand position the center of mass is at its highest point, so the handstand is also the maximum of potential energy: 
+
+
+$$
+\text{PE}(\theta) = mgh \cdot 1
+$$
+
+And little by little as we fall:
+
+* $$\text{PE}(\theta) = mgh \cdot 0,9$$
+* $$\text{PE}(\theta) = mgh \cdot 0,8$$
+* etc.
+
+Near $$\theta = 0$$ the cosine function can be approximated by an upside down-parabola, che ha equazione  $$1 - \frac{\theta^2}{2}$$
+
+This means that for small angles, as in the case of small handstands adjustments, potential energy:
+
+$$
+\text{EP} \approx m \cdot g \cdot h \cdot \left(1 - \frac{\theta^2}{2}\right)
+$$
+
+The body is like a ball on top of a hill: any small perturbation would make it roll down: the upright position is an unstable equilibrium (Figure 1).
 
 <figure>
   <img src="/assets/img/fig_hilltop.gif" alt="Conservation of energy for the inverted pendulum with no control torque">
   <figcaption markdown="span">Figure 1. Single inverted pendulum with no control torque ($$\tau = 0$$). The upright position is a maximum of $$E_p$$, so the body falls away from it.</figcaption>
 </figure>
 
-As the body descends, gravity does work on it, increasing its kinetic energy by the same amount that its potential energy decreases.
+## Conservation of energy is not satisfied 
 
-Kinetic energy is the energy of motion: a body possesses kinetic energy when it is moving.
+Potential energy is also stored energy that is completely recoverable. Any small displacement from balance position releases potential energy, which turns into rotational kinetic energy, causing the body to rotate.
 
-When a handstand begins to fall, gravity does work on the system. Gravitational potential energy is converted into rotational kinetic energy, causing the body to rotate. 
+The rotational kinetic energy (KE) is the energy of the angular motion of the body about the pivot point. For a rigid body, it is defined as
+
+$$
+E_k = \frac{1}{2} I \omega^2,
+$$
+
+where $I$ is the moment of inertia about the rotation axis and $\omega$ is the angular velocity. 
+
+In the inverted pendulum model of a handstand, the angular velocity corresponds to the time derivative of the angular displacement, $$
+\omega = \dot{\theta},$$
+
+so that the rotational kinetic energy can be expressed as
+
+$$
+E_k = \frac{1}{2} I \dot{\theta}^{\,2}.
+$$
+
+This term quantifies the kinetic contribution arising from the rotational motion of the body and is always non-negative. The rotational kinetic energy increases with the square of the angular velocity, reaching its maximum value when the rate of angular motion is greatest. Together with the gravitational potential energy, it contributes to the total mechanical energy of the system $$
+E = E_k + EP$$.
+
+This energy transfer explains why the fall accelerates: the reduction in gravitational potential energy provides the energy required to increase the rotational motion of the system. Therefore, the farther the body moves from the handstand, the greater the conversion of potential energy into kinetic energy and the larger the resulting angular velocity. 
+
+## Considerations on handstand instability 
+
+The stability of the configuration can be analyzed by considering the relationship between gravitational potential energy and gravitational torque. For a rotational system, the torque is equal to the negative derivative of the potential energy with respect to the angular coordinate:
+
+$$
+\tau = -\frac{dEP}{d\theta}.
+$$
+
+From the approximation $$
+EP \approx mgh\left(1-\frac{\theta^2}{2}\right),$$
+
+the derivative of the potential energy is $$
+\frac{dEP}{d\theta} = -mgh\,\theta,$$
+
+which is zero at the vertical position ($\theta = 0$) and has the opposite sign to $\theta$ for small perturbations. Consequently,
+
+$$
+\tau = -\frac{dEP}{d\theta} = mgh\,\theta,
+$$
+
+meaning that the gravitational torque has the same sign as the angular displacement and therefore tends to amplify, rather than oppose, deviations from equilibrium. This indicates that the vertical position corresponds to a local maximum of gravitational potential energy and thus represents an unstable equilibrium. Even a small deviation from the vertical generates a torque that drives the system farther away from its equilibrium configuration. 
 
 ## The fix: the angular impulse 
 
@@ -89,7 +160,6 @@ As mentioned, this impulse is not a constant quantity, but is expressed by a cer
 In fact, since the upward push is not fixed, but is made up of many small pushes that differ from one another at each instant, to get the total you cannot simply multiply it by the total time, and the integral serves to sum the tiny pushes that vary from instant to instant.
 
 Here's another way to describe what happens at the level of our hands when handbalancing. Without this active control, the system is bound to fail.
-
 
 This post is part of *[the handstand balance model](/series/).
 [Next post: cooming soon →](https://dopamine-chamber.github.io/2026-10-25-handstand-balance-damped-oscillator.html)*
