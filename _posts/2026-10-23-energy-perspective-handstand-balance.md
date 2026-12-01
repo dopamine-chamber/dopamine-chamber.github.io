@@ -7,7 +7,7 @@ image:
   height: 630
   alt: "Single rigid-body model of a handstand, seen from the sagittal plane"
 description: "Why is a handstand unstable? In an energy perspective, the body sits on top of a potential-energy hill. Without active control, the system is bound to fall."
-date: 2026-10-20 12:00:00 +0200
+date: 2026-10-23
 last_modified_at: 2026-12-01
 tags: [handstand, handstand physics, inverted pendulum, balance, angular impulse, angular momentum]
 categories: [rigid-body, handstand]
