@@ -4,6 +4,9 @@ author: 2026 Slow Convergence. All rights are reserved
 description: Observe like a physicist. Unpack like an engineer. Experience like a practitioner.
 url: https://www.slowconvergence.com
 baseurl: ""
+
+permalink: /:title/
+
 theme: minima
 lang: en
 
