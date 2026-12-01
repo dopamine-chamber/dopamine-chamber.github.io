@@ -48,7 +48,7 @@ A body possesses gravitational potential energy when it is part of a gravitation
 In the inverted pendulum model with the center of mass at a distance h from the pivot (where $$\theta = 0$$ corresponds to the upright position): 
 
 $$
-\text{PE}(\theta) = mgh \cos\theta
+\text{PE} = mgh \cos\theta
 $$
 
 Basically, the potential energy has the shape of a cosine curve, that is designed to be maximal when the angle $$\theta$$ is zero (where $$\cos\theta = 1$$) and decreases, taking values smaller than one as the angle increases.
