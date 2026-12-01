@@ -171,4 +171,4 @@ This post is part of *[the rigid body hypothesis](/series/).
 * Frontiers - [*Biomechanical analyses of the handstand: a systematic review*](https://www.frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2025.1694648/full){:target="_blank" rel="noopener noreferrer"}
 * Chris Gatti - [*A simple model of the handstand*](https://www.chrisgatti.com/blog/2019/10/6/a-simple-model-of-the-handstand){:target="_blank" rel="noopener noreferrer"}
 * Figures 1 and 2 - *AI-generated illustration created with Claude (Anthropic) for* [*Slow Convergence*](https://www.slowconvergence.com/){:target="_blank" rel="noopener noreferrer"} 
-* Figures 3 and 4 - *Generated via Python for* [*Slow Convergence*](https://www.slowconvergence.com/){:target="_blank" rel="noopener noreferrer"}
+* Figures 3 and 4 - *Generated via Python for* [*Slow Convergence*](https://www.slowconvergence.com/)
