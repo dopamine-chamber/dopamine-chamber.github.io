@@ -95,8 +95,11 @@ $$
 From the approximation $$
 EP \approx mgh\left(1-\frac{\theta^2}{2}\right),$$
 
-the derivative of the potential energy is $$
-\frac{dEP}{d\theta} = -mgh\,\theta,$$
+the derivative of the potential energy is
+
+$$
+\frac{dEP}{d\theta} = -mgh\,\theta,
+$$
 
 which is zero in handstand ($$\theta = 0$$) and has the opposite sign to $$\theta$$ for small perturbations. Consequently,
 
