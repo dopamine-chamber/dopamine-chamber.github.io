@@ -8,8 +8,9 @@ image:
   alt: "Single rigid-body model of a handstand, seen from the sagittal plane"
 description: "Just like everything else on Earth, handstands are bound by gravity, and being upside down makes it way more annoying. In biomechanics and balance dynamics studies, handstands are described by a very simple initial model."
 tags: [handstand, biomechanics, movement, balance, movement, models]
+categories: [rigid-body, handstand]
 date: 2026-10-19
-last_modified_at: 2026-11-01
+last_modified_at: 2026-01-12
 series_order: 1
 ---
 
@@ -150,4 +151,4 @@ This post is part of *[the rigid body hypothesis](https://www.slowconvergence.co
 - Medicine & Science in Sports & Exercise - [*Strategies for maintaining a handstand in the anterior-posterior direction*](https://pubmed.ncbi.nlm.nih.gov/11445766/){:target="_blank" rel="noopener noreferrer"}
 - Loughborough repository - [*Control strategy for a hand balance*](https://repository.lboro.ac.uk/articles/journal_contribution/Control_strategy_for_a_hand_balance/9630269){:target="_blank" rel="noopener noreferrer"}
 - Gait & Posture - [*Human balance and posture control during standing and walking*](https://doi.org/10.1016/0966-6362(96)82849-9){:target="_blank" rel="noopener noreferrer"}
-- Figures 1, 2: *AI-generated illustration created with Claude (Anthropic) for* [*dopamine-chamber.github.io*](https://dopamine-chamber.github.io/){:target="_blank" rel="noopener noreferrer"}
+- Figures 1, 2: *AI-generated illustration created with Claude (Anthropic) for* [*dopamine-chamber.github.io*](https://www.slowconvergence.com/){:target="_blank" rel="noopener noreferrer"}
