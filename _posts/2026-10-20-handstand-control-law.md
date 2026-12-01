@@ -3,6 +3,7 @@ layout: post
 title: "Interlude: outside in (embody the theory)"
 description: "Control theory and the wrist strategy: where handstand collapses?"
 tags: [handstand, biomechanics, inverted pendulum, control theory, embodiment]
+categories: [rigid-body, handstand]
 image: /assets/img/cop/handstand_center_of_pressure.png
 date: 2026-10-20
 series_order: 5
