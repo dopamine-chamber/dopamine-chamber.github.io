@@ -80,7 +80,7 @@ The coefficients (gains) $$k_p$$ and $$k_d$$ are tuning parameters: they set how
 
   <figcaption>
     Figure 2. Same natural frequency \( \omega_n \), three damping ratios \( \zeta \):
-    underdamped (\( \zeta < 1 \)) the body swings while returning to the vertical;
+    underdamped (\( \zeta < 1 \)) the body swings while returning to the handstand;
     critically damped (\( \zeta = 1 \)) it returns as fast as possible without swinging;
     overdamped (\( \zeta > 1 \)) it returns slowly without swinging.
   </figcaption>
@@ -96,11 +96,11 @@ Its *natural frequency* and *damping ratio* are
 
 $$\omega_n = \sqrt{\frac{k_p - mgh}{I}}, \qquad \zeta = \frac{k_d}{2\sqrt{I\,(k_p - mgh)}}$$
 
-The natural frequency ($$\omega_n$$) is the rate at which the body would sway back and forth on its own if it were nudged away from the vertical and then left alone, with no damping and nobody pushing it.
+The natural frequency ($$\omega_n$$) is the rate at which the body would sway back and forth on its own if it were nudged away from the handstand and then left alone, with no damping and nobody pushing it.
 
-Stiffness ($$k_p$$) describes how strongly the body is pushed back towards the vertical in proportion to how far it has tilted ($$\theta$$). Lean a little and the correction is gentle; lean a lot and it is firm. This is the same rule as a spring: the further you stretch it, the harder it pulls back.
+Stiffness ($$k_p$$) describes how strongly the body is pushed back towards the handstand in proportion to how far it has tilted ($$\theta$$). Lean a little and the correction is gentle; lean a lot and it is firm. This is the same rule as a spring: the further you stretch it, the harder it pulls back.
 
-Gravity, on the other hand, acts as a spring with negative stiffness, $$-mgh$$: it pushes the body away from the vertical, and the further it tilts, the harder it pushes. The wrists must therefore provide a spring ($$k_p$$) stiff enough to win this contest, so that the net stiffness ($$k_p - mgh$$) stays positive.
+Gravity, on the other hand, acts as a spring with negative stiffness, $$-mgh$$: it pushes the body away from the handstand, and the further it tilts, the harder it pushes. The wrists must therefore provide a spring ($$k_p$$) stiff enough to win this contest, so that the net stiffness ($$k_p - mgh$$) stays positive.
 
 Damping ($$k_d$$) describes a force that opposes how fast the body is moving ($$\dot{\theta}$$), whatever its position ($$\theta$$).
 
