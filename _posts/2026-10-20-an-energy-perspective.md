@@ -91,7 +91,7 @@ $$
 E_k = \frac{1}{2} I \omega^2,
 $$
 
-where $I$ is the moment of inertia about the rotation axis and $\omega$ is the angular velocity. 
+where $$I$$ is the moment of inertia about the rotation axis and $$\omega$$ is the angular velocity. 
 
 In the inverted pendulum model of a handstand, the angular velocity corresponds to the time derivative of the angular displacement, $$
 \omega = \dot{\theta},$$
