@@ -45,7 +45,7 @@ Potential energy (PE) is the energy a system has due to position, shape, or conf
 
 A body possesses gravitational potential energy when it is part of a gravitational field with a certain configuration. In the handstand position, this configuration is the relative position between the center of mass and the center of rotation (the pivot).
 
-In the inverted pendulum model with the center of mass at a distance h from the pivot (where \theta = 0 corresponds to the upright position): 
+In the inverted pendulum model with the center of mass at a distance h from the pivot (where $$\theta = 0$$ corresponds to the upright position): 
 
 $$
 \text{PE}(\theta) = mgh \cos\theta
