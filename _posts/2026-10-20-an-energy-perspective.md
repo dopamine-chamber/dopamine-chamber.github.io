@@ -55,7 +55,6 @@ Basically, the potential energy has the shape of a cosine curve, that is designe
 
 In the handstand position the center of mass is at its highest point, so the handstand is also the maximum of potential energy: 
 
-
 $$
 \text{PE} = mgh \cdot 1
 $$
@@ -66,7 +65,11 @@ And little by little as we fall:
 * $$\text{PE} = mgh \cdot 0,8$$
 * etc.
 
-Near $$\theta = 0$$ the cosine function can be approximated by an upside down-parabola, which has equation  $$1 - \frac{\theta^2}{2}$$
+Near $$\theta = 0$$ the cosine function can be approximated by an upside down-parabola, which has equation  
+
+$$
+1 - \frac{\theta^2}{2}
+$$
 
 This means that for small angles, as in the case of small handstands adjustments, potential energy:
 
