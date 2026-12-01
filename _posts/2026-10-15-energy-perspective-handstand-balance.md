@@ -175,7 +175,7 @@ In fact, since the upward push is not fixed, but is made up of many small pushes
 
 Here's another way to describe what happens at the level of our hands when handbalancing. Without this active control, the system is bound to fail.
 
-This post is part of *[the handstand balance model](/series/).
+This post is part of *[the rigid body hypothesis](/series/).
 [Next post: cooming soon →](https://www.slowconvergence.com/handstand-balance-adjustments.html)*
 
 #### Sources and references
