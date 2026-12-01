@@ -6,31 +6,30 @@ tags: [handstand, biomechanics, inverted pendulum, control theory]
 categories: [rigid-body, handstand]
 image: /assets/img/damped-inverted-pendulum.png
 date: 2026-10-18
+last_modified_at: 2026-12-01
 series_order: 4
 ---
 
-# The feedback-stabilised single inverted pendulum
+# The feedback loop
 
 ---
 <details markdown="1"> <summary>Toolbox</summary>
 
-* $$\theta$$ is the tilt angle of the body from the vertical
-* $$\omega = \dot{\theta}$$ its angular velocity
-* $$m$$ is the body mass
-* $$h$$ the height of the centre of mass above the wrists
-* $$I$$ the moment of inertia about the wrists
-* $$g$$ the gravitational acceleration
-* $$\tau$$ the torque applied at the wrists.
+* $$\theta$$ is the tilt angle of the body from the vertical ($$\mathrm{rad}$$)
+* $$\omega = \dot{\theta}$$ its angular velocity ($$\mathrm{rad\,s^{-1}}$$)
+* $$m$$ is the body mass ($$\mathrm{kg}$$)
+* $$h$$ the height of the centre of mass above the wrists ($$\mathrm{m}$$)
+* $$I$$ the moment of inertia about the wrists ($$\mathrm{kg\,m^{2}}$$)
+* $$g$$ the gravitational acceleration ($$\mathrm{m\,s^{-2}}$$)
+* $$\tau$$ the torque applied at the wrists ($$\mathrm{N\,m}$$).
 * Feedback control. The corrective torque is computed from the state of the system (here $$\theta$$ and $$\dot{\theta}$$), so that deviations from balance are corrected as they occur.
-* Restoring torque (active stiffness). The term $$-k_p\theta$$ pushes towards the upright position, like a spring pulling a displaced mass back. The gain $$k_p$$ plays the role of an effective spring constant produced by muscular action.
-* Damping (dissipation). The term $$-k_d\dot{\theta}$$ opposes motion and dissipates mechanical energy, reducing or eliminating oscillations.
-* Net stiffness. Gravity acts on the inverted pendulum as a destabilising spring of stiffness $$mgh$$. The stiffness that governs the dynamics is therefore $$k_p - mgh$$.
+* Restoring torque (active stiffness). The term $$-k_p\theta$$ ($$\mathrm{N\,m}$$) pushes towards the upright position, like a spring pulling a displaced mass back. The gain $$k_p$$ ($$\mathrm{N\,m\,rad^{-1}}$$) plays the role of an effective spring constant produced by muscular action.
+* Damping (dissipation). The term $$-k_d\dot{\theta}$$ ($$\mathrm{N\,m}$$), with gain $$k_d$$ ($$\mathrm{N\,m\,s\,rad^{-1}}$$), opposes motion and dissipates mechanical energy, reducing or eliminating oscillations.
+* Net stiffness. Gravity acts on the inverted pendulum as a destabilising spring of stiffness $$mgh$$ ($$\mathrm{N\,m\,rad^{-1}}$$). The stiffness that governs the dynamics is therefore $$k_p - mgh$$ ($$\mathrm{N\,m\,rad^{-1}}$$).
 </details>
 ---
 
-In the [previous post](https://www.slowconvergence.com/energy-perspective-handstand-balance/), we figured out the importance of wrists in changing the energy and the stability of the body holding a handstand: without a control torque, the handstand is bound to fall.
-
-We also saw that this wrists torque generated isn't something stationary and self-sustaining. Since the handstand is subject to continuous oscillations, the body's configuration in space changes constantly, even if only slightly. The effect of gravity is therefore not constant, and we have to recreate, moment by moment, the torque needed to counter the specific effect gravity is generating.
+In the [previous post](https://www.slowconvergence.com/energy-perspective-handstand-balance/), we figured out the importance of wrists in changing the energy and the stability of the body holding a handstand, and that this wrists torque isn't something stationary and self-sustaining. Since the handstand is subject to continuous oscillations, the body's configuration in space changes constantly - even if only slightly. The effect of gravity is therefore not constant, and we have to recreate, moment by moment, the torque needed to counter the specific effect gravity is generating.
 
 In practice, what we need is to create a feedback loop that reads, moment by moment, what is happening to our handstand and applies the proper adjustment.
 
@@ -38,12 +37,11 @@ From what we have derived, to recover balance effectively, corrections must have
  * the right direction, because the imbalance depends on the tilt angle
  * the right magnitude, because the force of the fall also depends on how fast you are falling
  * the right timing, because the correction must happen before the system falls
+{: style="display: block; margin-left: 30px;"}
 
-By doing this, the body behaves as a feedback-stabilised inverted pendulum. That is where the damped oscillator comes in.
+By doing this, the body behaves as a feedback-stabilised inverted pendulum, which behaves as a damped oscillator: a system pulled back towards equilibrium by a spring-like force, whose swings die out thanks to a damping term.
 
-A damped oscillator is a system pulled back towards equilibrium by a spring-like force, whose swings die out thanks to a damping term.
- 
-Here, spring stiffness and damping are produced actively by the muscles. 
+A spring-like force is a force that pulls a system back towards equilibrium, acting opposite to the displacement and growing with it, as a spring would. It is characterised by a stiffness, that is how much the restoring force grows per unit displacement. Unlike an elastic force, a spring-like force need not be elastic in nature: it can be active, i.e. generated by a feedback control mechanism rather than by the deformation of a material alone, as in the case of the control implemented by a controller or by the muscles in a handstand. Here, spring stiffness and damping are produced actively by the muscles.
 
 The body stays upright only if:
 
@@ -51,9 +49,7 @@ The body stays upright only if:
 * there is some damping
 {: style="display: block; margin-left: 30px;"}
 
-In practice, the feedback rule adds a torque that depends on what the body senses in terms of angle and angular velocity. 
-
-Here, the wrist torque of the model shows up as *pressure* shifting between the fingertips and the heel of the hand, which moves the **centre of pressure** under the body.
+So far, we have modelled the hands as a single point representing the pivot of our system, ignoring their geometry. However, when we look at what happens at the level of our hands, it is better to think in terms of pressure, which is force per unit area, distributed over the whole contact surface. The distribution is not uniform and depends on anatomy, finger position and technique, but the load is generally concentrated on the heel of the hand and the fingertips and shifts between these two positions and moves the centre of pressure under the body.
 
 What the nervous system actually controls is where the pressure sits under the hands. For a point mass at height $$h$$, the horizontal acceleration of the centre of mass is $$\ddot{x} = \frac{g}{h}(x - x_p)$$: the body accelerates away from the CoP. Press the fingertips and the CoP moves ahead of the centre of mass, pushing the body back; ease off and it moves behind, letting the body drift forward.
 
@@ -62,13 +58,9 @@ What the nervous system actually controls is where the pressure sits under the h
   <figcaption markdown="span">Figure 1. Same natural frequency $$\omega_n$$, three damping ratios $$\zeta$$: underdamped ($$\zeta < 1$$) the body swings while returning to the vertical; critically damped ($$\zeta = 1$$) it returns as fast as possible without swinging; overdamped ($$\zeta > 1$$) it returns slowly without swinging.</figcaption>
 </figure>
 
-This is what we saw in [*The straight two-arm model and why to fit it*](https://www.slowconvergence.com/straight-two-arm-handstand-model/). Figure 3 (top view) illustrates this mechanism: when the centre of mass moves sideways relative to the hands, the hand position creates a restoring effect. By shifting the centre of pressure through the wrists, you create a corrective torque that drives the system back toward equilibrium.
-
 ## Error is data: what does the feedback rule look like?
 
-This mechanism is well described by a linear Proportional-Derivative (PD) control law.
-
-PD control law is a feedback rule that combines a term *proportional to the error* with a term *proportional to its rate of change*:
+This mechanism is well described by a linear Proportional-Derivative (PD) control law, a feedback rule that combines a term *proportional to the error* with a term *proportional to its rate of change*:
 
 $$\tau = -k_p\theta - k_d\dot{\theta}$$
 
@@ -99,23 +91,27 @@ $$\omega_n = \sqrt{\frac{k_p - mgh}{I}}, \qquad \zeta = \frac{k_d}{2\sqrt{I\,(k_
 
 The natural frequency ($$\omega_n$$) is the rate at which the body would sway back and forth on its own if it were nudged away from the handstand and then left alone, with no damping and nobody pushing it.
 
-Stiffness ($$k_p$$) describes how strongly the body is pushed back towards the handstand in proportion to how far it has tilted ($$\theta$$). Lean a little and the correction is gentle; lean a lot and it is firm. This is the same rule as a spring: the further you stretch it, the harder it pulls back.
+[As we saw](https://www.slowconvergence.com/energy-perspective-handstand-balance/), gravity acts as a spring with negative stiffness, $$-mgh$$: it pushes the body away from the handstand, and the further it tilts, the harder it pushes. The wrists must therefore provide a spring ($$k_p$$) stiff enough to win this contest, so that the net stiffness ($$k_p - mgh$$) stays positive.
 
-Gravity, on the other hand, acts as a spring with negative stiffness, $$-mgh$$: it pushes the body away from the handstand, and the further it tilts, the harder it pushes. The wrists must therefore provide a spring ($$k_p$$) stiff enough to win this contest, so that the net stiffness ($$k_p - mgh$$) stays positive.
+Damping ($$k_d$$) describes a force that opposes how fast the body is moving ($$\dot{\theta}$$), whatever its position ($$\theta$$). Unlike stiffness, damping receives no contribution from gravity: gravity depends on the tilt angle ($$\theta$$), not on its speed ($$\dot{\theta}$$). This is why the equation only needs an effective stiffness ($$k_p - mgh$$), while the damping is simply $$k_d$$.
 
-Damping ($$k_d$$) describes a force that opposes how fast the body is moving ($$\dot{\theta}$$), whatever its position ($$\theta$$).
+How the body returns to the handstand position depends on whether damping is strong enough to prevent oscillations. This is measured by the **damping ratio** $$\zeta$$, a dimensionless number comparing the damping the system actually has with the minimum damping needed to return to equilibrium without overshooting:
 
-Unlike stiffness, damping receives no contribution from gravity: gravity depends on the tilt angle ($$\theta$$), not on its speed ($$\dot{\theta}$$). This is why the equation only needs an effective stiffness ($$k_p - mgh$$), while the damping is simply $$k_d$$.
+$$\zeta = \frac{k_d}{2\sqrt{I\,(k_p - mgh)}}$$
 
-The body oscillates while returning to handstand only if $$\zeta < 1$$. For $$\zeta = 1$$ the return is the fastest possible without oscillation, and for $$\zeta > 1$$ it is slower and non-oscillatory. The spring and the damper here are not passive materials: they are the controller, that is, muscles driven by the nervous system.
+Here $$k_d$$ is the actual damping, while the denominator is the critical damping, which grows with the moment of inertia $$I$$ and the net stiffness $$k_p - mgh$$ (the formula holds for $$k_p > mgh$$). There are three cases:
+
+* **Underdamped** ($$0 < \zeta < 1$$). Damping is too weak to prevent oscillations: the body overshoots the vertical and swings back and forth, with smaller and smaller swings, until it settles.
+* **Critically damped** ($$\zeta = 1$$). Damping is just enough: the body returns to the vertical as fast as possible without overshooting.
+* **Overdamped** ($$\zeta > 1$$). Damping is stronger than needed: the body creeps back to the vertical without oscillating, but more slowly than in the critical case.
+{: style="display: block; margin-left: 30px;"}
+
+Here, the spring and the damper are not just passive materials: they mainly represent the **controller**, that is, muscles driven by the nervous system. Changing the gains $$k_p$$ and $$k_d$$ means changing how strongly the muscles react to the tilt angle and to the angular velocity.
 
 <figure>
   <img src="/assets/img/damped/damped-oscillator-ratio.gif" alt="Animation of three handstand-like inverted pendulums with the same natural frequency but damping ratios 0.2, 1 and 2, with their tilt angle plotted over time" loading="lazy">
   <figcaption markdown="span">Figure 3. Same natural frequency $$\omega_n$$, three damping ratios $$\zeta$$: underdamped ($$\zeta < 1$$) the body swings while returning to the vertical; critically damped ($$\zeta = 1$$) it returns as fast as possible without swinging; overdamped ($$\zeta > 1$$) it returns slowly without swinging.</figcaption>
 </figure>
-
-
-## Stability conditions
 
 For the upright position ($$\theta = 0$$, $$\dot{\theta} = 0$$) to be asymptotically stable (meaning that the body returns to it after a small disturbance), the gains must satisfy
 
@@ -126,12 +122,11 @@ The condition $$k_p > mgh$$ says that the active stiffness produced by the muscl
 1. If $$k_p < mgh$$, gravity wins and the body falls.
 2. If $$k_p > mgh$$ but $$k_d = 0$$, the body oscillates about the vertical at frequency $$\omega_n$$ without ever settling.
 3. If $$k_p > mgh$$ and $$k_d > 0$$, the body returns to the vertical.
+{: style="display: block; margin-left: 30px;"}
 
-Note that the second case is a mathematical idealisation, useful for understanding the role of damping, but the real body never has zero damping: outside the assumptions of the model, even if the neural control provided no derivative term at all, the real body would still have passive damping *by construction*. This damping lies in the *viscosity of muscles and tendons, the internal friction of joints and soft tissues, and the deformation of the skin and hand in contact with the ground*. 
+Note that the second case is a mathematical idealisation, useful for understanding the role of damping, but the real body never has zero damping: outside the assumptions of the model, even if the neural control provided no derivative term at all, the real body would still have passive damping *by construction*. This damping lies in the *viscosity of muscles and tendons, the internal friction of joints and soft tissues, and the deformation of the skin and hand in contact with the ground*. In the model these effects add to $$k_d$$, so the total damping is always greater than zero. An oscillation that never dies out would require a system with no energy dissipation at all, and no biological system is like that.
 
-In the model these effects add to $$k_d$$, so the total damping is always greater than zero. An oscillation that never dies out would require a system with no energy dissipation at all, and no biological system is like that.
-
-# Why delay matters in a handstand
+# Physical limits
 
 Without delay, any $$k_p > mgh$$ and $$k_d > 0$$ would be stable, however large. In reality the sensorimotor loop is slow. Yeadon and Trewartha (2003) studied four male gymnasts and estimated delays of 160 to 240 ms by regressing wrist torque against earlier values of the centre-of-mass position and velocity. These are statistical estimates from a small sample, not direct measurements, so they should be read as an order of magnitude, but they are consistent with long-latency reflexes.
 
@@ -140,8 +135,6 @@ Blenkinsop, Pain and Hiley (2016) later estimated delays of 161 ± 14 ms with a 
 With a delay, the region of stable gains in the $$(k_p, k_d)$$ plane becomes bounded: gains that are too high destabilise the system as well. In the linear model, over-correcting produces growing oscillations; in a real wrist, where the torque saturates, they become sustained ones. A well-tuned handstand needs enough stiffness, but not too much. For delay effects in human balancing more generally, see Stépán (2009).
 
 To get a feel for the numbers, take illustrative values $$m = 70$$ kg and a centre of mass 1 m above the wrists. Then $$mgh \approx 690$$ N·m/rad: the wrists must supply at least that torque per radian of tilt just to cancel gravity. Treating the body as a uniform rod pivoting at one end, the uncontrolled fall has a time constant of about 0.4 s, only roughly twice the delay. That narrow margin is one reason the handstand is hard. (This is a back-of-the-envelope estimate, not a result from the studies cited.)
-
-# A model, not a law
 
 The PD law is a model of what the nervous system does, and estimates such as the delay depend on the model used: the two Blenkinsop et al. (2016) values above come from two different models of the same data.
 
