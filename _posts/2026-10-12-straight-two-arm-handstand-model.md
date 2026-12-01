@@ -164,7 +164,7 @@ Moreover, because of the dependence of $$\tau$$ on $$h$$, this result also sugge
 
 In the next posts, we will see that other parameters also play a role and that the wrists can exert only a limited torque, bounded by the size of the contact area under the hands: if $$mgh\sin\theta$$ exceeds that limit, the fall can no longer be stopped.
 
-This post is part of *[the rigid body hypothesis](/series/).
+This post is part of *[the rigid body hypothesis](https://www.slowconvergence.com/blog/series/).
 [Next: an energy perspective on handstands balance →](https://www.slowconvergence.com/energy-perspective-handstand-balance/)*
 
 #### Sources and references
