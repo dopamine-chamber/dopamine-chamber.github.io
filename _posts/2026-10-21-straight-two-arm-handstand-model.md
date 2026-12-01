@@ -9,7 +9,7 @@ image:
 description: "The physics behind handstands: use a simplified handstand balance model to start understanding why handstands are intrinsically unstable."
 tags: [handstand, biomechanics, inverted pendulum, movement, human movement, model, handstand balance model]
 categories: [rigid-body, handstand]
-date: 2026-11-20
+date: 2026-10-21
 last_modified_at: 2026-01-12
 series_order: 2
 ---
