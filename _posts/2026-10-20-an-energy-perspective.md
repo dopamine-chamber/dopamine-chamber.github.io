@@ -161,7 +161,11 @@ $$
 \vec{J}_{\theta} = \vec{\tau} \cdot \Delta t
 $$
 
-As mentioned, this impulse is not a constant quantity, but is expressed by a certain function; therefore, in this case the law is written in integral form: $$\vec{J}_{\theta} = \int_{t_1}^{t_2} \vec{\tau}(t)\,dt$$.
+As mentioned, this impulse is not a constant quantity, but is expressed by a certain function; therefore, in this case the law is written in integral form: 
+
+$$
+\vec{J}_{\theta} = \int_{t_1}^{t_2} \vec{\tau}(t)\,dt
+$$.
 
 In fact, since the upward push is not fixed, but is made up of many small pushes that differ from one another at each instant, to get the total you cannot simply multiply it by the total time, and the integral serves to sum the tiny pushes that vary from instant to instant.
 
