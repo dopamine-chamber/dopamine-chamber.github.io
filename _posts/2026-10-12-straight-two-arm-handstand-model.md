@@ -130,7 +130,7 @@ This is only a first conclusion, and for now I am not saying whether it is true 
 
 ___
 
-## Toolbox: nuts and bolts
+### Toolbox: nuts and bolts
 
 <div class="note" id="note-rigid" markdown="1">
 **Rigid body.** An idealisation in which the distance between any two points of the body stays constant: nothing deforms, and the body can only translate and rotate. In biomechanics the human body is often modelled this way because it reduces a system of many joints to a handful of variables. Here it means that elbows, shoulders, pelvis and knees stay straight and still, so the whole body behaves as one stick. [↩](#ref-rigid){:.note-back aria-label="Back to the text"}
