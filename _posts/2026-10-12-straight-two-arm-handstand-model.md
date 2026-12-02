@@ -2,7 +2,7 @@
 layout: post
 title: "The straight two-arm model and why balance is negotiated"
 image:
-  path: /assets/img/handstand_shm.gif
+  path: /assets/img/og_straight_two_arm.png
   width: 1200
   height: 630
   alt: "Single rigid-body model of a handstand, seen from the sagittal plane"
