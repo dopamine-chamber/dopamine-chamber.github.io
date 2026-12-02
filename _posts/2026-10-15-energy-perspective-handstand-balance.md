@@ -96,7 +96,7 @@ Potential energy is also stored energy that is completely recoverable. Any small
 The rotational kinetic energy (KE) is the energy of the angular motion of the body about the pivot point. For a rigid body, it is defined as
 
 $$
-E_k = \frac{1}{2} I \omega^2,
+KE = \frac{1}{2} I \omega^2,
 $$
 
 where $$I$$ is the [moment of inertia](#note-inertia-l){:#ref-inertia-l .note-ref} about the rotation axis and $$\omega$$ (also written $$\dot{\theta}$$ using [dot notation](#note-dot){:#ref-dot .note-ref}) is the [angular velocity](#note-omega-l){:#ref-omega-l .note-ref}. 
@@ -107,7 +107,7 @@ In the inverted pendulum model of a handstand, the angular velocity corresponds 
 so that the rotational kinetic energy can be expressed as
 
 $$
-E_k = \frac{1}{2} I \dot{\theta}^{\,2}.
+KE = \frac{1}{2} I \dot{\theta}^{\,2}.
 $$
 
 This term quantifies the kinetic contribution arising from the rotational motion of the body and is always non-negative. The rotational kinetic energy increases with the square of the angular velocity, reaching its maximum value when the rate of angular motion is greatest. Together with the gravitational potential energy, it contributes to the total mechanical energy of the system $$
