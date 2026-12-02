@@ -18,7 +18,7 @@ series_order: 2
 
 The gravitational effects on centre-of-mass oscillations - [described in the introductory post](https://www.slowconvergence.com/handstand-balance-model/) - support a model widely used in balance-related biomechanics, including gait analysis, upright posture, and athletic skills such as handstands.
 
-This model is known as **single inverted pendulum** (SIP), a pendulum - a [rigid body](#note-rigid){:#ref-rigid .note-ref} whose [centre of mass](#note-com){:#ref-com .note-ref} (CoM) is above the [pivot](#note-pivot){:#ref-pivot .note-ref} point, just like with a handstand (Figure 1). 
+This model is known as **single inverted pendulum** (SIP), - a [rigid](#note-rigid){:#ref-rigid .note-ref} pendulum whose [centre of mass](#note-com){:#ref-com .note-ref} (CoM) is above the [pivot](#note-pivot){:#ref-pivot .note-ref} point, just like with a handstand (Figure 1). 
 
 Here, gravity acts at the CoM and its [lever arm](#note-lever){:#ref-lever .note-ref} about the wrists is the horizontal distance $$h\sin\theta$$, so the tipping torque is $$mgh\sin\theta$$.
 
