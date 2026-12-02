@@ -66,22 +66,22 @@ The body is like a ball on top of a hill: any small perturbation would make it r
 The stability of the configuration can be analyzed by considering the relationship between gravitational potential energy and gravitational torque. For a rotational system, the torque is equal to the negative derivative of the potential energy with respect to the angular coordinate:
 
 $$
-\tau = -\frac{dEP}{d\theta}.
+\tau = -\frac{dPE}{d\theta}.
 $$
 
 From the approximation $$
-EP \approx mgh\left(1-\frac{\theta^2}{2}\right),$$
+PE \approx mgh\left(1-\frac{\theta^2}{2}\right),$$
 
 the derivative of the potential energy is
 
 $$
-\frac{dEP}{d\theta} = -mgh\,\theta,
+\frac{dPE}{d\theta} = -mgh\,\theta,
 $$
 
 which is zero in handstand ($$\theta = 0$$) and has the opposite sign to $$\theta$$ for small perturbations. Consequently,
 
 $$
-\tau = -\frac{dEP}{d\theta} = mgh\,\theta,
+\tau = -\frac{dPE}{d\theta} = mgh\,\theta,
 $$
 
 meaning that the gravitational torque has the same sign as the angular displacement and therefore tends to amplify, rather than oppose, deviations from equilibrium. 
