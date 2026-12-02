@@ -2,7 +2,7 @@
 layout: post
 title: "Handstand balance: modelling the problem"
 image:
-  path: /assets/img/basic_model/fig1_rigid_body_model.svg
+  path: /assets/img/basic_model/single_segment_handstand_pendulum_model.png
   width: 1200
   height: 630
   alt: "Single rigid-body model of a handstand, seen from the sagittal plane"
