@@ -14,7 +14,7 @@ last_modified_at: 2026-01-12
 series_order: 1
 ---
 
-## Foreword
+## Why this blog?
 
 Just like everything else on Earth, handstands are bound by gravity, and being upside down makes it way more annoying.
 
