@@ -10,7 +10,7 @@ description: "Just like everything else on Earth, handstands are bound by gravit
 tags: [handstand, biomechanics, movement, balance, movement, models]
 categories: [rigid-body, handstand]
 date: 2026-10-10
-last_modified_at: 2026-01-12
+last_modified_at: 2026-12-02
 series_order: 1
 ---
 
