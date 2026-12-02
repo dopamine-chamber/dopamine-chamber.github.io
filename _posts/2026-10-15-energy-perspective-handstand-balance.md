@@ -80,11 +80,6 @@ $$
 
 The body is like a ball on top of a hill: any small perturbation would make it roll down: the upright position is an unstable equilibrium (Figure 1).
 
-<figure>
-  <img src="/assets/img/fig_hilltop.gif" alt="Conservation of energy for the inverted pendulum with no control torque">
-  <figcaption markdown="span">Figure 1. Single inverted pendulum with no control torque ($$\tau = 0$$). The upright position is a maximum of $$E_p$$, so the body falls away from it.</figcaption>
-</figure>
-
 ## Considerations on handstand instability 
 
 The stability of the configuration can be analyzed by considering the relationship between gravitational potential energy and gravitational torque. For a rotational system, the torque is equal to the negative derivative of the potential energy with respect to the angular coordinate:
