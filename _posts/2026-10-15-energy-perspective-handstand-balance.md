@@ -213,5 +213,4 @@ This post is part of *[the rigid body hypothesis](https://www.slowconvergence.co
 - Sciencing - [*Impulse (Physics): Definition, Equation, Calculation *](https://www.sciencing.com/impulse-physics-definition-equation-calculation-w-examples-13720443/){:target="_blank" rel="noopener noreferrer"}
 - LibreText Physics - [*Impulse*](https://phys.libretexts.org/Bookshelves/College_Physics/College_Physics_1e_(OpenStax)/08%3A_Linear_Momentum_and_Collisions/8.02%3A_Impulse){:target="_blank" rel="noopener noreferrer"}
 - OpenStax - [*Conservative forces and potential energy*](https://openstax.org/books/college-physics-2e/pages/7-4-conservative-forces-and-potential-energy){:target="_blank" rel="noopener noreferrer"}
-- Figure 1 - *Generated via Python for* [*Slow Convergence*](https://www.slowconvergence.com/){:target="_blank" rel="noopener noreferrer"}
-- Figures 2–4 - *Added for* [*Slow Convergence*](https://www.slowconvergence.com/){:target="_blank" rel="noopener noreferrer"}
+- Figures 1-4 - *Generated via Python for* [*Slow Convergence*](https://www.slowconvergence.com/){:target="_blank" rel="noopener noreferrer"}
