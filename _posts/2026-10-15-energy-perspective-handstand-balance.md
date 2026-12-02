@@ -1,4 +1,4 @@
-<img width="1376" height="768" alt="potential_energy_hill" src="https://github.com/user-attachments/assets/1f9b85fd-739d-4c15-b389-98704d2779e9" />---
+---
 layout: post
 title: "Interlude: an energy perspective on handstand instability"
 image:
