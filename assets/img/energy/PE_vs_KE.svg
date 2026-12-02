@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 240" width="100%" role="img" aria-label="Variazione tra energia potenziale e cinetica rotazionale durante l&#39;inclinazione">
+  <style>
+    .txt {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      fill: #222222;
+      font-size: 13px;
+    }
+    .sub {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      fill: #6b6b6b;
+      font-size: 11px;
+    }
+    .ref {
+      stroke: #777777;
+      stroke-width: 1;
+      stroke-dasharray: 3 3;
+      fill: none;
+    }
+    .floor {
+      stroke: #777777;
+      stroke-width: 1.25;
+    }
+    .hatch {
+      stroke: #777777;
+      stroke-width: 0.75;
+      opacity: 0.65;
+    }
+    .rod-group {
+      transform-origin: 155px 185px;
+      animation: tiltCycle 4s ease-in-out infinite;
+    }
+    .rod {
+      stroke: #222222;
+      stroke-width: 2.2;
+      stroke-linecap: round;
+    }
+    .pivot-out {
+      fill: #ffffff;
+      stroke: #222222;
+      stroke-width: 1.5;
+    }
+    .com-dot {
+      fill: #222222;
+    }
+
+    /* Stile rettangolo ispirato a fig6_com_height.svg: riempimento tenue + bordo netto */
+    .bar-base {
+      stroke: #c8c8c8;
+      stroke-width: 1;
+    }
+    .pe-rect {
+      fill: rgba(58, 63, 209, 0.12);
+      stroke: #3a3fd1;
+      stroke-width: 1.4;
+      transform-box: fill-box;
+      transform-origin: bottom;
+      animation: peScale 4s ease-in-out infinite;
+    }
+    .ke-rect {
+      fill: rgba(107, 63, 201, 0.14);
+      stroke: #6b3fc9;
+      stroke-width: 1.4;
+      transform-box: fill-box;
+      transform-origin: bottom;
+      animation: keScale 4s ease-in-out infinite;
+    }
+
+    @keyframes tiltCycle {
+      0%, 15%   { transform: rotate(0deg); }
+      75%, 85%  { transform: rotate(34deg); }
+      100%      { transform: rotate(0deg); }
+    }
+
+    @keyframes peScale {
+      0%, 15%   { transform: scaleY(1); }
+      75%, 85%  { transform: scaleY(0.83); }
+      100%      { transform: scaleY(1); }
+    }
+
+    @keyframes keScale {
+      0%, 15%   { transform: scaleY(0.02); }
+      75%, 85%  { transform: scaleY(0.17); }
+      100%      { transform: scaleY(0.02); }
+    }
+  </style>
+
+  
+  <rect width="580" height="240" fill="#ffffff" />
+
+  
+  <line x1="155" y1="42" x2="155" y2="185" class="ref" />
+  <line x1="75" y1="185" x2="235" y2="185" class="floor" />
+
+  
+  <g class="hatch">
+    <line x1="85" y1="185" x2="79" y2="193" />
+    <line x1="97" y1="185" x2="91" y2="193" />
+    <line x1="109" y1="185" x2="103" y2="193" />
+    <line x1="121" y1="185" x2="115" y2="193" />
+    <line x1="133" y1="185" x2="127" y2="193" />
+    <line x1="145" y1="185" x2="139" y2="193" />
+    <line x1="169" y1="185" x2="163" y2="193" />
+    <line x1="181" y1="185" x2="175" y2="193" />
+    <line x1="193" y1="185" x2="187" y2="193" />
+    <line x1="205" y1="185" x2="199" y2="193" />
+    <line x1="217" y1="185" x2="211" y2="193" />
+  </g>
+
+  
+  <g class="rod-group">
+    <line x1="155" y1="185" x2="155" y2="62" class="rod" />
+    <circle cx="155" cy="123.5" r="4.5" class="com-dot" />
+  </g>
+  <circle cx="155" cy="185" r="4" class="pivot-out" />
+
+  <text x="155" y="212" text-anchor="middle" class="sub">θ(t)</text>
+
+  
+  <line x1="335" y1="185" x2="495" y2="185" class="bar-base" />
+
+  <rect x="358" y="75" width="32" height="110" class="pe-rect" />
+  <text x="374" y="62" text-anchor="middle" class="txt">PE</text>
+  <text x="374" y="212" text-anchor="middle" class="sub">mgh cos θ</text>
+
+  <rect x="438" y="75" width="32" height="110" class="ke-rect" />
+  <text x="454" y="62" text-anchor="middle" class="txt">KE</text>
+  <text x="454" y="212" text-anchor="middle" class="sub">½ I θ̇²</text>
+</svg>
