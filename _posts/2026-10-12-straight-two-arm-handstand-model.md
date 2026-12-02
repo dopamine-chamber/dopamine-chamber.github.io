@@ -66,7 +66,12 @@ This is roughly what should happen when we are balancing on our hands, resulting
 
 At this point, it is helpful to briefly introduce the simple pendulum and its equation of motion.
 
-In a simple hanging pendulum (the one whose body is suspended from a fixed point that swings freely under gravity) the centre of mass describes harmonic motion, at least for small oscillations, and the angular position over time is modelled by a cosine function, $$\theta(t) = \theta_0 \cos(\omega_0 t)$$, where $$\theta_0$$ is the initial [amplitude](#note-amp){:#ref-amp .note-ref} and $$\omega_0$$ is the [angular frequency](#note-freq){:#ref-freq .note-ref}; the [period](#note-period){:#ref-period .note-ref} is $$T = 2\pi/\omega_0$$.
+A simple hanging pendulum is the one whose body is suspended from a fixed point that swings freely under gravity (figure 3). For small oscillations, its centre of mass describes harmonic motion, and the angular position over time is modelled by a cosine function, $$\theta(t) = \theta_0 \cos(\omega_0 t)$$, where $$\theta_0$$ is the initial [amplitude](#note-amp){:#ref-amp .note-ref} and $$\omega_0$$ is the [angular frequency](#note-freq){:#ref-freq .note-ref}; the [period](#note-period){:#ref-period .note-ref} is $$T = 2\pi/\omega_0$$.
+
+<figure>
+  <img src="/assets/img/inverted_pendulum/fig3_simple_pendulum.svg" width="580" height="330" alt="Animation of a simple pendulum with its harmonic motion.">
+  <figcaption>Figure 3. Motion of the simple pendulum. For small oscillations, its motion it's a simple harmonic motion. <em>τ</em>.</figcaption>
+</figure>
 
 I understand this may sound tedious and long-winded, but there is a reason why understanding the difference between the hanging pendulum model and the inverted pendulum model matters.
 
@@ -82,31 +87,26 @@ As we have seen from the equation above, handstands cannot be held without activ
 
 This is due to the unfavorable configuration we occupy within the gravitational field: just like in a SIP, our pivot point is located at ground level, while the entire weight of our body is distributed above and rotates around it. This is the reason why we use this model to describe balance problems.
 
-And an ideal inverted pendulum cannot be mathematically described by simple harmonic motion, since hanging and inverted pendulum are described by two different laws of motion.
+Without active control, the upright equilibrium of the inverted pendulum is unstable. Any small perturbation causes the pendulum to move away from the position, as gravity generates a torque that amplifies the deviation. The angular displacement grows over time, causing the system's response to diverge from the upright equilibrium. In other words, an ideal inverted pendulum cannot be mathematically described by simple harmonic motion, since hanging and inverted pendulum are described by two different laws of motion (Figure 4).
 
-In other words, what we would like to obtain is simply not supported by the underlying physics of the system.
+<figure>
+  <img src="/assets/img/inverted_pendulum/fig4_inverted_pendulum_free.svg" width="580" height="330" alt="Animation of a single inverted pendulum without control.">
+  <figcaption>Figure 4. Motion of a free single inverted pendulum. In absence of controls, its motion diverge from upright position. <em>τ</em>.</figcaption>
+</figure>
 
 When balancing on hands, you (the inverted pendulum) are being asked to behave like a simple pendulum, turning an unstable system into one that oscillates about the vertical (our handstand). 
 
-Furthermore, *even a real hanging pendulum does not behave like an ideal hanging pendulum*, and you are not a hanging pendulum.
+Furthermore, even a real hanging pendulum does not behave like an ideal hanging pendulum, and you are not a hanging pendulum. When facing handstands, it is not just a matter of rotations: as the handstand hold lasts longer, the downward pull of gravity fatigues the muscles working under isometric contraction, so holding a steady upward push becomes harder too.
 
-When facing handstands, it is not just a matter of rotations: as the handstand hold lasts longer, the downward pull of gravity fatigues the muscles working under isometric contraction, so holding a steady upward push becomes harder too.
+Long story short, gravity is against you, and the system you most resemble is unstable by nature: left to itself, it tends to fall. 
 
-Long story short, gravity is against you, and the system you most resemble is unstable by nature: left to itself, it tends to fall.
+You need to add control to this situation, and luckily, in reality, you are not a pendulum, and you can train your muscles to describe what type of motion you want. Nature will not produce restoring torques for you, but at least has provided you with the neuromotor control system which can learn how to generate them.
 
-Therefore, in a hanging pendulum, harmonic motion (which is what we want our centre of mass to do around the vertical) is the natural behaviour of the system and needs no control, because gravity provides the restoring torque that brings it back to equilibrium. In an inverted pendulum, *gravity pushes us away from equilibrium*, so we have to *counteract it and recreate the harmonic oscillations ourselves*. 
-
-Luckily, in reality, you are not a hanging pendulum, nor an inverted one, and you can train your muscles to describe what type of motion you want - differently from mechanical pendulums, they learn. 
-
-In other words, *nature will not produce restoring torques for you, but at least has provided you with the neuromotor control system which can learn how to generate them*.
-
-With active wrist control and solid training - resulting in a very good handstand - we can create small oscillations that model simple harmonic motion.
-
-The situation we want to reproduce, depicted below (Figure 3), introduces the theme of **control**, which will be the topic of the next post.
+With active wrist control and solid training - resulting in a very good handstand - we can create small oscillations that model simple harmonic motion. The situation we want to reproduce, depicted below (Figure 5), introduces the theme of **control**, which will be the topic of the next post.
 
 <figure>
-  <img src="/assets/img/inverted_pendulum/fig3_shm.svg" width="580" height="330" alt="Animation. Left: lateral view of a body oscillating about the vertical, and a magnified top view of its centre of mass moving back and forth along a line. Right: the tilt angle as a cosine of time, with amplitude 10 degrees and period 2.0 seconds, and the angular velocity, whose magnitude is largest each time the body crosses the vertical.">
-  <figcaption>Figure 3. Warning: this handstand model is only possible with active wrist control. Left: lateral view of the single inverted pendulum oscillating about the vertical axis in the sagittal plane (top), and top view of the motion of the centre of mass, magnified (bottom): what we would see from the handstand if we were able to see the projection of the centre of mass motion. Right: the tilt angle as a function of time (a cosine function), with period T = 2.0 s (top), and its time derivative, the angular velocity, whose magnitude reaches its maximum when the body crosses the vertical (bottom).</figcaption>
+  <img src="/assets/img/inverted_pendulum/fig5_shm.svg" width="580" height="330" alt="Animation. Left: lateral view of a body oscillating about the vertical, and a magnified top view of its centre of mass moving back and forth along a line. Right: the tilt angle as a cosine of time, with amplitude 10 degrees and period 2.0 seconds, and the angular velocity, whose magnitude is largest each time the body crosses the vertical.">
+  <figcaption>Figure 5. Warning: this handstand model is only possible with active wrist control. Left: lateral view of the single inverted pendulum oscillating about the vertical axis in the sagittal plane (top), and top view of the motion of the centre of mass, magnified (bottom): what we would see from the handstand if we were able to see the projection of the centre of mass motion. Right: the tilt angle as a function of time (a cosine function), with period T = 2.0 s (top), and its time derivative, the angular velocity, whose magnitude reaches its maximum when the body crosses the vertical (bottom).</figcaption>
 </figure>
 
 ## If in doubt, be a pendulum
@@ -117,14 +117,14 @@ Unfortunately, holding the posture that makes the body behave like a pendulum is
 
 For me, the straight handstand was the hardest basic position to learn. Not to understand, but to actually learn, and things improved only once I learned the correct **posterior pelvic tilt**. 
 
-Moreover, because of the dependence of $$\tau$$ on $$h$$, this result also suggests that the magnitude of the torque required to recover balance depends on the height of the centre of mass, meaning that taller people may struggle more in handstands (Figure 4).
+Moreover, because of the dependence of $$\tau$$ on $$h$$, this result also suggests that the magnitude of the torque required to recover balance depends on the height of the centre of mass, meaning that taller people may struggle more in handstands (Figure 6).
 
 <figure>
-  <img src="/assets/img/inverted_pendulum/fig4_com_height.svg" width="580" height="330" alt="Animation. A body leans at a fixed angle while its centre of mass slides up and down along it. As the centre of mass rises, the horizontal lever arm of gravity grows, and so does the wrist torque required to hold the posture, shown as a bar.">
-  <figcaption>Figure 4. The magnitude of the torque required to recover balance depends on the height of the centre of mass: for the same tilt, a higher CoM means a longer lever arm for gravity.</figcaption>
+  <img src="/assets/img/inverted_pendulum/fig6_com_height.svg" width="580" height="330" alt="Animation. A body leans at a fixed angle while its centre of mass slides up and down along it. As the centre of mass rises, the horizontal lever arm of gravity grows, and so does the wrist torque required to hold the posture, shown as a bar.">
+  <figcaption>Figure 6. The magnitude of the torque required to recover balance depends on the height of the centre of mass: for the same tilt, a higher CoM means a longer lever arm for gravity.</figcaption>
 </figure>
 
-In the next posts, we will see that other parameters also play a role and that the wrists can exert only a limited torque, bounded by the size of the contact area under the hands: if $$mgh\sin\theta$$ exceeds that limit, the fall can no longer be stopped.
+This is only a first conclusion, and for now I am not saying whether it is true or false: as we will see [in the fifth post](https://www.slowconvergence.com/handstand-control-law/), it is more nuanced than this. We did say that complexity is part of the game, didn't we?
 
 ___
 
@@ -184,4 +184,4 @@ This post is part of *[the rigid body hypothesis](https://www.slowconvergence.co
 #### Sources and references
 * Frontiers - [*Biomechanical analyses of the handstand: a systematic review*](https://www.frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2025.1694648/full){:target="_blank" rel="noopener noreferrer"}
 * Chris Gatti - [*A simple model of the handstand*](https://www.chrisgatti.com/blog/2019/10/6/a-simple-model-of-the-handstand){:target="_blank" rel="noopener noreferrer"}
-* Figures 1–4 - *Generated with Claude (Anthropic) for* [*Slow Convergence*](https://www.slowconvergence.com/){:target="_blank" rel="noopener noreferrer"}
+* Figures 1–6 - *Generated with Claude (Anthropic) for* [*Slow Convergence*](https://www.slowconvergence.com/){:target="_blank" rel="noopener noreferrer"}
