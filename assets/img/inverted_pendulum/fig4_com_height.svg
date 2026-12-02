@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 330" width="580" height="330" role="img" aria-labelledby="t d">
+<title id="t">Torque required at the wrists and the height of the centre of mass</title>
+<desc id="d">Animation. A body leans at a fixed angle while its centre of mass slides up and down the body. As the centre of mass rises, the horizontal lever arm of gravity grows, and so does the wrist torque needed to hold the posture, shown as a bar.</desc>
+<style>
+  text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:13px;fill:#222}
+  .g{fill:#777}
+  .i{font-style:italic}
+  .a{fill:#3a3fd1}
+  .com,.drop,.lever,.tick,.bar{animation-duration:4s;animation-timing-function:cubic-bezier(.37,0,.63,1);animation-iteration-count:infinite;animation-delay:var(--t,0s)}
+  .com{animation-name:com}
+  .drop{transform-origin:174.72px 270px;animation-name:drop}
+  .lever{transform-origin:150px 292px;animation-name:lever}
+  .tick{animation-name:tick}
+  .bar{transform-origin:485px 270px;transform:scaleY(.421);animation-name:bar}
+  @keyframes com{0%,10%,100%{transform:translate(0,0)}50%,60%{transform:translate(34px,-104.6px)}}
+  @keyframes drop{0%,10%,100%{transform:translateX(0) scaleY(1)}50%,60%{transform:translateX(34px) scaleY(2.375)}}
+  @keyframes lever{0%,10%,100%{transform:scaleX(1)}50%,60%{transform:scaleX(2.375)}}
+  @keyframes tick{0%,10%,100%{transform:translateX(0)}50%,60%{transform:translateX(34px)}}
+  @keyframes bar{0%,10%,100%{transform:scaleY(.421)}50%,60%{transform:scaleY(1)}}
+  @media (prefers-reduced-motion:reduce){.com,.drop,.lever,.tick,.bar{animation:none}}
+</style>
+<defs>
+  <marker id="ah-ink" viewBox="0 0 10 10" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M2,1.5 L8,5 L2,8.5" fill="none" stroke="#222" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+
+<!-- ground -->
+<line x1="80" y1="270" x2="330" y2="270" stroke="#222" stroke-width="1.2"/>
+<path d="M86,279 l9,-9 M98,279 l9,-9 M110,279 l9,-9 M122,279 l9,-9 M134,279 l9,-9 M146,279 l9,-9 M158,279 l9,-9 M170,279 l9,-9 M182,279 l9,-9 M194,279 l9,-9 M206,279 l9,-9 M218,279 l9,-9 M230,279 l9,-9 M242,279 l9,-9 M254,279 l9,-9 M266,279 l9,-9 M278,279 l9,-9 M290,279 l9,-9 M302,279 l9,-9 M314,279 l9,-9" stroke="#bdbdbd" stroke-width="1" fill="none"/>
+
+<!-- vertical and tilt -->
+<line x1="150" y1="270" x2="150" y2="40" stroke="#777" stroke-width="1" stroke-dasharray="4 4"/>
+<path d="M150,230 A40,40 0 0 1 162.4,232" fill="none" stroke="#777" stroke-width="1"/>
+<text class="i" x="158" y="212" text-anchor="middle">θ</text>
+
+<!-- body at a fixed tilt -->
+<line x1="150" y1="270" x2="150" y2="50" stroke="#222" stroke-width="2.4" stroke-linecap="round" transform="rotate(18 150 270)"/>
+<circle cx="150" cy="270" r="3.5" fill="#fff" stroke="#222" stroke-width="1.4"/>
+
+<!-- line of action of gravity -->
+<line class="drop" x1="174.72" y1="270" x2="174.72" y2="193.92" stroke="#bdbdbd" stroke-width="1" vector-effect="non-scaling-stroke"/>
+
+<!-- centre of mass, sliding along the body -->
+<g class="com">
+  <line x1="174.72" y1="201" x2="174.72" y2="238" stroke="#222" stroke-width="1.4" marker-end="url(#ah-ink)"/>
+  <circle cx="174.72" cy="193.92" r="4.5" fill="#222"/>
+  <text x="183" y="190">CoM</text>
+  <text x="183" y="226"><tspan class="i">mg</tspan></text>
+</g>
+
+<!-- lever arm -->
+<line class="lever" x1="150" y1="292" x2="174.72" y2="292" stroke="#222" stroke-width="2" vector-effect="non-scaling-stroke"/>
+<line x1="150" y1="287" x2="150" y2="297" stroke="#222" stroke-width="1.2"/>
+<line class="tick" x1="174.72" y1="287" x2="174.72" y2="297" stroke="#222" stroke-width="1.2"/>
+<text class="g" x="150" y="314">lever arm <tspan class="i">h</tspan> sin <tspan class="i">θ</tspan></text>
+
+<!-- required torque -->
+<text class="g" x="485" y="104" text-anchor="middle">required wrist torque</text>
+<line x1="440" y1="270" x2="530" y2="270" stroke="#cfcfcf" stroke-width="1"/>
+<rect class="bar" x="470" y="120" width="30" height="150" fill="#3a3fd1" fill-opacity=".12" stroke="#3a3fd1" stroke-width="1.4" vector-effect="non-scaling-stroke"/>
+<text x="485" y="292" text-anchor="middle">|<tspan class="a i">τ</tspan>| = <tspan class="i">mgh</tspan> sin <tspan class="i">θ</tspan></text>
+</svg>
