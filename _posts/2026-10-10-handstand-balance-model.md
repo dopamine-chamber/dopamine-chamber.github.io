@@ -122,7 +122,7 @@ Handstands aren't just about mechanics: it's a matter of timing, too.
 
 ___
 
-## Toolbox: nuts and bolts
+### Toolbox: nuts and bolts
 
 <div class="note" id="note-com" markdown="1">
 **Centre of mass (CoM).** The point where the whole mass of the body can be considered concentrated: under the total external force, the body moves as a single particle placed there would. This is why, in the model, gravity can be drawn as one arrow applied at the CoM, and why what matters is where the CoM sits relative to the wrists: its height $$h$$ above them and how far it drifts sideways as the body tilts. In a real body the CoM is not a fixed anatomical point: it shifts every time a joint moves (Figure 2), which is exactly what the model leaves out. [↩](#ref-com){:.note-back aria-label="Back to the text"}
