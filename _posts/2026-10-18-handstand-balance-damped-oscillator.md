@@ -10,7 +10,7 @@ last_modified_at: 2026-12-03
 series_order: 4
 ---
 
-## The feedback loop
+# The feedback loop
 
 In the [previous post](https://www.slowconvergence.com/energy-perspective-handstand-balance/), we figured out the importance of wrists in changing the energy and the stability of the body holding a handstand, and that this [wrists torque](#note-tau){:#ref-tau .note-ref} isn't something stationary and self-sustaining. Since the handstand is subject to continuous oscillations, the body's configuration in space changes constantly - even if only slightly. The effect of gravity is therefore not constant, and we have to recreate, moment by moment, the torque needed to counter the specific effect gravity is generating.
 
@@ -41,7 +41,7 @@ So far, we have modelled the hands as a single point representing the pivot of o
 
 What the nervous system actually controls is where the pressure sits under the hands. For a point mass at a distance $$h$$ from the wrists, the horizontal acceleration of the centre of mass is $$\ddot{x} = \frac{g}{h}(x - x_p)$$: the body accelerates away from the CoP. If the body drifts towards the back, pressing the fingertips moves the CoP towards the fingers, ahead of the centre of mass, and pushes the body back to the vertical. If it drifts towards the belly, pressing the palm does the opposite.
 
-### Error is data: what does the feedback rule look like?
+# Error is data: what does the feedback rule look like?
 
 This mechanism is well described by a linear Proportional-Derivative (PD) control law, a feedback rule that combines a term *proportional to the error* with a term *proportional to its rate of change*:
 
@@ -101,7 +101,7 @@ The condition $$k_p > mgh$$ says that the active stiffness produced by the muscl
 
 Note that the second case is a mathematical idealisation, useful for understanding the role of damping, but the real body never has zero damping: outside the assumptions of the model, even if the neural control provided no derivative term at all, the real body would still have passive damping *by construction*. This damping lies in the *viscosity of muscles and tendons, the internal friction of joints and soft tissues, and the deformation of the skin and hand in contact with the ground*. In the model these effects add to $$k_d$$, so the total damping is always greater than zero. An oscillation that never dies out would require a system with no energy dissipation at all, and no biological system is like that.
 
-## Physical limits
+# Physical limits
 
 Maintaining a handstand is not only a mechanical problem but also a timing problem. The nervous system continuously receives information from vision, proprioception and the vestibular system, yet processing these signals and generating a muscular response takes time. By the time the body detects that it is drifting away from balance, it has already moved on. In other words, every correction is based on a slightly outdated picture of reality. Studies of skilled hand balancers have estimated response delays on the order of 160-240 ms, long enough to matter for a system that is already mechanically unstable. During that time, gravity continues to accelerate the body away from the vertical while the available control authority remains limited by the size of the base of support, which in a handstand is little more than the length of the hand. 
 
@@ -121,9 +121,7 @@ The model also has limits. The torque at the wrists is bounded by the size of th
 This post is part of *[the rigid body hypothesis](https://www.slowconvergence.com/blog/series/)*.
 [Next post →](https://www.slowconvergence.com/handstand-control-law/)
 
----
-
-#### Toolbox: nuts and bolts
+### Toolbox: nuts and bolts
 
 <div class="note" id="note-tau" markdown="1">
 **Wrist torque** $$\tau$$ is the torque applied at the wrists ($$\mathrm{N\,m}$$). [↩](#ref-tau){:.note-back aria-label="Back to the text"}
@@ -164,8 +162,6 @@ This post is part of *[the rigid body hypothesis](https://www.slowconvergence.co
 <div class="note" id="note-net" markdown="1">
 **Net stiffness.** Gravity acts on the inverted pendulum as a destabilising spring of stiffness $$mgh$$ ($$\mathrm{N\,m\,rad^{-1}}$$). The stiffness that governs the dynamics is therefore $$k_p - mgh$$ ($$\mathrm{N\,m\,rad^{-1}}$$). [↩](#ref-net){:.note-back aria-label="Back to the text"}
 </div>
-
----
 
 #### Sources and references
 - [Loughborough University Repository](https://repository.lboro.ac.uk/articles/journal_contribution/Control_strategy_for_a_hand_balance/9630269?file=17279426){:target="_blank" rel="noopener noreferrer"} - Control strategy for a hand balance

@@ -151,6 +151,23 @@ a,
   }
 }
 
+.note {
+  font-size: $small-font-size;      // in Minima è 0.875 × il corpo del testo
+  color: $grey-color;
+  line-height: 1.5;
+  margin: 0 0 .7em;
+  padding-left: .8em;
+  border-left: 1px solid #e8e8e8;
+
+  p { margin: 0; }
+  strong { color: $text-color; font-weight: 600; }
+
+  &:target {                        // la nota appena aperta da un link
+    color: $text-color;
+    border-left-color: $link-color;
+  }
+}
+
 /* Back-to-text arrow at the end of each note */
 .post-content a.note-back {
   text-decoration: none;

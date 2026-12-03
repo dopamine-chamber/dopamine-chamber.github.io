@@ -14,7 +14,7 @@ last_modified_at: 2026-12-02
 series_order: 3
 ---
 
-## Introducing energy 
+# Introducing energy 
 
 When we hold a handstand, we are intuitively in a state of [unstable equilibrium](#note-unstable){:#ref-unstable .note-ref}: we are almost motionless, but because of the unfavorable configuration we occupy within the gravitational field, our potential energy is at its maximum.
 
@@ -54,14 +54,22 @@ $$
 \text{EP} \approx m \cdot g \cdot h \cdot \left(1 - \frac{\theta^2}{2}\right)
 $$
 
-The body is like a ball on top of a hill: any small perturbation would make it roll down: the upright position is an unstable equilibrium (Figure 1).
+<figure>
+  <picture>
+    <source srcset="/assets/img/energy_perspective/cosine_parabola.webp" type="image/webp">
+    <img src="/assets/img/energy_perspective/cosine_parabola.gif" width="580" height="348" loading="lazy" alt="Animation of the violet cosine and the dashed magenta parabola 1 minus theta squared over 2 for theta between minus pi over 2 and pi over 2. Markers sweep outward from theta equal zero and a bar shows the gap between the curves, tiny near the top and growing toward the sides.">
+  </picture>
+  <figcaption>Figure 1. The parabola <em>1 − θ²/2</em> (dashed magenta) approximates the cosine (solid violet) near the handstand. The markers sweep outward from <em>θ</em> = 0: in the shaded region the two curves are practically indistinguishable, while farther away the gap opens and the parabola falls below the cosine. The gap grows like <em>θ</em>⁴/24, the first term of the series <em>cos θ</em> = 1 − <em>θ</em>²/2 + <em>θ</em>⁴/24 − … that the parabola leaves out.</figcaption>
+</figure>
+
+The body is like a ball on top of a hill: any small perturbation would make it roll down: the upright position is an unstable equilibrium (Figure 2).
 
 <figure>
   <img src="/assets/img/energy_perspective/potential_energy_hill.jpeg" width="580" height="330" alt="Graph of gravitational potential energy PE as a function of tilt angle theta from -pi/2 to pi/2, showing a peak at theta = 0 with a parabolic approximation dashed curve near the top and arrows pointing down both slopes.">
-  <figcaption>Figure 1. Gravitational potential energy of an inverted pendulum as a function of the tilt angle <em>θ</em>. The handstand at <em>θ</em> = 0 sits at the peak of the curve (approximated near the top by the dashed parabola), so any small perturbation pushes the system down the slope.</figcaption>
+  <figcaption>Figure 2. Gravitational potential energy of an inverted pendulum as a function of the tilt angle <em>θ</em>. The handstand at <em>θ</em> = 0 sits at the peak of the curve (approximated near the top by the dashed parabola), so any small perturbation pushes the system down the slope.</figcaption>
 </figure>
 
-## Considerations on handstand instability 
+# Considerations on handstand instability 
 
 The stability of the configuration can be analyzed by considering the relationship between gravitational potential energy and gravitational torque. For a rotational system, the torque is equal to the negative derivative of the potential energy with respect to the angular coordinate:
 
@@ -89,7 +97,7 @@ meaning that the gravitational torque has the same sign as the angular displacem
 This indicates that the handstand position corresponds to a local maximum of gravitational potential energy and thus represents an unstable equilibrium. Even a small deviation from the vertical generates a torque that drives the system farther away from its equilibrium configuration. 
 
 
-## Conservation of energy
+# Conservation of energy
 
 Potential energy is also stored energy that is completely recoverable. Any small displacement from balance position releases potential energy, which turns into [rotational kinetic energy](#note-ke){:#ref-ke .note-ref}, causing the body to rotate.
 
@@ -117,10 +125,10 @@ This energy transfer explains why the fall accelerates: the reduction in gravita
 
 <figure>
   <img src="/assets/img/energy_perspective/pe_vs_ke.svg" width="580" height="330" alt="Diagram showing a vertical rigid segment with a center of mass dot above a pivot on the left, paired with two vertical bars on the right representing potential energy and kinetic energy.">
-  <figcaption>Figure 2. Exchange between gravitational potential energy and rotational kinetic energy in the upright inverted pendulum configuration: as the body tilts away from the vertical, potential energy drops and converts into kinetic energy.</figcaption>
+  <figcaption>Figure 3. Exchange between gravitational potential energy and rotational kinetic energy in the upright inverted pendulum configuration: as the body tilts away from the vertical, potential energy drops and converts into kinetic energy.</figcaption>
 </figure>
 
-## The fix: the angular impulse 
+# The fix: the angular impulse 
 
 As rotational kinetic energy increases, the body acquires [angular momentum](#note-l){:#ref-l .note-ref}, the physical quantity that describes an object's rotational state with respect to a pivot or an axis. It depends on body inertia: $$L = I \,\omega$$.
 
@@ -142,7 +150,7 @@ If, instead, we don't realize soon enough that we're falling, we'll apply a resc
 
 <figure>
   <img src="/assets/img/energy_perspective/impulse.svg" width="580" height="330" alt="Left: inverted pendulum tilting from the vertical with a blue velocity arrow. Right: two rectangular pulse diagrams comparing a wider, lower impulse with a narrower, taller impulse.">
-  <figcaption>Figure 3. Angular impulse as torque integrated over time: a lower torque sustained over a longer interval can yield the same change in angular momentum as a higher torque applied over a shorter interval.</figcaption>
+  <figcaption>Figure 4. Angular impulse as torque integrated over time: a lower torque sustained over a longer interval can yield the same change in angular momentum as a higher torque applied over a shorter interval.</figcaption>
 </figure>
 
 What determines balance recovery is therefore the impulse we produce with our fingers, which depends on both the torque generated and the application time.
@@ -161,15 +169,13 @@ In fact, since the upward push is not fixed, but is made up of many small pushes
 
 <figure>
   <img src="/assets/img/energy_perspective/impulse_profiles.jpeg" width="580" height="330" alt="Plot of torque tau versus time t comparing a broad, gentle correction impulse curve with a tall, narrow sharper rescue impulse peak.">
-  <figcaption>Figure 4. Comparing a gentle correction impulse (lower torque over a longer duration) with a sharper rescue impulse (higher peak torque over a shorter duration) required when a fall is caught later.</figcaption>
+  <figcaption>Figure 5. Comparing a gentle correction impulse (lower torque over a longer duration) with a sharper rescue impulse (higher peak torque over a shorter duration) required when a fall is caught later.</figcaption>
 </figure>
 
 Here's another way to describe what happens at the level of our hands when handbalancing. Without this active control, the system is bound to fail.
 
 This post is part of *[the rigid body hypothesis](https://www.slowconvergence.com/blog/series/).
 [Next post: Error is data: the damped oscillator →](https://www.slowconvergence.com/handstand-balance-damped-oscillator/)*
-
-___
 
 ### Toolbox: nuts and bolts
 
@@ -209,10 +215,8 @@ ___
 **Angular velocity ($$\omega$$).** Rate of change of the tilt angle over time in $$\mathrm{rad/s}$$ ($$\omega = \dot{\theta}$$). [↩](#ref-omega-l){:.note-back aria-label="Back to the text"}
 </div>
 
----
-
 #### Sources and references
 - Sciencing - [*Impulse (Physics): Definition, Equation, Calculation*](https://www.sciencing.com/impulse-physics-definition-equation-calculation-w-examples-13720443/){:target="_blank" rel="noopener noreferrer"}
 - LibreText Physics - [*Impulse*](https://phys.libretexts.org/Bookshelves/College_Physics/College_Physics_1e_(OpenStax)/08%3A_Linear_Momentum_and_Collisions/8.02%3A_Impulse){:target="_blank" rel="noopener noreferrer"}
 - OpenStax - [*Conservative forces and potential energy*](https://openstax.org/books/college-physics-2e/pages/7-4-conservative-forces-and-potential-energy){:target="_blank" rel="noopener noreferrer"}
-- Figures 1-4 - *Generated via Python for* [*Slow Convergence*](https://www.slowconvergence.com/){:target="_blank" rel="noopener noreferrer"}
+- Figures 1-5 - *Generated via Python for* [*Slow Convergence*](https://www.slowconvergence.com/){:target="_blank" rel="noopener noreferrer"}
