@@ -121,6 +121,7 @@ The model also has limits. The torque at the wrists is bounded by the size of th
 This post is part of *[the rigid body hypothesis](https://www.slowconvergence.com/blog/series/)*.
 [Next post →](https://www.slowconvergence.com/handstand-control-law/)
 
+---
 
 #### Toolbox: nuts and bolts
 
@@ -163,6 +164,8 @@ This post is part of *[the rigid body hypothesis](https://www.slowconvergence.co
 <div class="note" id="note-net" markdown="1">
 **Net stiffness.** Gravity acts on the inverted pendulum as a destabilising spring of stiffness $$mgh$$ ($$\mathrm{N\,m\,rad^{-1}}$$). The stiffness that governs the dynamics is therefore $$k_p - mgh$$ ($$\mathrm{N\,m\,rad^{-1}}$$). [↩](#ref-net){:.note-back aria-label="Back to the text"}
 </div>
+
+---
 
 #### Sources and references
 - [Loughborough University Repository](https://repository.lboro.ac.uk/articles/journal_contribution/Control_strategy_for_a_hand_balance/9630269?file=17279426){:target="_blank" rel="noopener noreferrer"} - Control strategy for a hand balance
