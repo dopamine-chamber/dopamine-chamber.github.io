@@ -10,7 +10,7 @@ series_order: 5
 published: true
 ---
 
-## A hypothesis about the world
+# A hypothesis about the world
 
 To gravity, at a certain point, you adapt: you have the tools to do it. It's the context that changes. It's about *understanding where control stops being external and starts being internal*. 
 
@@ -28,7 +28,7 @@ The study of balance strategies brings out the importance of another element cal
 
 We’ll try to make the outside and the inside worlds meet right here: the moment we stop looking at what happens to our centre of mass and start paying attention to what we feel on the palms of our hands, the only point where we can actually act, and through them, perhaps, bring our center of mass back under control.
 
-## Control theory: a negotiation between the body, the environment, the task
+# Control theory: a negotiation between the body, the environment, the task
 
 Let’s give all this unapologetically mathematical talk a deep, individual, neuromuscular meaning. To manage gravity, the body uses joint strategies depending on how gross the movement we need to correct is, relying on the ankles, hips and knees. In the case of the handstand, of course, the joint most called upon is the wrists, and this strategy is called **[the wrist strategy](#note-wrist){:#ref-wrist .note-ref}** among several studies of the handstand itself, which have examined how balance is maintained and controlled in the anterior–posterior direction. It's not always like this, obviously things are more complicated than that. But these studies, conducted among experienced athletes, have shown that wrist strategy is actually the most commonly used to recover balance when the centre of mass is swaying outside its stability range. So we can make one more assumption, and pretend we’re referring to experienced athletes who rely primarily on this control strategy.
 
@@ -78,7 +78,7 @@ In practical terms, this means we don't need to measure complex internal muscle 
 - the *resultant force* $$R=\sqrt{F_x^2+F_y^2}$$;
 - the *[wrist moment](#note-mw){:#ref-mw .note-ref}* $$M_w$$, representing the torque that must be sustained by the wrist structures and surrounding muscles.
 
-## The balance space: where you can feel the balance
+# The balance space: where you can feel the balance
 
 Rather than evaluating the equations for only one posture, we solve them across an entire grid of CoM and CoP locations. The result is a map of the balance space (Figure 2), showing how wrist loads shift throughout it and revealing not only whether a posture is dynamically stable, but also how costly it is for the wrists.
 
@@ -162,7 +162,7 @@ Three clear takeaways stand out:
 
 The key lesson here is sharp: failure isn’t caused by excessive force, because the loads remain modest. Failure happens because the needed CoP lies outside the hand footprint—it is a controllability limit, not a strength limit.
 
-## Failure mode: the handstand collapse
+# Failure mode: the handstand collapse
 
 A nudge of 4 cm is just one test. How far can the body lean before recovery becomes impossible? What is the **[recoverable balance margin](#note-margin){:#ref-margin .note-ref}**, the largest initial lean from rest that can still be saved? Expressing this limit as horizontal CoM displacement (in centimetres) makes robustness intuitive: it shows how far your CoM can drift from its reference spot and still be brought back inside the hand.
 
@@ -220,7 +220,7 @@ The rule is remarkably clean: your recovery margin towards the fingers matches t
 
 Once again, the trade-off is clear: *lower wrist load and wider balance margins do not peak at the same posture.*
 
-## Another hypothesis about *my* world
+# Another hypothesis about *my* world
 
 In the handbalancing world, ask whether taller people struggle more with handstands and the answer arrives almost before the question finishes—obvious, settled, woven into gym lore. This brings us back to the quiet thread running beneath the whole article: does body height really matter, or are we just looking at a different kind of weather?
 
@@ -283,7 +283,7 @@ As $$h$$ increases, that rate softens: a taller athlete does not necessarily fal
 
 So it’s not that one person has to work harder to control the handstand than the other—it’s that they have to do a different kind of work. We need to understand our own model and adopt control strategies that fit it: build good hypotheses about our world, and interact with it using the most efficient tools.
 
-## Toolbox: nuts and bolts
+### Toolbox: nuts and bolts
 
 <div class="note" id="note-tau" markdown="1">
 **Wrist torque ($$\tau$$).** The turning effect, in N·m, that the muscles around the wrists produce to answer the one gravity produces about them. In this model it is the only thing the body can actively control: by pressing the fingers or the palm it moves the point where the floor pushes, and that changes the torque. The previous posts showed how large it must be for a body in balance, $$|\tau| = mgh\sin\theta$$; here the question is how the body manages to produce it. [↩](#ref-tau){:.note-back aria-label="Back to the text"}
@@ -331,7 +331,6 @@ So it’s not that one person has to work harder to control the handstand than t
 
 This post is part of [*the rigid body hypothesis*](https://www.slowconvergence.com/blog/series/).
 [Next post →] Coming soon
-
 
 #### Sources and references
 
