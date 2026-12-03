@@ -222,7 +222,7 @@ figcaption {
    ========================================================== */
 
 /* titolo della sezione */
-#source-and-references,
+#sources-and-references,
 .sources h4 {
   margin-top: 3rem;
   padding-top: 1.25rem;
@@ -234,25 +234,44 @@ figcaption {
   color: #6b6b6b;
 }
 
-/* elenco delle fonti */
-#source-and-references + p,
-.sources p {
+/* lista */
+#sources-and-references + ul,
+.sources ul {
+  list-style: none;
+  margin: 0.75rem 0 0;
+  padding: 0;
   font-size: 0.85rem;
-  line-height: 1.7;
+  line-height: 1.6;
   color: #555;
 }
 
+#sources-and-references + ul li,
+.sources ul li {
+  position: relative;
+  margin-bottom: 0.5rem;
+  padding-left: 1.1rem;
+}
+
+/* trattino al posto del pallino */
+#sources-and-references + ul li::before,
+.sources ul li::before {
+  content: "–";
+  position: absolute;
+  left: 0;
+  color: #999;
+}
+
 /* link discreti */
-#source-and-references + p a,
-.sources p a {
+#sources-and-references + ul a,
+.sources ul a {
   color: inherit;
   text-decoration: underline;
   text-decoration-color: rgba(0, 0, 0, 0.3);
   text-underline-offset: 3px;
 }
 
-#source-and-references + p a:hover,
-.sources p a:hover {
+#sources-and-references + ul a:hover,
+.sources ul a:hover {
   text-decoration-color: currentColor;
 }
 
