@@ -78,6 +78,7 @@ A simple hanging pendulum is the one whose body is suspended from a fixed point 
 <details markdown="1">
 <summary>Side note: what is a cosine, really? Waves and delays</summary>
 
+
 A cosine is the simplest way nature has to **repeat itself**. Picture a point travelling around a circle at constant speed and look only at its height: it climbs, falls, and returns to where it started, again and again. Plotted against the angle swept, that height is the cosine curve, the prototype of every *sinusoidal* wave.
 
 <figure>
