@@ -169,8 +169,6 @@ Here's another way to describe what happens at the level of our hands when handb
 This post is part of *[the rigid body hypothesis](https://www.slowconvergence.com/blog/series/).
 [Next post: Error is data: the damped oscillator →](https://www.slowconvergence.com/handstand-balance-damped-oscillator/)*
 
-___
-
 ### Toolbox: nuts and bolts
 
 <div class="note" id="note-dot" markdown="1">
@@ -208,8 +206,6 @@ ___
 <div class="note" id="note-omega-l" markdown="1">
 **Angular velocity ($$\omega$$).** Rate of change of the tilt angle over time in $$\mathrm{rad/s}$$ ($$\omega = \dot{\theta}$$). [↩](#ref-omega-l){:.note-back aria-label="Back to the text"}
 </div>
-
----
 
 #### Sources and references
 - Sciencing - [*Impulse (Physics): Definition, Equation, Calculation*](https://www.sciencing.com/impulse-physics-definition-equation-calculation-w-examples-13720443/){:target="_blank" rel="noopener noreferrer"}
