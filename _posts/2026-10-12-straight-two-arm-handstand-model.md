@@ -131,8 +131,6 @@ This is only a first conclusion, and for now I am not saying whether it is true 
 This post is part of *[the rigid body hypothesis](https://www.slowconvergence.com/blog/series/).
 [Next: an energy perspective on handstand instability →](https://www.slowconvergence.com/energy-perspective-handstand-balance/)*
 
-___
-
 ### Toolbox: nuts and bolts
 
 <div class="note" id="note-rigid" markdown="1">
@@ -182,8 +180,6 @@ ___
 <div class="note" id="note-omega" markdown="1">
 **Angular velocity ($$\omega$$).** How fast the tilt angle changes over time, in rad/s: it is the time derivative of $$\theta$$. It changes sign when the body reverses its swing, and its magnitude is largest when the body crosses the vertical (Figure 3). [↩](#ref-omega){:.note-back aria-label="Back to the text"}
 </div>
-
----
 
 #### Sources and references
 * Frontiers - [*Biomechanical analyses of the handstand: a systematic review*](https://www.frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2025.1694648/full){:target="_blank" rel="noopener noreferrer"}
