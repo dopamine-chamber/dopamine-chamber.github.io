@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 346" width="580" height="346" role="img" aria-labelledby="t d">
+<title id="t">With a delay, only a bounded range of gains is stable</title>
+<desc id="d">Animation on the plane of the two gains, stiffness k_p horizontally and damping k_d vertically. Without delay every point to the right of k_p = mgh would be stable (gray area). With a sensorimotor delay of 0.2 seconds only a bounded region (white) is stable. A dot moves to the right as k_p increases at fixed k_d: first gravity wins, then the body is stable, then the correction is too strong and the body over-corrects.</desc>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:13px;fill:#222}.g{fill:#777}.m{fill:#d41fb4}.dot{animation:slide 7s linear infinite;animation-delay:var(--t,0s)}@keyframes slide{0%{transform:translateX(0)}85%,100%{transform:translateX(376px)}}@media (prefers-reduced-motion:reduce){.dot{animation:none}}</style>
+
+<!-- legend -->
+<rect x="70" y="8" width="14" height="10" fill="#f1f1f1"/>
+<text class="g" x="92" y="17">stable without delay: any k<tspan dy="3" font-size="10">p</tspan><tspan dy="-3"> &gt; mgh, k</tspan><tspan dy="3" font-size="10">d</tspan><tspan dy="-3"> &gt; 0</tspan></text>
+<rect x="70" y="26" width="14" height="10" fill="#fff" stroke="#222" stroke-width="1.2"/>
+<text x="92" y="35">stable with a 0.2 s delay</text>
+
+<g transform="translate(0,26)">
+  <!-- the no-delay region -->
+  <rect x="231.4" y="40" width="308.6" height="230" fill="#f1f1f1"/>
+  <!-- the stable region with delay -->
+  <path d="M231.4,234.9 L231.6,234.8 L232.2,234.7 L233.2,234.4 L234.7,234.1 L236.5,233.7 L238.7,233.1 L241.3,232.5 L244.3,231.7 L247.7,230.9 L251.4,229.9 L255.5,228.9 L259.9,227.8 L264.7,226.6 L269.7,225.3 L275.1,223.9 L280.7,222.4 L286.6,220.8 L292.7,219.1 L299.0,217.4 L305.5,215.5 L312.2,213.6 L319.0,211.6 L326.0,209.5 L333.1,207.4 L340.2,205.2 L347.4,202.9 L354.6,200.5 L361.8,198.1 L368.9,195.6 L376.0,193.0 L383.0,190.4 L389.8,187.7 L396.5,184.9 L403.0,182.2 L409.2,179.3 L415.2,176.4 L420.9,173.5 L426.2,170.5 L431.2,167.5 L435.7,164.4 L439.9,161.3 L443.5,158.2 L446.7,155.1 L449.2,151.9 L451.3,148.7 L452.6,145.5 L453.4,142.3 L453.4,139.0 L452.7,135.8 L451.2,132.6 L448.9,129.3 L445.8,126.1 L441.8,122.8 L436.9,119.6 L431.1,116.4 L424.3,113.2 L416.4,110.0 L407.5,106.8 L397.5,103.7 L386.4,100.6 L374.2,97.5 L360.8,94.5 L346.2,91.5 L330.3,88.6 L313.2,85.7 L294.8,82.8 L275.0,80.0 L253.9,77.3 L231.5,74.6 Z" fill="#fff" stroke="#222" stroke-width="1.5" stroke-linejoin="round"/>
+
+  <!-- axes -->
+  <line x1="70" y1="40" x2="70" y2="270" stroke="#cfcfcf" stroke-width="1"/>
+  <line x1="70" y1="270" x2="540" y2="270" stroke="#cfcfcf" stroke-width="1"/>
+  <path d="M231.4,270 v5 M392.7,270 v5 M70,206.1 h-5 M70,142.2 h-5 M70,78.3 h-5" stroke="#cfcfcf" stroke-width="1" fill="none"/>
+  <g class="g">
+    <text x="231.4" y="290" text-anchor="middle">mgh</text>
+    <text x="392.7" y="290" text-anchor="middle">2 mgh</text>
+    <text x="62" y="274.0" text-anchor="end">0</text>
+    <text x="62" y="210.1" text-anchor="end">250</text>
+    <text x="62" y="146.2" text-anchor="end">500</text>
+    <text x="62" y="82.3" text-anchor="end">750</text>
+    <text x="540" y="308" text-anchor="end">stiffness k<tspan dy="3" font-size="10">p</tspan><tspan dy="-3"> (N·m/rad)</tspan></text>
+    <text x="70" y="34">damping k<tspan dy="3" font-size="10">d</tspan><tspan dy="-3"> (N·m·s/rad)</tspan></text>
+  </g>
+
+  <!-- zone labels -->
+  <text class="g" x="150" y="112" text-anchor="middle">gravity wins</text>
+  <text x="326" y="110.4" text-anchor="middle">stable</text>
+  <text class="g" x="538" y="100" text-anchor="end">over-correcting</text>
+
+  <!-- the sweep of k_p at fixed k_d -->
+  <line x1="152.2" y1="155.0" x2="528.2" y2="155.0" stroke="#bdbdbd" stroke-width="1" stroke-dasharray="2 4"/>
+  <g class="dot"><circle cx="152.2" cy="155.0" r="4.5" fill="#d41fb4"/></g>
+</g>
+</svg>

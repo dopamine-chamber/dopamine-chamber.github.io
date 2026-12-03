@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 224" width="580" height="224" role="img" aria-labelledby="t d">
+<title id="t">The feedback loop of a handstand</title>
+<desc id="d">Animated block diagram. Four blocks form a loop and light up one after the other: sense (tilt θ and angular velocity θ̇), control (the rule τ = −kp θ − kd θ̇), wrists (the torque τ) and body (gravity and τ change the tilt). The new tilt is sensed again and the loop restarts. A bracket marks the sensorimotor delay of about 0.2 seconds, and an arrow marks gravity acting on the body.</desc>
+<style>
+  text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:12px;fill:#222}
+  .lab{font-size:11px;letter-spacing:.12em}
+  .g{fill:#777}
+  .on{opacity:0;animation:pulse 4s linear infinite;animation-delay:calc(var(--t,0s) + var(--d,0s))}
+  @keyframes pulse{0%{opacity:0}3%{opacity:1}21%{opacity:1}26%{opacity:0}100%{opacity:0}}
+  @media (prefers-reduced-motion:reduce){.on{animation:none}}
+</style>
+<defs>
+  <marker id="ah-g" viewBox="0 0 10 10" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M2,1.5 L8,5 L2,8.5" fill="none" stroke="#999" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></marker>
+  <marker id="ah-m" viewBox="0 0 10 10" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M2,1.5 L8,5 L2,8.5" fill="none" stroke="#d41fb4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+
+<!-- gravity acts on the body from outside -->
+<text class="g" x="509" y="22" text-anchor="middle">gravity pushes it away</text>
+<line x1="509" y1="30" x2="509" y2="66" stroke="#777" stroke-width="1.3" marker-end="url(#ah-g)"/>
+
+<!-- delay bracket -->
+<path d="M16,66 V60 H418 V66" fill="none" stroke="#bdbdbd" stroke-width="1"/>
+<text class="g" x="217" y="50" text-anchor="middle">sensorimotor delay ≈ 0.2 s</text>
+
+<!-- blocks -->
+<g fill="none" stroke="#cfcfcf" stroke-width="1.2">
+  <rect x="16" y="70" width="110" height="54"/>
+  <rect x="162" y="70" width="110" height="54"/>
+  <rect x="308" y="70" width="110" height="54"/>
+  <rect x="454" y="70" width="110" height="54"/>
+</g>
+<text class="lab" x="71" y="92" text-anchor="middle">SENSE</text>
+<text class="g" x="71" y="111" text-anchor="middle">θ, θ̇</text>
+<text class="lab" x="217" y="92" text-anchor="middle">CONTROL</text>
+<text class="g" x="217" y="111" text-anchor="middle">−k<tspan dy="3" font-size="9">p</tspan><tspan dy="-3"> θ − k</tspan><tspan dy="3" font-size="9">d</tspan><tspan dy="-3"> θ̇</tspan></text>
+<text class="lab" x="363" y="92" text-anchor="middle">WRISTS</text>
+<text class="g" x="363" y="111" text-anchor="middle">torque τ</text>
+<text class="lab" x="509" y="92" text-anchor="middle">BODY</text>
+<text class="g" x="509" y="111" text-anchor="middle">gravity vs τ</text>
+
+<!-- arrows -->
+<g fill="none" stroke="#999" stroke-width="1.3">
+  <line x1="126" y1="97" x2="160" y2="97" marker-end="url(#ah-g)"/>
+  <line x1="272" y1="97" x2="306" y2="97" marker-end="url(#ah-g)"/>
+  <line x1="418" y1="97" x2="452" y2="97" marker-end="url(#ah-g)"/>
+  <path d="M509,126 V176 H71 V130" marker-end="url(#ah-g)"/>
+</g>
+<text class="g" x="290" y="196" text-anchor="middle">the body moves, and its new tilt is sensed again</text>
+
+<!-- active stage -->
+<g class="on" style="--d:0s">
+  <rect x="16" y="70" width="110" height="54" fill="#d41fb4" fill-opacity=".08" stroke="#d41fb4" stroke-width="1.4"/>
+  <line x1="126" y1="97" x2="160" y2="97" stroke="#d41fb4" stroke-width="1.8" marker-end="url(#ah-m)"/>
+</g>
+<g class="on" style="--d:-3s">
+  <rect x="162" y="70" width="110" height="54" fill="#d41fb4" fill-opacity=".08" stroke="#d41fb4" stroke-width="1.4"/>
+  <line x1="272" y1="97" x2="306" y2="97" stroke="#d41fb4" stroke-width="1.8" marker-end="url(#ah-m)"/>
+</g>
+<g class="on" style="--d:-2s">
+  <rect x="308" y="70" width="110" height="54" fill="#d41fb4" fill-opacity=".08" stroke="#d41fb4" stroke-width="1.4"/>
+  <line x1="418" y1="97" x2="452" y2="97" stroke="#d41fb4" stroke-width="1.8" marker-end="url(#ah-m)"/>
+</g>
+<g class="on" style="--d:-1s">
+  <rect x="454" y="70" width="110" height="54" fill="#d41fb4" fill-opacity=".08" stroke="#d41fb4" stroke-width="1.4"/>
+  <path d="M509,126 V176 H71 V130" fill="none" stroke="#d41fb4" stroke-width="1.8" marker-end="url(#ah-m)"/>
+</g>
+</svg>
