@@ -283,6 +283,9 @@ As $$h$$ increases, that rate softens: a taller athlete does not necessarily fal
 
 So it’s not that one person has to work harder to control the handstand than the other—it’s that they have to do a different kind of work. We need to understand our own model and adopt control strategies that fit it: build good hypotheses about our world, and interact with it using the most efficient tools.
 
+This post is part of [*the rigid body hypothesis*](https://www.slowconvergence.com/blog/series/).
+[Next post →] Coming soon
+
 ### Toolbox: nuts and bolts
 
 <div class="note" id="note-tau" markdown="1">
@@ -328,9 +331,6 @@ So it’s not that one person has to work harder to control the handstand than t
 <div class="note" id="note-lam" markdown="1">
 **Instability rate ($$\lambda$$).** For a point mass at distance $$h$$ with no control, a small tilt grows as $$e^{\lambda t}$$, with $$\lambda = \sqrt{g/h}$$ in s⁻¹: it is the rate at which the fall takes off. It is not the natural frequency $$\omega_n$$ of the controlled body met in the previous post. Since $$\lambda$$ decreases as $$h$$ grows, a taller athlete does not fall faster in angular terms. [↩](#ref-lam){:.note-back aria-label="Back to the text"}
 </div>
-
-This post is part of [*the rigid body hypothesis*](https://www.slowconvergence.com/blog/series/).
-[Next post →] Coming soon
 
 #### Sources and references
 
