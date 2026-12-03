@@ -76,8 +76,7 @@ A simple hanging pendulum is the one whose body is suspended from a fixed point 
 </figure>
 
 <details markdown="1">
-<summary>Side note: what is a cosine, really? Waves and delays</summary>
-
+<summary>Side note: what is a cosine, really? </summary>
 
 A cosine is the simplest way nature has to **repeat itself**. Picture a point travelling around a circle at constant speed and look only at its height: it climbs, falls, and returns to where it started, again and again. Plotted against the angle swept, that height is the cosine curve, the prototype of every *sinusoidal* wave.
 
@@ -91,21 +90,8 @@ A cosine is the simplest way nature has to **repeat itself**. Picture a point tr
 
 That is exactly what $$\cos\theta$$ does in our model - it's the **height of the center of mass** above the pivot: $$h$$ at the top (the handstand), $$0$$ when the body is horizontal, $$-h$$ when it hangs below the pivot. A handstand only ever lives in the very first instants of this curve, close to $$\theta = 0$$.
 
-Shift a cosine in time by a delay $$\Delta t$$ and you get $$\cos\left(\omega (t - \Delta t)\right)$$: same shape, same period, only later. A delay in time is the same thing as a phase shift, $$\varphi = \omega\,\Delta t$$.
-
-This is what happens between our fingers and our brain. The tilt is sensed (vision, the vestibular system, receptors in skin and muscles), the signal travels along the nerves, it is processed, and finally the muscles have to build up force. The correction that reaches the floor is a copy of what the body was doing a moment ago, not of what it is doing now.
-
-Every biological system that senses and reacts works with delays. If the delay is short compared with the period of the sway, the correction still arrives in time. As the delay grows, the correction drifts out of step with the tilt, and a push meant to help can end up pushing the wrong way. How a system behaves with this kind of late feedback is the subject of the next post, [Error is data: the damped oscillator](https://www.slowconvergence.com/handstand-balance-damped-oscillator/).
-
-<figure>
-  <picture>
-    <source srcset="/assets/img/energy_perspective/cosine_delay.webp" type="image/webp">
-    <img src="/assets/img/energy_perspective/cosine_delay.gif" width="580" height="315" loading="lazy" alt="Animation of two waves drawn over two periods: a violet cosine signal and a magenta copy shifted later in time. A bracket marks the delay between their peaks, and two dots travel along the curves.">
-  </picture>
-  <figcaption>Animation 2. The same cosine, delayed. The response (magenta) has the same shape as the signal (violet) but reaches every peak and every zero crossing a time <em>Δt</em> later, equivalent to a phase shift <em>φ</em> = <em>ωΔt</em>. Here <em>φ</em> = 60°, i.e. one sixth of a period.</figcaption>
-</figure>
-
 </details>
+<br>
 
 I understand this may sound tedious and long-winded, but there is a reason why understanding the difference between the hanging pendulum model and the inverted pendulum model matters. Yet, waves are beautiful to see.
 
