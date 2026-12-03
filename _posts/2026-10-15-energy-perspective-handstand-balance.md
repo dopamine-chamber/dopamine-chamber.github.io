@@ -54,6 +54,8 @@ $$
 \text{EP} \approx m \cdot g \cdot h \cdot \left(1 - \frac{\theta^2}{2}\right)
 $$
 
+The body is like a ball on top of a hill: any small perturbation would make it roll down: the upright position is an unstable equilibrium.
+
 <figure>
   <picture>
     <source srcset="/assets/img/energy_perspective/cosine_parabola.webp" type="image/webp">
@@ -61,8 +63,6 @@ $$
   </picture>
   <figcaption>Figure 1. The parabola <em>1 − θ²/2</em> (dashed magenta) approximates the cosine (solid violet) near the handstand. The markers sweep outward from <em>θ</em> = 0: in the shaded region the two curves are practically indistinguishable, while farther away the gap opens and the parabola falls below the cosine. The gap grows like <em>θ</em>⁴/24, the first term of the series <em>cos θ</em> = 1 − <em>θ</em>²/2 + <em>θ</em>⁴/24 − … that the parabola leaves out.</figcaption>
 </figure>
-
-The body is like a ball on top of a hill: any small perturbation would make it roll down: the upright position is an unstable equilibrium.
 
 # Considerations on handstand instability 
 
