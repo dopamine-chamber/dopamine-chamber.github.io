@@ -75,9 +75,42 @@ A simple hanging pendulum is the one whose body is suspended from a fixed point 
   <figcaption>Figure 3. Motion of the simple pendulum. For small oscillations, its motion it's a simple harmonic motion. <em>τ</em>.</figcaption>
 </figure>
 
-I understand this may sound tedious and long-winded, but there is a reason why understanding the difference between the hanging pendulum model and the inverted pendulum model matters.
+<details markdown="1">
+<summary>Side note: what is a cosine, really? Waves and delays</summary>
 
-*And in case you didn't know, I love waves.*
+A cosine is the simplest way nature has to **repeat itself**. Picture a point travelling around a circle at constant speed and look only at its height: it climbs, falls, and returns to where it started, again and again. Plotted against the angle swept, that height is the cosine curve, the prototype of every *sinusoidal* wave.
+
+<figure>
+  <picture>
+    <source srcset="/assets/img/energy_perspective/cosine_wave.webp" type="image/webp">
+    <img src="/assets/img/energy_perspective/cosine_wave.gif" width="580" height="282" loading="lazy" alt="Animation of a point moving around a circle starting from the top. A dashed line projects its height onto a graph on the right, where the violet cosine curve is drawn as the angle goes from 0 to 2 pi.">
+  </picture>
+  <figcaption>Animation 1. A cosine is the height of a point moving around a circle at constant speed. With <em>θ</em> measured from the vertical, <em>θ</em> = 0 is the handstand: the point sits at the top and the height is at its maximum.</figcaption>
+</figure>
+
+That is exactly what $$\cos\theta$$ does in our model. Measured from the vertical, $$h\cos\theta$$ is the **height of the center of mass** above the pivot: $$h$$ at the top (the handstand), $$0$$ when the body is horizontal, $$-h$$ when it hangs below the pivot. A handstand only ever lives in the very first instants of this curve, close to $$\theta = 0$$.
+
+A sine is the same wave, just started a quarter of a turn later: $$\sin\theta = \cos\left(\theta - \tfrac{\pi}{2}\right)$$. Stretch it, squash it, shift it, and you get every sinusoidal wave. Three numbers describe them all: the amplitude (how high), the period (how long it takes to repeat) and the phase (where it starts).
+
+**When the same wave arrives late**
+
+Shift a cosine in time by a delay $$\Delta t$$ and you get $$\cos\left(\omega (t - \Delta t)\right)$$: same shape, same period, only later. A delay in time is the same thing as a phase shift, $$\varphi = \omega\,\Delta t$$.
+
+This is what happens between our fingers and our brain. The tilt is sensed (vision, the vestibular system, receptors in skin and muscles), the signal travels along the nerves, it is processed, and finally the muscles have to build up force. The correction that reaches the floor is a copy of what the body was doing a moment ago, not of what it is doing now.
+
+It is not a quirk of handstands: every biological system that senses and reacts works with delays. If the delay is short compared with the period of the sway, the correction still arrives in time. As the delay grows, the correction drifts out of step with the tilt, and a push meant to help can end up pushing the wrong way. How a system behaves with this kind of late feedback is the subject of the next post, [Error is data: the damped oscillator](https://www.slowconvergence.com/handstand-balance-damped-oscillator/).
+
+<figure>
+  <picture>
+    <source srcset="/assets/img/energy_perspective/cosine_delay.webp" type="image/webp">
+    <img src="/assets/img/energy_perspective/cosine_delay.gif" width="580" height="315" loading="lazy" alt="Animation of two waves drawn over two periods: a violet cosine signal and a magenta copy shifted later in time. A bracket marks the delay between their peaks, and two dots travel along the curves.">
+  </picture>
+  <figcaption>Animation 2. The same cosine, delayed. The response (magenta) has the same shape as the signal (violet) but reaches every peak and every zero crossing a time <em>Δt</em> later, equivalent to a phase shift <em>φ</em> = <em>ωΔt</em>. Here <em>φ</em> = 60°, i.e. one sixth of a period.</figcaption>
+</figure>
+
+</details>
+
+I understand this may sound tedious and long-winded, but there is a reason why understanding the difference between the hanging pendulum model and the inverted pendulum model matters. Yet, waves are beautiful to see.
 
 Under this regime, its [angular velocity](#note-omega){:#ref-omega .note-ref} continuously changes direction at the oscillation limits and varies in magnitude, reaching its maximum as the system crosses the vertical reference line.
 
