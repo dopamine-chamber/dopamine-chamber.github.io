@@ -14,7 +14,7 @@ last_modified_at: 2026-12-02
 series_order: 1
 ---
 
-## Why this blog?
+# Why this blog?
 
 Just like everything else on Earth, handstands are bound by gravity, and being upside down makes it way more annoying.
 
@@ -34,7 +34,7 @@ The same applies to finding motivation in others' experiences. Finding reassuran
 In both cases, in handstands, time spent practicing is a decisive variable in reaching one's goal. For this reason, it's important to go across this journey with the right amount of self-denial.
 And a bit of rage.
 
-## A first model of handstand balance
+# A first model of handstand balance
 
 We can also admit that a strict handstand (a two-hand handstand with legs together) has a fairly simple physical model built around:
 
@@ -77,7 +77,7 @@ This is what moves us from a purely explanatory level to the actual experience o
 
 Actually, being upside down is not what we evolved for, and I'm fascinated by its ability to reorganize and adapt, even when faced with such an unusual, functionally useless, mentally draining and frustrating task.
 
-## Understanding models 
+# Understanding models 
 
 What we just did above is describe a problem through a model - a simplified formalization of a real phenomenon, expressed in a language that can be analyzed and that retains only the relevant variables, and that works only under certain conditions. 
 
