@@ -42,14 +42,6 @@ Let:
 
 The CoP can only lie within the hand footprint.This is where the problem changes character: once the CoP is introduced, balance is no longer only about where the body is, but also about where the body is able to push against the ground (Figure 1).
 
-<figure>
-  <img src="/assets/img/cop/handstand_center_of_pressure_model.gif"
-       alt="centre of mass vs centre of pressure">
-  <figcaption markdown="span">
-    Figure 1. Centre of mass (CoM), centre of pressure (CoP) and hand footprint.
-  </figcaption>
-</figure>
-
 At every instant, the model is defined by two quantities:
 
 - the position of the **centre of mass (CoM)** relative to the wrists, determining how gravity tends to tilt the body
@@ -90,14 +82,6 @@ To ground the math in a concrete athlete, we start with a reference model:
 * Body height $$H$$: 1.75 m
 * Hand length: 20 cm
 * Hand footprint: 2 cm behind the wrist to 18 cm in front of it
-
-<figure>
-  <img src="/assets/img/cop/maps_cop_com.png"
-       alt="Loads per wrist as functions of CoP and CoM">
-  <figcaption markdown="span">
-    Figure 2. Heat maps of the vertical force, shear force, resultant force and wrist moment as functions of CoP and CoM. Loads per wrist as functions of CoP (horizontal axis) and CoM (vertical axis), both relative to the wrist. Dashed line: CoM = CoP. Dotted lines: hand edges. White square: region where equilibrium is feasible, with CoM and CoP both inside the hand.
-  </figcaption>
-</figure>
 
 Explaining these four panels:
 
@@ -152,14 +136,6 @@ Near equilibrium, every centimetre of offset adds roughly 2.7 N of shear force p
 Interestingly, vertical force ($$F_y$$) is far less sensitive. Across most of the feasible region, it stays close to the static 343 N per wrist, shifting by only a few percent. In other words, big differences in wrist loading come mainly from **wrist moments and shear forces**, not from dramatic swings in vertical force.
 
 To see how balance behaves in motion, we simulate a small forward nudge from rest: an initial tilt of $$0.04\ \mathrm{rad}$$ (about $$2.3^\circ$$, or roughly 4 cm of horizontal CoM shift). We test four starting CoM positions along the hand and consider a trial a fall if body tilt passes $$0.35\ \mathrm{rad}$$ (about $$20^\circ$$), tracking both the body’s trajectory and the resulting wrist loads.
-
-<figure>
-  <img src="/assets/img/cop/active_balance_simulation.png"
-       alt="Active balance after an initial perturbation of 2.3°">
-  <figcaption markdown="span">
-    Figure 3. Active balance with a saturated CoP controller after an initial perturbation of 2.3°, for four reference CoM positions (1, 6, 10 and 15 cm). Grey band: hand footprint.
-  </figcaption>
-</figure>
 
 Three clear takeaways stand out:
 
@@ -227,14 +203,6 @@ Once again, the trade-off is clear: *lower wrist load and wider balance margins 
 In the handbalancing world, ask whether taller people struggle more with handstands and the answer arrives almost before the question finishes—obvious, settled, woven into gym lore. This brings us back to the quiet thread running beneath the whole article: does body height really matter, or are we just looking at a different kind of weather?
 
 As someone who loves learning through experience, I need to measure this rather than merely inherit it. So let’s trace the heat maps again—our balance space—through my own coordinates: 47 kg, 150 cm tall, CoM at 0.86 m from the wrist, and a 13 cm hand footprint (from roughly -1.3 cm behind the wrist to +11.7 cm at the fingertips).
-
-<figure>
-  <img src="/assets/img/cop/maps_cop_com_47kg.webp"
-       alt="Loads per wrist for a 47 kg athlete with a 13 cm hand footprint">
-  <figcaption markdown="span">
-    Figure 4. Heat maps of vertical force ($$F_y$$), shear force ($$F_x$$), resultant force ($$R$$), and wrist moment ($$M_w$$) per wrist for a 47 kg athlete ($$H = 1.50\text{ m}$$, $$h = 0.86\text{ m}$$, hand footprint from about $$-1.3\text{ cm}$$ to $$+11.7\text{ cm}$$). Dashed line: CoM = CoP. Dotted lines: hand edges. White square: feasible balance region.
-  </figcaption>
-</figure>
 
 On the force side, the discount is immediate: static vertical load drops to around 230 N per wrist, and even reaching all the way to the fingertips (11.7 cm) costs roughly 27 N·m of wrist moment—less than what the 70 kg model pays near mid-hand. At the same time, the white square narrows to a 13 cm window (only 6.5 cm of symmetric margin from its center at 5.2 cm), and a lower CoM means faster angular acceleration whenever you drift. The result is a handstand that is physically much more economical, yet geometrically much more demanding than the 70 kg model. Put simply, your handstand lives in a regime where strength costs almost nothing, but precision is everything.
 
