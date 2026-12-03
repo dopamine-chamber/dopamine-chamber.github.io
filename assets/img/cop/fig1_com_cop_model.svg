@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 290" width="580" height="290" role="img" aria-labelledby="t d">
+<title id="t">Centre of mass and centre of pressure</title>
+<desc id="d">Animation. A rigid body sways about the wrist. Gravity acts at the centre of mass (ink dot) and pulls it away from the wrist; the floor pushes up at the centre of pressure (magenta triangle) under the hand. The centre of pressure leads the body: it moves ahead of the centre of mass when the body drifts toward the fingers, and behind it when the body drifts toward the palm. The drawing is not to scale: the hand is enlarged.</desc>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:13px;fill:#222}.g{fill:#777}.m{fill:#d41fb4}.s{font-size:11px}.sw,.dx,.cx,.db,.cb{animation-duration:2s;animation-timing-function:cubic-bezier(.37,0,.63,1);animation-iteration-count:infinite;animation-direction:alternate;animation-delay:var(--t,0s)}
+.cx,.cb{animation-delay:calc(var(--t,0s) - .35s)}
+.sw{transform-origin:230px 220px;transform:rotate(-10deg);animation-name:sw}
+.dx{transform:translateX(-26.0px);animation-name:dx}
+.cx{transform:translateX(-40px);animation-name:cx}
+.db{transform:scaleX(-26.0);animation-name:db}
+.cb{transform:scaleX(-40);animation-name:cb}
+@keyframes sw{to{transform:rotate(10deg)}}
+@keyframes dx{to{transform:translateX(26.0px)}}
+@keyframes cx{to{transform:translateX(40px)}}
+@keyframes db{to{transform:scaleX(26.0)}}
+@keyframes cb{to{transform:scaleX(40)}}
+@media (prefers-reduced-motion:reduce){.sw,.dx,.cx,.db,.cb{animation:none}}</style><defs>
+<marker id="ai" viewBox="0 0 10 10" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M2,1.5 L8,5 L2,8.5" fill="none" stroke="#222" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="am" viewBox="0 0 10 10" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M2,1.5 L8,5 L2,8.5" fill="none" stroke="#d41fb4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<line x1="130" y1="220" x2="440" y2="220" stroke="#cfcfcf" stroke-width="1"/>
+<line x1="218" y1="220" x2="338" y2="220" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<line x1="230" y1="60" x2="230" y2="220" stroke="#bdbdbd" stroke-width="1" stroke-dasharray="4 4"/>
+<g class="sw"><line x1="230" y1="220" x2="230" y2="45" stroke="#222" stroke-width="2.2" stroke-linecap="round"/><circle cx="230" cy="70" r="5.5" fill="#222"/></g>
+<circle cx="230" cy="220" r="3.5" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<g class="dx"><line x1="230" y1="82" x2="230" y2="122" stroke="#222" stroke-width="1.4" marker-end="url(#ai)"/><text x="238" y="112">mg</text></g>
+<g class="cx"><path d="M230,220 l-6,10 h12 z" fill="#d41fb4"/><line x1="230" y1="204" x2="230" y2="164" stroke="#d41fb4" stroke-width="1.6" marker-end="url(#am)"/><text class="m" x="238" y="190">F<tspan dy="3" font-size="10">y</tspan><tspan dy="-3"></tspan></text></g>
+<g transform="translate(230,238)"><line class="db" x1="0" y1="0" x2="1" y2="0" stroke="#222" stroke-width="1.6" vector-effect="non-scaling-stroke"/></g>
+<g transform="translate(230,250)"><line class="cb" x1="0" y1="0" x2="1" y2="0" stroke="#d41fb4" stroke-width="1.6" vector-effect="non-scaling-stroke"/></g>
+<text class="g" x="206" y="242" text-anchor="end"><tspan font-style="italic">d</tspan></text>
+<text class="m" x="206" y="254" text-anchor="end"><tspan font-style="italic">c</tspan></text>
+<text class="g s" x="212" y="276" text-anchor="end">palm · belly</text><text class="g s" x="344" y="276">fingers · back</text>
+<text class="g s" x="230" y="296" text-anchor="middle"></text>
+<g transform="translate(400,64)">
+<circle cx="4" cy="0" r="4.5" fill="#222"/><text x="16" y="4">centre of mass (CoM)</text><text class="g s" x="16" y="20">where gravity acts</text>
+<path d="M4,48 l-5,9 h10 z" fill="#d41fb4"/><text x="16" y="56">centre of pressure (CoP)</text><text class="g s" x="16" y="72">where the floor pushes</text>
+<text class="g s" x="0" y="100">d, c: offsets from the wrist</text><text class="g s" x="0" y="116">not to scale: hand enlarged</text></g>
+</svg>
