@@ -174,40 +174,42 @@ This post is part of *[the rigid body hypothesis](https://www.slowconvergence.co
 
 ### Toolbox: nuts and bolts
 
-<div class="note" id="note-dot" markdown="1">
-**Dot notation.** $$\dot{\theta}$$ and $$\ddot{\theta}$$ are the first and second time derivatives of the tilt angle. $$\dot{\theta} = \omega$$ is the angular velocity (rad/s), and $$\ddot{\theta} = \alpha$$ is the angular acceleration (rad/s²). [↩](#ref-dot){:.note-back aria-label="Back to the text"}
-</div>
+### Toolbox: nuts and bolts
 
-<div class="note" id="note-ke" markdown="1">
-**Rotational kinetic energy ($$E_k$$).** The energy of rotation about a pivot or axis, defined for a rigid body as $$E_k = \frac{1}{2}I_0\omega^2$$ (or $$\frac{1}{2}I\dot{\theta}^{\,2}$$). [↩](#ref-ke){:.note-back aria-label="Back to the text"}
-</div>
-
-<div class="note" id="note-conservative" markdown="1">
-**Conservative force.** A force whose work depends only on the start and end positions, allowing it to be described by a potential energy function. Gravity is a conservative force. [↩](#ref-conservative){:.note-back aria-label="Back to the text"}
+<div class="note" id="note-unstable" markdown="1">
+**Unstable equilibrium.** A state in which the net torque is zero, so nothing moves, but which a small disturbance is enough to leave: once the system starts to drift away, the forces involved push it even further. The handstand is the textbook case: the body can in principle stay perfectly upright, but the slightest tilt produces a torque that increases that very tilt. In energy terms an unstable equilibrium sits at a local maximum of potential energy, the top of the hill, while a stable one sits at a minimum, the bottom of a bowl. This is why the inverted pendulum cannot be held by doing nothing: the upright position is not a place where the body can rest, it is a place the wrists have to keep recreating (Figure 1 shows the shape of the hill near its top). [↩](#ref-unstable){:.note-back aria-label="Back to the text"}
 </div>
 
 <div class="note" id="note-pe" markdown="1">
-**Gravitational potential energy and reference level.** The energy stored due to position in a gravitational field. Only energy differences matter, so the zero reference level can be chosen freely; here it corresponds to the upright position. [↩](#ref-pe){:.note-back aria-label="Back to the text"}
+**Gravitational potential energy (PE).** The energy stored in a body by its position in a gravitational field, in joules. It is stored in the sense that it is completely recoverable: let the body move to a lower configuration and the same energy comes back as motion. Only differences in PE have physical meaning, so the zero can be placed wherever is most convenient: here it is the height of the pivot, so a CoM at height $$h\cos\theta$$ above the wrists stores $$mgh\cos\theta$$, which is the maximum, $$mgh$$, when the body is upright and zero when it lies horizontal. What matters for balance is not the value but the shape of this function: a cosine with its peak exactly at the handstand (Figure 1). [↩](#ref-pe){:.note-back aria-label="Back to the text"}
 </div>
 
-<div class="note" id="note-unstable" markdown="1">
-**Unstable equilibrium.** An equilibrium state that a small disturbance causes the system to leave. For the inverted pendulum, the upright handstand corresponds to a local maximum of potential energy ($$E_p$$). [↩](#ref-unstable){:.note-back aria-label="Back to the text"}
+<div class="note" id="note-conservative" markdown="1">
+**Conservative force.** A force whose work depends only on where the motion starts and where it ends, not on the path in between: lift a weight, bring it back to the start, and the total work done by gravity is zero. This is exactly the property that allows us to define a potential energy for it, and to treat energy as something that is borrowed and returned, never lost. Gravity is conservative; friction is the classic counterexample, because it dissipates energy as heat and the path matters. The torque produced by the wrists is not conservative either: it comes from muscles driven by the nervous system and it can add or remove energy, which is why it will be able to reshape the hill instead of just sitting on it (see the next post). [↩](#ref-conservative){:.note-back aria-label="Back to the text"}
 </div>
 
-<div class="note" id="note-l" markdown="1">
-**Angular momentum ($$L$$).** The physical quantity that measures the rotational state of a body. For a rigid body rotating about a fixed axis, $$L = I\omega$$, where $$I$$ is the moment of inertia ($$\mathrm{kg \cdot m^2}$$) and $$\omega$$ is the angular velocity ($$\mathrm{rad/s}$$). Its SI unit is $$\mathrm{kg \cdot m^2/s}$$. [↩](#ref-l){:.note-back aria-label="Back to the text"}
-</div>
-
-<div class="note" id="note-j" markdown="1">
-**Angular impulse ($$J_{\text{ang}}$$ / $$\vec{J}_{\theta}$$).** The effect of a torque applied over a time interval, equal to the change in angular momentum ($$\Delta L$$). Its SI unit is $$\mathrm{N \cdot m \cdot s}$$, equivalent to $$\mathrm{kg \cdot m^2/s}$$. [↩](#ref-j){:.note-back aria-label="Back to the text"}
+<div class="note" id="note-ke" markdown="1">
+**Rotational kinetic energy (KE).** The energy a body has because it is rotating about a pivot, in joules: $$KE = \frac{1}{2}I\omega^2$$. It is the rotational version of $$\frac{1}{2}mv^2$$, with the moment of inertia taking the place of mass and the angular velocity the place of speed. Being squared, it is never negative and it grows fast: doubling the angular velocity quadruples it. In the handstand it is the account where the lost potential energy ends up: with no control and no dissipation, $$E = KE + PE$$ stays constant, so every drop in PE reappears as a rise in KE, and this is why the fall accelerates (Figure 2). In a real fall some energy is lost to friction and deformation, which the model ignores. [↩](#ref-ke){:.note-back aria-label="Back to the text"}
 </div>
 
 <div class="note" id="note-inertia-l" markdown="1">
-**Moment of inertia ($$I$$).** Rotational counterpart of mass in $$\mathrm{kg \cdot m^2}$$, governing how much torque is needed to change angular velocity and linking rotational kinetic energy and angular momentum to $$\omega$$. [↩](#ref-inertia-l){:.note-back aria-label="Back to the text"}
+**Moment of inertia ($$I$$).** How strongly a body resists changes in its rotation about a given point, in kg·m²: the rotational counterpart of mass. It depends not only on how much mass there is but on how far it sits from the pivot, so the same body is harder to set in motion, or to stop, when its mass is farther from the wrists. In this post it is the factor that converts angular velocity into energy, $$KE = \frac{1}{2}I\omega^2$$, and into angular momentum, $$L = I\omega$$. For all the mass concentrated at the CoM, at distance $$h$$ from the wrists, it would be approximately $$mh^2$$, a simplification we will use later. [↩](#ref-inertia-l){:.note-back aria-label="Back to the text"}
+</div>
+
+<div class="note" id="note-dot" markdown="1">
+**Dot notation.** A shorthand for derivatives with respect to time, that is, for how fast something changes: one dot for the first derivative, two for the second. Applied to the tilt angle, $$\dot{\theta}$$ is the angular velocity $$\omega$$ (rad/s) and $$\ddot{\theta}$$ is the angular acceleration $$\alpha$$ (rad/s²). It lets us describe the whole motion with a single variable, $$\theta(t)$$, and its derivatives: in the next posts $$\ddot{\theta}$$ is the left-hand side of the equation, and the story is everything that goes on the right. Do not confuse it with $$\frac{dPE}{d\theta}$$, earlier in the post, which is a derivative with respect to the angle, not to time: it measures how steep the hill is, not how fast we are going down it. [↩](#ref-dot){:.note-back aria-label="Back to the text"}
 </div>
 
 <div class="note" id="note-omega-l" markdown="1">
-**Angular velocity ($$\omega$$).** Rate of change of the tilt angle over time in $$\mathrm{rad/s}$$ ($$\omega = \dot{\theta}$$). [↩](#ref-omega-l){:.note-back aria-label="Back to the text"}
+**Angular velocity ($$\omega$$).** How fast the tilt angle changes over time, in rad/s: $$\omega = \dot{\theta}$$. It is the rotational counterpart of speed, and its sign tells the direction of the rotation. At the top of the hill it is close to zero, which is why a handstand looks still; as the body falls it grows, fed by the potential energy that is being lost ($$KE \propto \omega^2$$). It is a single number for the whole body only because the body is rigid: every point rotates with the same $$\omega$$, and what changes from point to point is the linear speed, $$v = \omega r$$, which grows with the distance $$r$$ from the wrists. So the feet always move faster than the hips. [↩](#ref-omega-l){:.note-back aria-label="Back to the text"}
+</div>
+
+<div class="note" id="note-l" markdown="1">
+**Angular momentum ($$L$$).** The quantity that measures how much rotation a body carries about a pivot, and how hard it would be to stop it. For a rigid body rotating about a fixed axis $$L = I\omega$$, in kg·m²/s: the rotational counterpart of linear momentum, $$mv$$. It depends on inertia as well as on speed, so the same $$\omega$$ means more angular momentum for a body with a larger $$I$$. It changes only when a net torque acts on the body: gravity makes it grow while the body falls, and the wrists have to produce the opposite change to stop it. That accumulated change is the angular impulse. [↩](#ref-l){:.note-back aria-label="Back to the text"}
+</div>
+
+<div class="note" id="note-j" markdown="1">
+**Angular impulse ($$\vec{J}_{\theta}$$).** The effect of a torque applied over a time interval, equal to the change in angular momentum it produces: $$\vec{J}_{\theta} = \int \vec{\tau}\,dt = \Delta\vec{L}$$. Its unit is N·m·s, which is the same as kg·m²/s, the unit of $$L$$: no coincidence, they are the same quantity seen from two sides. Think of pushing a swing: what counts is not only how hard you push but for how long. This is what a handbalancer controls with fingers and palms (Figures 3 and 4): a gentle correction caught early and a sharp rescue caught late can deliver the same impulse, but the second one needs a much higher peak torque, and the torque available at the wrists is limited (more on this in the next posts). [↩](#ref-j){:.note-back aria-label="Back to the text"}
 </div>
 
 #### Sources and references
