@@ -59,9 +59,9 @@ Usually, writing out the physics of a handstand gets messy because of all the un
 In our model, positive shear force is defined toward the fingers, that is, in the direction of the body's horizontal acceleration. Since the model is symmetric, the total load is assumed to be shared equally between the two hands, and all reported values refer to a single wrist.
 Around the wrist, gravity pulls the CoM towards the fingers (at horizontal distance $$d = h\sin\theta$$) with a tipping torque $$mg\,d$$, while the ground reaction force pushes up at the CoP (at distance $$c$$) with a counter-torque $$F_y\,c$$. That gives us the rotational equation for angular acceleration $$\ddot{\theta}$$:
 
-$$I\ddot{\theta} = mg\,d - F_y\,c$$
+$$I_O\ddot{\theta} = mg\,d - F_y\,c$$
 
-where $$I$$ is the [moment of inertia](#note-i){:#ref-i .note-ref} about the wrist.
+where $$I_O$$ is the [moment of inertia](#note-i){:#ref-i .note-ref} about the wrist.
 
 Meanwhile, linear motion links the body’s acceleration to the external forces: 
 * horizontally: $$m\ddot{x}_{\text{CoM}} = F_x$$ (with $$\ddot{x}_{\text{CoM}}$$ coming from the geometry of $$\theta$$)
@@ -78,11 +78,9 @@ In practical terms, this means we don't need to measure complex internal muscle 
 - the *resultant force* $$R=\sqrt{F_x^2+F_y^2}$$;
 - the *[wrist moment](#note-mw){:#ref-mw .note-ref}* $$M_w$$, representing the torque that must be sustained by the wrist structures and surrounding muscles.
 
-## The heat map: the space where you can feel the balance
+## The balance space: where you can feel the balance
 
-Rather than evaluating the equations for only one posture, we solve them across an entire grid of CoM and CoP locations. The result is a map showing how wrist loads shift throughout the balance space, revealing not only whether a posture is dynamically stable, but also how costly it is for the wrists (Figure 2).
-
-<!-- Figure 2: the four-panel heat map (generated in Python) goes here; its markup is missing from this file -->
+Rather than evaluating the equations for only one posture, we solve them across an entire grid of CoM and CoP locations. The result is a map of the balance space (Figure 2), showing how wrist loads shift throughout it and revealing not only whether a posture is dynamically stable, but also how costly it is for the wrists.
 
 To ground the math in a concrete athlete, we start with a reference model:
 
@@ -92,12 +90,12 @@ To ground the math in a concrete athlete, we start with a reference model:
 * Hand length: 20 cm
 * Hand footprint: 2 cm behind the wrist to 18 cm in front of it
 
-Explaining these four panels:
+Let us read this map one idea at a time:
 
 #### 1. The white square: where balance lives
 {: style="text-align: left;"}
 
-Start with the white square in the middle of each panel. It defines the entire region where balance is physically possible, with both CoM and CoP inside the hand footprint (Figure 3):
+Start with the white square in the middle of the map. It defines the entire region where balance is physically possible, with both CoM and CoP inside the hand footprint (Figure 2):
 
 * To correct a **fall towards the fingers**, the CoP must move in front of the CoM by pressing through the fingers
 * To correct a **fall towards the palm**, the CoP must move behind the CoM by loading the heel of the hand
@@ -106,8 +104,8 @@ Start with the white square in the middle of each panel. It defines the entire r
 Whether you actually have that correction available depends on how much physical room remains between your CoM and the edges of your hand. As we will see next, *this geometric boundary turns out to be even more limiting than the raw magnitude of the forces themselves*.
 
 <figure>
-  <img src="/assets/img/cop/fig3_balance_square.svg" alt="Plane of CoM position and CoP position with a white square for the hand footprint and the equilibrium diagonal">
-  <figcaption>Figure 3 - The white square: both CoM and CoP must lie inside the hand. The dot follows a 4 cm nudge from two reference positions: with the CoM at 8 cm the CoP can brake it; at 15 cm it would have to leave the hand.</figcaption>
+  <img src="/assets/img/cop/fig2_balance_square.svg" alt="Map of CoM position (horizontal) and CoP position (vertical) with a white square for the hand footprint and the equilibrium diagonal, and four marked states each shown on the hand">
+  <figcaption>Figure 2 - The white square. Each point of the map is a pair of positions: how far the CoM is from the wrist (across) and how far the CoP is (up). The strips on the right show four of these pairs on the hand. Both points must lie inside the hand: when balance would need a CoP beyond the fingertips (D), the body falls.</figcaption>
 </figure>
 
 #### 2. In static equilibrium, your wrists carry torque (not extra vertical weight)
@@ -125,12 +123,12 @@ $$
 M = \frac{mg}{2}c \approx 3.4\ \text{N·m per cm of } c.
 $$
 
-Putting the CoP at 9 cm gives about 30.9 N·m per wrist, whereas pushing all the way to the fingertips (18 cm) roughly doubles that to 62 N·m. Look at the lower-right panel: the iso-lines run vertically. That tells us the wrist moment depends primarily on the CoP position itself, so even when perfectly balanced, holding farther toward the fingers directly increases the torque your wrists and forearm muscles have to sustain.
+Putting the CoP at 9 cm gives about 30.9 N·m per wrist, whereas pushing all the way to the fingertips (18 cm) roughly doubles that to 62 N·m. On the map, the lines of equal wrist moment run vertically. That tells us the wrist moment depends primarily on the CoP position itself, so even when perfectly balanced, holding farther toward the fingers directly increases the torque your wrists and forearm muscles have to sustain.
 
 #### 3. Away from equilibrium, shear force takes over
 {: style="text-align: left;"}
 
-As soon as the CoM and CoP separate, horizontal shear force ($$F_x$$) becomes the key player. Its iso-lines run parallel to the diagonal $$d = c$$ because, to first approximation, it is the offset between the two positions:
+As soon as the CoM and CoP separate, horizontal shear force ($$F_x$$) becomes the key player. Its lines of equal value run parallel to the diagonal $$d = c$$ because, to first approximation, it is the offset between the two positions:
 
 $$
 d - c
@@ -149,11 +147,11 @@ Near equilibrium, every centimetre of offset adds roughly 2.7 N of shear force p
 
 Interestingly, vertical force ($$F_y$$) is far less sensitive. Across most of the feasible region, it stays close to the static 343 N per wrist, shifting by only a few percent. In other words, big differences in wrist loading come mainly from **wrist moments and shear forces**, not from dramatic swings in vertical force.
 
-To see how balance behaves in motion, we simulate a small nudge from rest towards the fingers: an initial tilt of $$0.04\ \mathrm{rad}$$ (about $$2.3^\circ$$, or roughly 4 cm of horizontal CoM shift). We test four starting CoM positions along the hand and consider a trial a fall if body tilt passes $$0.35\ \mathrm{rad}$$ (about $$20^\circ$$), tracking both the body’s trajectory and the resulting wrist loads.
+To see how balance behaves in motion, we simulate a small nudge from rest towards the fingers: an initial tilt of $$0.04\ \mathrm{rad}$$ (about $$2.3^\circ$$, or roughly 4 cm of horizontal CoM shift). We test four starting CoM positions along the hand and consider a trial a fall if body tilt passes $$0.35\ \mathrm{rad}$$ (about $$20^\circ$$), tracking both the body’s trajectory and the resulting wrist loads (Figure 3).
 
 <figure>
-  <img src="/assets/img/cop/fig4_nudge_simulation.svg" alt="Simulated CoM shift and CoP position over two seconds for a 4 cm nudge, with the 15 cm case falling after 1.3 seconds">
-  <figcaption>Figure 4 - Simulated nudge. Top: CoM shift from the reference. Bottom: CoP position. The CoP rule is a simple proportional-derivative one, with the CoP limited to the hand; at 15 cm it saturates at the fingertips and the body falls.</figcaption>
+  <img src="/assets/img/cop/fig3_nudge_simulation.svg" alt="Simulated CoM shift and CoP position over two seconds for a 4 cm nudge, with the 15 cm case falling after 1.3 seconds">
+  <figcaption>Figure 3 - Simulated nudge. Top: CoM shift from the reference. Bottom: CoP position. The CoP rule is a simple proportional-derivative one, with the CoP limited to the hand; at 15 cm it saturates at the fingertips and the body falls.</figcaption>
 </figure>
 
 Three clear takeaways stand out:
@@ -209,11 +207,11 @@ A nudge of 4 cm is just one test. How far can the body lean before recovery beco
   <strong>Table 1.</strong> Recoverable CoM displacement (within ~0.1 cm resolution) and baseline wrist moment per wrist across four reference CoM positions.
 </p>
 
-The rule is remarkably clean: your recovery margin towards the fingers matches the distance from your reference CoM to the fingertips, and your margin towards the palm matches the distance to the heel of the hand (Figure 5). Balance is recoverable as long as the CoM can still be pulled back within the hand footprint.
+The rule is remarkably clean: your recovery margin towards the fingers matches the distance from your reference CoM to the fingertips, and your margin towards the palm matches the distance to the heel of the hand (Figure 4). Balance is recoverable as long as the CoM can still be pulled back within the hand footprint.
 
 <figure>
-  <img src="/assets/img/cop/fig5_recovery_margin.svg" alt="Four hands with the CoM at 3, 8, 9 and 15 cm and the recovery margin on each side">
-  <figcaption>Figure 5 - Table 1 as a picture: the margin towards the fingers is the distance from the CoM to the fingertips, the margin towards the palm is the distance to the heel of the hand.</figcaption>
+  <img src="/assets/img/cop/fig4_recovery_margin.svg" alt="Four hands with the CoM at 3, 8, 9 and 15 cm and the recovery margin on each side">
+  <figcaption>Figure 4 - Table 1 as a picture: the margin towards the fingers is the distance from the CoM to the fingertips, the margin towards the palm is the distance to the heel of the hand.</figcaption>
 </figure>
 
 * At mid-hand (8 cm): the margins towards the fingers and towards the palm are equal (**10.0 cm** each) at a moderate wrist moment of about **27.5 N·m** per wrist
@@ -226,7 +224,7 @@ Once again, the trade-off is clear: *lower wrist load and wider balance margins 
 
 In the handbalancing world, ask whether taller people struggle more with handstands and the answer arrives almost before the question finishes—obvious, settled, woven into gym lore. This brings us back to the quiet thread running beneath the whole article: does body height really matter, or are we just looking at a different kind of weather?
 
-As someone who loves learning through experience, I need to measure this rather than merely inherit it. So let’s trace the heat maps again—our balance space—through my own coordinates: 47 kg, 150 cm tall, CoM at 0.86 m from the wrist, and a 13 cm hand footprint (from roughly -1.3 cm behind the wrist to +11.7 cm at the fingertips).
+As someone who loves learning through experience, I need to measure this rather than merely inherit it. So let’s trace the balance map again through my own coordinates: 47 kg, 150 cm tall, CoM at 0.86 m from the wrist, and a 13 cm hand footprint (from roughly -1.3 cm behind the wrist to +11.7 cm at the fingertips).
 
 On the force side, the discount is immediate: static vertical load drops to around 230 N per wrist, and even reaching all the way to the fingertips (11.7 cm) costs roughly 27 N·m of wrist moment—less than what the 70 kg model pays near mid-hand. At the same time, the white square narrows to a 13 cm window (only 6.5 cm of symmetric margin from its center at 5.2 cm), and a lower CoM means faster angular acceleration whenever you drift. The result is a handstand that is physically much more economical, yet geometrically much more demanding than the 70 kg model. Put simply, your handstand lives in a regime where strength costs almost nothing, but precision is everything.
 
@@ -257,7 +255,7 @@ where $$L_{\text{hand}}$$ is the effective range available to the centre of pres
 At first glance, this confirms the gym wisdom that tall bodies face a steeper climb. Yet rotational dynamics wander into a slightly different truth. Rotational inertia grows with height as
 
 $$
-I \approx mh^2.
+I_O \approx mh^2.
 $$
 
 Combining gravitational torque and inertia gives
@@ -276,11 +274,11 @@ $$
 \sqrt{\frac{g}{h}}.
 $$
 
-As $$h$$ increases, that rate softens: a taller athlete does not necessarily fall faster in angular terms, because rotational inertia grows faster than gravitational torque. What shrinks is not the clock ticking down your reaction, but the angular range that wrist strategy alone can reclaim. Height, then, reshapes the geometry of control more than the speed of the fall itself (Figure 6).
+As $$h$$ increases, that rate softens: a taller athlete does not necessarily fall faster in angular terms, because rotational inertia grows faster than gravitational torque. What shrinks is not the clock ticking down your reaction, but the angular range that wrist strategy alone can reclaim. Height, then, reshapes the geometry of control more than the speed of the fall itself (Figure 5).
 
 <figure>
-  <img src="/assets/img/cop/fig6_height_range.svg" alt="Two bodies of different height, with the same hand, tilting at the same speed; the taller one reaches the fingertip line first">
-  <figcaption>Figure 6 - Same hand, different height. Both tilt at the same speed, but the CoM of the taller body leaves the hand at a smaller angle, θ_max ≈ L/h.</figcaption>
+  <img src="/assets/img/cop/fig5_height_range.svg" alt="Two bodies of different height, with the same hand, tilting at the same speed; the taller one reaches the fingertip line first">
+  <figcaption>Figure 5 - Same hand, different height. Both tilt at the same speed, but the CoM of the taller body leaves the hand at a smaller angle, θ_max ≈ L/h.</figcaption>
 </figure>
 
 So it’s not that one person has to work harder to control the handstand than the other—it’s that they have to do a different kind of work. We need to understand our own model and adopt control strategies that fit it: build good hypotheses about our world, and interact with it using the most efficient tools.
@@ -288,9 +286,8 @@ So it’s not that one person has to work harder to control the handstand than t
 This post is part of [*the rigid body hypothesis*](https://www.slowconvergence.com/blog/series/).
 [Next post →] Coming soon
 
----
 
-### Toolbox: nuts and bolts
+# Toolbox: nuts and bolts
 
 <div class="note" id="note-tau" markdown="1">
 **Wrist torque.** The torque $$\tau$$ ($$\mathrm{N\,m}$$) applied at the wrists to keep the body balanced. [↩](#ref-tau){:.note-back aria-label="Back to the text"}
@@ -317,7 +314,7 @@ This post is part of [*the rigid body hypothesis*](https://www.slowconvergence.c
 </div>
 
 <div class="note" id="note-i" markdown="1">
-**Moment of inertia.** $$I$$ ($$\mathrm{kg\,m^{2}}$$) measures how hard it is to make the body rotate about the wrist. [↩](#ref-i){:.note-back aria-label="Back to the text"}
+**Moment of inertia.** $$I_O$$ ($$\mathrm{kg\,m^{2}}$$) measures how hard it is to make the body rotate about the wrist. [↩](#ref-i){:.note-back aria-label="Back to the text"}
 </div>
 
 <div class="note" id="note-forces" markdown="1">
@@ -336,10 +333,8 @@ This post is part of [*the rigid body hypothesis*](https://www.slowconvergence.c
 **Instability rate.** $$\lambda = \sqrt{g/h}$$ ($$\mathrm{s^{-1}}$$) is the rate at which a tilt of the uncontrolled pendulum grows, for a point mass at distance $$h$$. [↩](#ref-lam){:.note-back aria-label="Back to the text"}
 </div>
 
----
-
 #### Sources and references
 
-- [University of Bath](https://www.circoteca.cl/wp-content/uploads/2019/08/Strategies-for-maintaining-a-handstand-in-the-anterior-posterior-direction-Revista-Ingles-DAVID-G.-KERWIN-GRANT-TREWARTHA-2001.pdf){:target="_blank" rel="noopener noreferrer"} - Strategies for maintaining a handstand in the anterior-posterior direction
+- [Medicine & Science in Sports & Exercise](https://www.circoteca.cl/wp-content/uploads/2019/08/Strategies-for-maintaining-a-handstand-in-the-anterior-posterior-direction-Revista-Ingles-DAVID-G.-KERWIN-GRANT-TREWARTHA-2001.pdf){:target="_blank" rel="noopener noreferrer"} - Strategies for maintaining a handstand in the anterior-posterior direction
 - [Loughborough University Repository](https://repository.lboro.ac.uk/articles/journal_contribution/Control_strategy_for_a_hand_balance/9630269?file=17279426){:target="_blank" rel="noopener noreferrer"} - Control strategy for a hand balance
-- Figures 1, 3, 4, 5 and 6 - Original animated diagrams for slowconvergence.com
+- Figures 1 to 5 - Original animated diagrams for slowconvergence.com
