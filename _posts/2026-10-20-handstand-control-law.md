@@ -78,7 +78,7 @@ In practical terms, this means we don't need to measure complex internal muscle 
 - the *resultant force* $$R=\sqrt{F_x^2+F_y^2}$$;
 - the *[wrist moment](#note-mw){:#ref-mw .note-ref}* $$M_w$$, representing the torque that must be sustained by the wrist structures and surrounding muscles.
 
-# The balance space: where you can feel the balance
+# Can you feel the balance?
 
 Rather than evaluating the equations for only one posture, we solve them across an entire grid of CoM and CoP locations. The result is a map of the balance space (Figure 2), showing how wrist loads shift throughout it and revealing not only whether a posture is dynamically stable, but also how costly it is for the wrists.
 
