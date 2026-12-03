@@ -103,9 +103,9 @@ Note that the second case is a mathematical idealisation, useful for understandi
 
 ## Physical limits
 
-Without delay, any $$k_p > mgh$$ and $$k_d > 0$$ would be stable, however large. In reality the sensorimotor loop is slow. Yeadon and Trewartha (2003) studied four male gymnasts and estimated delays of 160 to 240 ms by regressing wrist torque against earlier values of the centre-of-mass position and velocity. These are statistical estimates from a small sample, not direct measurements, so they should be read as an order of magnitude, but they are consistent with long-latency reflexes.
+Maintaining a handstand is not only a mechanical problem but also a timing problem. The nervous system continuously receives information from vision, proprioception and the vestibular system, yet processing these signals and generating a muscular response takes time. By the time the body detects that it is drifting away from balance, it has already moved on. In other words, every correction is based on a slightly outdated picture of reality. Studies of skilled hand balancers have estimated response delays on the order of 160-240 ms, long enough to matter for a system that is already mechanically unstable. During that time, gravity continues to accelerate the body away from the vertical while the available control authority remains limited by the size of the base of support, which in a handstand is little more than the length of the hand. 
 
-Blenkinsop, Pain and Hiley (2016) later estimated delays of 161 ± 14 ms with a PD model and 188 ± 14 ms when a passive stiffness term was added, close to the forearm EMG latencies of 165 ± 14 ms measured in perturbed handstands. In unperturbed handstands the delays were longer (207 ± 12 ms with eyes open, 220 ± 19 ms with eyes closed).
+Balance therefore depends on making continuous adjustments through the wrists, shifting the centre of pressure beneath the hands to influence the motion of the centre of mass above. Corrections must be large enough to stop a fall, but not so large that the delayed response sends the body past the vertical and into an oscillation in the opposite direction. 
 
 With a delay, the region of stable gains in the $$(k_p, k_d)$$ plane becomes bounded: gains that are too high destabilise the system as well. In the linear model, over-correcting produces growing oscillations; in a real wrist, where the torque saturates, they become sustained ones. A well-tuned handstand needs enough stiffness, but not too much (Figure 4). For delay effects in human balancing more generally, see Stépán (2009).
 
@@ -115,8 +115,6 @@ With a delay, the region of stable gains in the $$(k_p, k_d)$$ plane becomes bou
 </figure>
 
 To get a feel for the numbers, take illustrative values $$m = 70$$ kg and a centre of mass 1 m from the wrists, measured along the body. Then $$mgh \approx 690$$ N·m/rad: the wrists must supply at least that torque per radian of tilt just to cancel gravity. Treating the body as a uniform rod pivoting at one end, the uncontrolled fall has a time constant of about 0.4 s, only roughly twice the delay. That narrow margin is one reason the handstand is hard. (This is a back-of-the-envelope estimate, not a result from the studies cited.)
-
-The PD law is a model of what the nervous system does, and estimates such as the delay depend on the model used: the two Blenkinsop et al. (2016) values above come from two different models of the same data.
 
 The model also has limits. The torque at the wrists is bounded by the size of the contact area under the hands: the centre of pressure cannot leave the hands, so large perturbations cannot always be recovered and the linear model stops being valid. And the wrists are not alone. Yeadon and Trewartha (2003) found that a fixed-configuration strategy accounted for 86% of the variance of both shoulder and hip torques, while Blenkinsop et al. (2017) found the wrist strategy to be the most prevalent in handstand (more than 75% of the time), with strategies used one at a time rather than together. In the next post we will build a more accurate model to capture how the other joints contribute to balance.
 
