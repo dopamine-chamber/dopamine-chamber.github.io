@@ -123,8 +123,6 @@ Handstands aren't just about mechanics: it's a matter of timing, too.
 This post is part of *[the rigid body hypothesis](https://www.slowconvergence.com/blog/series/).
 [Next: a more accurate handstand balance model →](https://www.slowconvergence.com/straight-two-arm-handstand-model/)* 
 
-___
-
 ### Toolbox: nuts and bolts
 
 <div class="note" id="note-com" markdown="1">
@@ -154,8 +152,6 @@ ___
 <div class="note" id="note-rigid" markdown="1">
 **Rigid body.** An idealisation in which the distance between any two points of the body stays constant: nothing deforms, and the body can only translate and rotate. In biomechanics the human body is often modelled this way because it reduces a system of many joints to a handful of variables. Here it means that elbows, shoulders, pelvis and knees stay straight and still, so the whole body behaves as one stick (Figure 2). The price is that any adjustment made at the joints is invisible to the model: relaxing this assumption is the subject of Part B of the series, the articulated body. [↩](#ref-rigid){:.note-back aria-label="Back to the text"}
 </div>
-
----
 
 #### Sources and references
 
