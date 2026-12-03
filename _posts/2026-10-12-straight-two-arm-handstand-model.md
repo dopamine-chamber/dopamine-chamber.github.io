@@ -14,7 +14,7 @@ last_modified_at: 2026-12-02
 series_order: 2
 ---
 
-## Single inverted pendulum: a more accurate model for humans
+# Single inverted pendulum: a more accurate model for humans
 
 The gravitational effects on centre-of-mass oscillations - [described in the introductory post](https://www.slowconvergence.com/handstand-balance-model/) - support a model widely used in balance-related biomechanics, including gait analysis, upright posture, and athletic skills such as handstands.
 
@@ -64,7 +64,7 @@ This already gives us an idea of how hands behave and is reasonably consistent w
 
 This is roughly what should happen when we are balancing on our hands, resulting in a small oscillatory translation of the centre of mass in the sagittal plane around a nominal position: this motion is called a **simple harmonic motion**. And here we run into a problem...
 
-## You're not a simple harmonic oscillator
+# You're not a simple harmonic oscillator
 
 At this point, it is helpful to briefly introduce the simple pendulum and its equation of motion.
 
@@ -111,7 +111,7 @@ With active wrist control and solid training - resulting in a very good handstan
   <figcaption>Figure 5. Warning: this handstand model is only possible with active wrist control. Left: lateral view of the single inverted pendulum oscillating about the vertical axis in the sagittal plane (top), and top view of the motion of the centre of mass, magnified (bottom): what we would see from the handstand if we were able to see the projection of the centre of mass motion. Right: the tilt angle as a function of time (a cosine function), with period T = 2.0 s (top), and its time derivative, the angular velocity, whose magnitude reaches its maximum when the body crosses the vertical (bottom).</figcaption>
 </figure>
 
-## If in doubt, be a pendulum
+# If in doubt, be a pendulum
 
 Either way, whether you are a hanging pendulum or an inverted one, being a pendulum is what truly matters: as we will see, this is the simplest configuration to study and define, and therefore the simplest case in which to predict and contain perturbations.
 
