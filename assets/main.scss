@@ -217,6 +217,45 @@ figcaption {
   }
 }
 
+/* ==========================================================
+   Sources & references
+   ========================================================== */
+
+/* titolo della sezione */
+#source-and-references,
+.sources h4 {
+  margin-top: 3rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid rgba(0, 0, 0, 0.12);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #6b6b6b;
+}
+
+/* elenco delle fonti */
+#source-and-references + p,
+.sources p {
+  font-size: 0.85rem;
+  line-height: 1.7;
+  color: #555;
+}
+
+/* link discreti */
+#source-and-references + p a,
+.sources p a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: rgba(0, 0, 0, 0.3);
+  text-underline-offset: 3px;
+}
+
+#source-and-references + p a:hover,
+.sources p a:hover {
+  text-decoration-color: currentColor;
+}
+
 /* ---------- Desktop scale ---------- */
 
 /* Su mobile ci pensa già il meta viewport (initial-scale=0.85).
