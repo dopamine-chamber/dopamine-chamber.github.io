@@ -89,17 +89,13 @@ A cosine is the simplest way nature has to **repeat itself**. Picture a point tr
   <figcaption>Animation 1. A cosine is the height of a point moving around a circle at constant speed. With <em>θ</em> measured from the vertical, <em>θ</em> = 0 is the handstand: the point sits at the top and the height is at its maximum.</figcaption>
 </figure>
 
-That is exactly what $$\cos\theta$$ does in our model. Measured from the vertical, $$h\cos\theta$$ is the **height of the center of mass** above the pivot: $$h$$ at the top (the handstand), $$0$$ when the body is horizontal, $$-h$$ when it hangs below the pivot. A handstand only ever lives in the very first instants of this curve, close to $$\theta = 0$$.
-
-A sine is the same wave, just started a quarter of a turn later: $$\sin\theta = \cos\left(\theta - \tfrac{\pi}{2}\right)$$. Stretch it, squash it, shift it, and you get every sinusoidal wave. Three numbers describe them all: the amplitude (how high), the period (how long it takes to repeat) and the phase (where it starts).
-
-**When the same wave arrives late**
+That is exactly what $$\cos\theta$$ does in our model - it's the **height of the center of mass** above the pivot: $$h$$ at the top (the handstand), $$0$$ when the body is horizontal, $$-h$$ when it hangs below the pivot. A handstand only ever lives in the very first instants of this curve, close to $$\theta = 0$$.
 
 Shift a cosine in time by a delay $$\Delta t$$ and you get $$\cos\left(\omega (t - \Delta t)\right)$$: same shape, same period, only later. A delay in time is the same thing as a phase shift, $$\varphi = \omega\,\Delta t$$.
 
 This is what happens between our fingers and our brain. The tilt is sensed (vision, the vestibular system, receptors in skin and muscles), the signal travels along the nerves, it is processed, and finally the muscles have to build up force. The correction that reaches the floor is a copy of what the body was doing a moment ago, not of what it is doing now.
 
-It is not a quirk of handstands: every biological system that senses and reacts works with delays. If the delay is short compared with the period of the sway, the correction still arrives in time. As the delay grows, the correction drifts out of step with the tilt, and a push meant to help can end up pushing the wrong way. How a system behaves with this kind of late feedback is the subject of the next post, [Error is data: the damped oscillator](https://www.slowconvergence.com/handstand-balance-damped-oscillator/).
+Every biological system that senses and reacts works with delays. If the delay is short compared with the period of the sway, the correction still arrives in time. As the delay grows, the correction drifts out of step with the tilt, and a push meant to help can end up pushing the wrong way. How a system behaves with this kind of late feedback is the subject of the next post, [Error is data: the damped oscillator](https://www.slowconvergence.com/handstand-balance-damped-oscillator/).
 
 <figure>
   <picture>
