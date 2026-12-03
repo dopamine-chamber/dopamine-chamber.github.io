@@ -14,7 +14,7 @@ last_modified_at: 2026-12-02
 series_order: 3
 ---
 
-## Introducing energy 
+# Introducing energy 
 
 When we hold a handstand, we are intuitively in a state of [unstable equilibrium](#note-unstable){:#ref-unstable .note-ref}: we are almost motionless, but because of the unfavorable configuration we occupy within the gravitational field, our potential energy is at its maximum.
 
@@ -61,7 +61,7 @@ The body is like a ball on top of a hill: any small perturbation would make it r
   <figcaption>Figure 1. Gravitational potential energy of an inverted pendulum as a function of the tilt angle <em>θ</em>. The handstand at <em>θ</em> = 0 sits at the peak of the curve (approximated near the top by the dashed parabola), so any small perturbation pushes the system down the slope.</figcaption>
 </figure>
 
-## Considerations on handstand instability 
+# Considerations on handstand instability 
 
 The stability of the configuration can be analyzed by considering the relationship between gravitational potential energy and gravitational torque. For a rotational system, the torque is equal to the negative derivative of the potential energy with respect to the angular coordinate:
 
@@ -89,7 +89,7 @@ meaning that the gravitational torque has the same sign as the angular displacem
 This indicates that the handstand position corresponds to a local maximum of gravitational potential energy and thus represents an unstable equilibrium. Even a small deviation from the vertical generates a torque that drives the system farther away from its equilibrium configuration. 
 
 
-## Conservation of energy
+# Conservation of energy
 
 Potential energy is also stored energy that is completely recoverable. Any small displacement from balance position releases potential energy, which turns into [rotational kinetic energy](#note-ke){:#ref-ke .note-ref}, causing the body to rotate.
 
@@ -120,7 +120,7 @@ This energy transfer explains why the fall accelerates: the reduction in gravita
   <figcaption>Figure 2. Exchange between gravitational potential energy and rotational kinetic energy in the upright inverted pendulum configuration: as the body tilts away from the vertical, potential energy drops and converts into kinetic energy.</figcaption>
 </figure>
 
-## The fix: the angular impulse 
+# The fix: the angular impulse 
 
 As rotational kinetic energy increases, the body acquires [angular momentum](#note-l){:#ref-l .note-ref}, the physical quantity that describes an object's rotational state with respect to a pivot or an axis. It depends on body inertia: $$L = I \,\omega$$.
 
