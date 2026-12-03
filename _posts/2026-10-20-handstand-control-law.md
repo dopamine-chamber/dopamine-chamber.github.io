@@ -290,7 +290,7 @@ This post is part of [*the rigid body hypothesis*](https://www.slowconvergence.c
 
 ---
 
-# Toolbox: nuts and bolts
+### Toolbox: nuts and bolts
 
 <div class="note" id="note-tau" markdown="1">
 **Wrist torque.** The torque $$\tau$$ ($$\mathrm{N\,m}$$) applied at the wrists to keep the body balanced. [↩](#ref-tau){:.note-back aria-label="Back to the text"}
