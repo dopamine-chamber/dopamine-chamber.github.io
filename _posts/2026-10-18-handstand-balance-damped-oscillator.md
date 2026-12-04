@@ -123,44 +123,46 @@ This post is part of *[the rigid body hypothesis](https://www.slowconvergence.co
 
 ### Toolbox: nuts and bolts
 
+### Toolbox: nuts and bolts
+
 <div class="note" id="note-tau" markdown="1">
-**Wrist torque** $$\tau$$ is the torque applied at the wrists ($$\mathrm{N\,m}$$). [↩](#ref-tau){:.note-back aria-label="Back to the text"}
+**Wrist torque ($$\tau$$).** The turning effect that the muscles produce about the wrists, in N·m. It is the same control torque we met in the first post, but it is no longer assumed to cancel gravity exactly at every instant: here it has to be built moment by moment from what the body is doing. It is also limited: the centre of pressure cannot leave the hands, so beyond a certain tilt and speed the wrists alone cannot bring the body back. [↩](#ref-tau){:.note-back aria-label="Back to the text"}
 </div>
 
 <div class="note" id="note-fb" markdown="1">
-**Feedback control.** The corrective torque is computed from the state of the system (here $$\theta$$ and $$\dot{\theta}$$), so that deviations from balance are corrected as they occur. [↩](#ref-fb){:.note-back aria-label="Back to the text"}
+**Feedback loop.** A control scheme in which the correction is computed from the current state of the system, and its effect changes the state that will be read next. Here the nervous system senses the tilt, turns it into a wrist torque, and senses the result again (Figure 1). This is what allows it to answer disturbances that were not planned for. The catch is that the information is always a bit old: by the time the correction arrives, the body has already moved. [↩](#ref-fb){:.note-back aria-label="Back to the text"}
 </div>
 
 <div class="note" id="note-theta" markdown="1">
-**Tilt angle** $$\theta$$ is the angle of the body from the vertical ($$\mathrm{rad}$$). [↩](#ref-theta){:.note-back aria-label="Back to the text"}
+**Tilt angle ($$\theta$$).** The angle between the body axis and the vertical, measured in radians. It is zero in the upright position, so in the control law it plays the role of the error: the distance between where the body is and where we want it to be. Here we work close to the vertical, where $$\sin\theta \approx \theta$$, which is what makes the equation of motion linear. [↩](#ref-theta){:.note-back aria-label="Back to the text"}
 </div>
 
 <div class="note" id="note-omega" markdown="1">
-**Angular velocity** $$\omega = \dot{\theta}$$ is how fast the tilt changes ($$\mathrm{rad\,s^{-1}}$$). [↩](#ref-omega){:.note-back aria-label="Back to the text"}
+**Angular velocity ($$\omega = \dot{\theta}$$).** How fast the tilt angle changes over time, in rad/s. The same tilt can call for very different corrections: if $$\theta$$ and $$\dot{\theta}$$ have the same sign, the body is moving away from the vertical; if they have opposite signs, it is already on its way back. It should not be confused with the natural frequency $$\omega_n$$, which is a property of the whole controlled system and does not change from instant to instant while the gains stay the same. [↩](#ref-omega){:.note-back aria-label="Back to the text"}
 </div>
 
 <div class="note" id="note-damp" markdown="1">
-**Damping (dissipation).** The term $$-k_d\dot{\theta}$$ ($$\mathrm{N\,m}$$), with gain $$k_d$$ ($$\mathrm{N\,m\,s\,rad^{-1}}$$), opposes motion and dissipates mechanical energy, reducing or eliminating oscillations. [↩](#ref-damp){:.note-back aria-label="Back to the text"}
+**Damping ($$k_d$$).** The part of the response that opposes motion: the torque $$-k_d\dot{\theta}$$, with the gain $$k_d$$ measured in N·m·s/rad. It acts only while the body is moving and vanishes when the body is still, whatever the tilt. In the model without delay it takes mechanical energy out of the oscillation, so that each swing is smaller than the one before. Part of it comes from the active response of the muscles, part from the passive properties of the tissues. [↩](#ref-damp){:.note-back aria-label="Back to the text"}
 </div>
 
 <div class="note" id="note-stiff" markdown="1">
-**Restoring torque (active stiffness).** The term $$-k_p\theta$$ ($$\mathrm{N\,m}$$) pushes towards the upright position, like a spring pulling a displaced mass back. The gain $$k_p$$ ($$\mathrm{N\,m\,rad^{-1}}$$) plays the role of an effective spring constant produced by muscular action. [↩](#ref-stiff){:.note-back aria-label="Back to the text"}
+**Active stiffness ($$k_p$$).** The part of the response that grows with the tilt: the torque $$-k_p\theta$$, with the gain $$k_p$$ measured in N·m/rad. It behaves like a spring pulling the body back towards the vertical, but there is no physical spring to be found: the muscles produce this behaviour as the nervous system drives them. A larger $$k_p$$ means a stronger push for the same tilt, which helps against gravity, but with a delayed response too much of it destabilises the system (Figure 4). [↩](#ref-stiff){:.note-back aria-label="Back to the text"}
 </div>
 
 <div class="note" id="note-mg" markdown="1">
-**Mass and gravity.** $$m$$ is the body mass ($$\mathrm{kg}$$) and $$g$$ the gravitational acceleration ($$\mathrm{m\,s^{-2}}$$); their product $$mg$$ is the body's weight. [↩](#ref-mg){:.note-back aria-label="Back to the text"}
+**Mass and gravity ($$mg$$).** The mass $$m$$ of the body, in kg, times the gravitational acceleration $$g$$, in m/s², gives its weight, in N. This is the force that tips the body as soon as the centre of mass is no longer above the pivot. Multiplied by the distance $$h$$, it gives $$mgh$$: how much the gravity torque grows per radian of tilt near the vertical, and therefore the threshold that $$k_p$$ has to exceed. [↩](#ref-mg){:.note-back aria-label="Back to the text"}
 </div>
 
 <div class="note" id="note-h" markdown="1">
-**Distance of the centre of mass.** $$h$$ is the distance of the centre of mass from the wrists, measured along the body ($$\mathrm{m}$$). The lever arm of gravity is $$h\sin\theta$$. [↩](#ref-h){:.note-back aria-label="Back to the text"}
+**Distance of the centre of mass ($$h$$).** The distance between the wrists and the centre of mass, measured along the body, in m. The lever arm of gravity is not $$h$$ itself but its horizontal projection, $$h\sin\theta$$, which for small angles is about $$h\theta$$. In the rigid body model $$h$$ is constant; in a real body it changes whenever the joints move. [↩](#ref-h){:.note-back aria-label="Back to the text"}
 </div>
 
 <div class="note" id="note-i" markdown="1">
-**Moment of inertia.** $$I$$ is the moment of inertia of the body about the wrists ($$\mathrm{kg\,m^{2}}$$): how hard it is to make the body rotate. [↩](#ref-i){:.note-back aria-label="Back to the text"}
+**Moment of inertia ($$I$$).** A measure of how much the body resists changes in its rotation about the wrists, in kg·m². It is the $$I_O$$ of the first post, with the subscript dropped. It depends on how much mass there is and on how far from the pivot it sits. A larger $$I$$ makes the fall slower, but it also makes the body harder to bring back: for the same net torque, the angular acceleration is smaller. [↩](#ref-i){:.note-back aria-label="Back to the text"}
 </div>
 
 <div class="note" id="note-net" markdown="1">
-**Net stiffness.** Gravity acts on the inverted pendulum as a destabilising spring of stiffness $$mgh$$ ($$\mathrm{N\,m\,rad^{-1}}$$). The stiffness that governs the dynamics is therefore $$k_p - mgh$$ ($$\mathrm{N\,m\,rad^{-1}}$$). [↩](#ref-net){:.note-back aria-label="Back to the text"}
+**Net stiffness ($$k_p - mgh$$).** What is left of the active stiffness once gravity has taken its share, in N·m/rad. Gravity behaves like a spring working in reverse, with stiffness $$-mgh$$, so the two simply add up. If the result is positive, the body sits in a sort of bowl and is pulled back to the vertical; if it is negative, it sits on top of a hill and falls (Figure 2). This is the quantity that, together with $$I$$, sets the natural frequency $$\omega_n$$. [↩](#ref-net){:.note-back aria-label="Back to the text"}
 </div>
 
 #### Sources and references
