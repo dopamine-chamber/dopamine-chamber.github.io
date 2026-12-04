@@ -175,8 +175,6 @@ This post is part of *[the rigid body hypothesis](https://www.slowconvergence.co
 
 ### Toolbox: nuts and bolts
 
-### Toolbox: nuts and bolts
-
 <div class="note" id="note-unstable" markdown="1">
 **Unstable equilibrium.** A state in which the net torque is zero, so nothing moves, but which a small disturbance is enough to leave: once the system starts to drift away, the forces involved push it even further. The handstand is the textbook case: the body can in principle stay perfectly upright, but the slightest tilt produces a torque that increases that very tilt. In energy terms an unstable equilibrium sits at a local maximum of potential energy, the top of the hill, while a stable one sits at a minimum, the bottom of a bowl. This is why the inverted pendulum cannot be held by doing nothing: the upright position is not a place where the body can rest, it is a place the wrists have to keep recreating (Figure 1 shows the shape of the hill near its top). [↩](#ref-unstable){:.note-back aria-label="Back to the text"}
 </div>
