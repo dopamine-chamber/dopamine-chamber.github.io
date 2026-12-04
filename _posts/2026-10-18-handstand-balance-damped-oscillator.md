@@ -123,8 +123,6 @@ This post is part of *[the rigid body hypothesis](https://www.slowconvergence.co
 
 ### Toolbox: nuts and bolts
 
-### Toolbox: nuts and bolts
-
 <div class="note" id="note-tau" markdown="1">
 **Wrist torque ($$\tau$$).** The turning effect that the muscles produce about the wrists, in N·m. It is the same control torque we met in the first post, but it is no longer assumed to cancel gravity exactly at every instant: here it has to be built moment by moment from what the body is doing. It is also limited: the centre of pressure cannot leave the hands, so beyond a certain tilt and speed the wrists alone cannot bring the body back. [↩](#ref-tau){:.note-back aria-label="Back to the text"}
 </div>
