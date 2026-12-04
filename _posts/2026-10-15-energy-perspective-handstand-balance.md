@@ -2,13 +2,14 @@
 layout: post
 title: "Interlude: an energy perspective on handstand instability"
 image:
-  path: /assets/img/energy_perspective/potential_energy_hill.jpeg
+  path: /assets/img/energy_perspective/impulse_profiles.jpeg
   width: 1200
   height: 630
   alt: "Single rigid-body model of a handstand, seen from the sagittal plane"
 description: "Why is a handstand unstable? In an energy perspective, the body sits on top of a potential-energy hill. Without active control, the system is bound to fall."
 tags: [handstand, handstand physics, inverted pendulum, balance, angular impulse, angular momentum]
 categories: [rigid-body, handstand]
+image: /assets/img/damped_oscillator/fig_feedback_loop.png
 date: 2026-10-15
 last_modified_at: 2026-12-02
 series_order: 3
