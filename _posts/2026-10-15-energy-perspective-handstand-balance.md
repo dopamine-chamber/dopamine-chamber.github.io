@@ -58,8 +58,8 @@ $$
 The body is like a ball on top of a hill: any small perturbation would make it roll down: the upright position is an unstable equilibrium.
 
 <figure>
-  <img src="/assets/img/energy_perspective/cosine_parabola.svg" width="580" height="348" loading="lazy" alt="Animation of the violet cosine and the dashed magenta parabola 1 minus theta squared over 2 for theta between minus pi over 2 and pi over 2. Markers sweep outward from theta equal zero and a bar shows the gap between the curves, tiny near the top and growing toward the sides.">
-  <figcaption>Figure 1. The parabola <em>1 − θ²/2</em> (dashed magenta) approximates the cosine (black) near the handstand. The markers sweep outward from <em>θ</em> = 0: in the shaded region the two curves are practically indistinguishable, while farther away the gap opens and the parabola falls below the cosine. The gap grows like <em>θ</em>⁴/24, the first term of the series <em>cos θ</em> = 1 − <em>θ</em>²/2 + <em>θ</em>⁴/24 − … that the parabola leaves out.</figcaption>
+  <img src="/assets/img/energy_perspective/cosine_parabola.svg" width="580" height="348" loading="lazy" alt="Animation of the black cosine and the dashed violet parabola 1 minus theta squared over 2 for theta between minus pi over 2 and pi over 2. Markers sweep outward from theta equal zero and a bar shows the gap between the curves, tiny near the top and growing toward the sides.">
+  <figcaption>Figure 1. The parabola <em>1 − θ²/2</em> (dashed violet) approximates the cosine (black) near the handstand. The markers sweep outward from <em>θ</em> = 0: in the shaded region the two curves are practically indistinguishable, while farther away the gap opens and the parabola falls below the cosine. The gap grows like <em>θ</em>⁴/24, the first term of the series <em>cos θ</em> = 1 − <em>θ</em>²/2 + <em>θ</em>⁴/24 − … that the parabola leaves out.</figcaption>
 </figure>
 
 ## Considerations on handstand instability 
