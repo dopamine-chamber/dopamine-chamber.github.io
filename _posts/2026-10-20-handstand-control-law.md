@@ -31,8 +31,9 @@ The CoP can only lie within the hand footprint. This is where the problem change
 
 At every instant, the model is defined by two quantities:
 
-- the position of the **centre of mass (CoM)** relative to the wrists, determining how gravity tends to tilt the body
-- the position of the **centre of pressure (CoP)** under the hands, that determines where the ground reaction force acts
+* the position of the **centre of mass (CoM)** relative to the wrists, determining how gravity tends to tilt the body
+* the position of the **centre of pressure (CoP)** under the hands, that determines where the ground reaction force acts
+{: style="display: block; margin-left: 30px;"}
 
 Handstand is a constant tug-of-war between two points: your CoM (where gravity pulls you down) and your CoP (where the floor pushes you back up through your hands). 
 
@@ -56,6 +57,7 @@ where $$I_O$$ is the [moment of inertia](#note-i){:#ref-i .note-ref} about the w
 Meanwhile, linear motion links the body’s acceleration to the external forces: 
 * horizontally: $$m\ddot{x}_{\text{CoM}} = F_x$$ (with $$\ddot{x}_{\text{CoM}}$$ coming from the geometry of $$\theta$$)
 * vertically, $$m\ddot{y}_{\text{CoM}} = F_y - mg$$
+{: style="display: block; margin-left: 30px;"}
 
 Combining these lets us isolate $$\ddot{\theta}$$ from the positions of the CoM and CoP—and once we know how the body is accelerating, we can plug that acceleration right back in to solve for the forces and wrist torque.
 
@@ -63,10 +65,11 @@ In practical terms, this means we don't need to measure complex internal muscle 
 
 [Four quantities](#note-forces){:#ref-forces .note-ref} are monitored:
 
-- the *vertical force* $$F_y$$ ($$N$$), which supports body weight;
-- the *shear force* $$F_x$$, acting parallel to the ground;
-- the *resultant force* $$R=\sqrt{F_x^2+F_y^2}$$;
-- the *[wrist moment](#note-mw){:#ref-mw .note-ref}* $$M_w$$, representing the torque that must be sustained by the wrist structures and surrounding muscles.
+* the *vertical force* $$F_y$$ ($$N$$), which supports body weight;
+* the *shear force* $$F_x$$, acting parallel to the ground;
+* the *resultant force* $$R=\sqrt{F_x^2+F_y^2}$$;
+* the *[wrist moment](#note-mw){:#ref-mw .note-ref}* $$M_w$$, representing the torque that must be sustained by the wrist structures and surrounding muscles.
+{: style="display: block; margin-left: 30px;"}
 
 # The balance space
 
@@ -79,6 +82,7 @@ To ground the math in a concrete athlete, we start with a reference model:
 * Body height $$H$$: 1.75 m
 * Hand length: 20 cm
 * Hand footprint: 2 cm behind the wrist to 18 cm in front of it
+{: style="display: block; margin-left: 30px;"}
 
 Let us read this map one idea at a time:
 
@@ -126,9 +130,10 @@ $$
 
 that drives it:
 
-- zero on the diagonal ($$d = c$$)
-- positive when the CoM is ahead of the CoP (tipping toward the fingers)
-- negative when the CoM is behind the CoP
+* zero on the diagonal ($$d = c$$)
+* positive when the CoM is ahead of the CoP (tipping toward the fingers)
+* negative when the CoM is behind the CoP
+{: style="display: block; margin-left: 30px;"}
 
 Near equilibrium, every centimetre of offset adds roughly 2.7 N of shear force per wrist—so a 5 cm offset produces about 14 N, and doubling the offset roughly doubles the shear force too.
 
@@ -149,6 +154,7 @@ Three clear takeaways stand out:
 * 1, 6, and 10 cm recover cleanly. Their dynamic transients are nearly identical, shear force stays under roughly 6 N per wrist, and the baseline wrist moment simply scales at about 3.4 N·m per centimetre of reference CoM
 * 15 cm falls after about 1.3 seconds. Braking the nudge would require moving the CoP to roughly 21 cm—beyond the 18 cm fingertip edge—so the controller saturates and can no longer save the balance
 * once a fall begins, the plotted loads lose physical meaning because the model assumes a flat hand on the floor
+{: style="display: block; margin-left: 30px;"}
 
 The key lesson here is sharp: failure isn’t caused by excessive force, because the loads remain modest. Failure happens because the needed CoP lies outside the hand footprint—it is a controllability limit, not a strength limit.
 
@@ -207,6 +213,7 @@ The rule is remarkably clean: your recovery margin towards the fingers matches t
 * At mid-hand (8 cm): the margins towards the fingers and towards the palm are equal (**10.0 cm** each) at a moderate wrist moment of about **27.5 N·m** per wrist
 * Closer to the wrist: wrist moment drops, but recovery room towards the palm shrinks
 * Closer to the fingers: wrist moment rises, and recovery room towards the fingers shrinks
+{: style="display: block; margin-left: 30px;"}
 
 Once again, the trade-off is clear: *lower wrist load and wider balance margins do not peak at the same posture.*
 
