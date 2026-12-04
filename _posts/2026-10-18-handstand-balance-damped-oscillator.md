@@ -90,7 +90,7 @@ In handbalancing, spring stiffness and damping are produced actively by the musc
 
 * the effective stiffness is positive
 * there is some damping
-{: style="display: block; margin-left: 30px;"
+{: style="display: block; margin-left: 30px;"}
 
 meaning the gains must satisfy:
 
