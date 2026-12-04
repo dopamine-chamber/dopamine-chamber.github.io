@@ -105,7 +105,7 @@ The condition $$k_p > mgh$$ says that the active stiffness produced by the muscl
 
 Note that the second case is a mathematical idealisation, useful for understanding the role of damping, but the real body never has zero damping: outside the assumptions of the model, even if the neural control provided no derivative term at all, the real body would still have passive damping *by construction*. This damping lies in the *viscosity of muscles and tendons, the internal friction of joints and soft tissues, and the deformation of the skin and hand in contact with the ground*. In the model these effects add to $$k_d$$, so the total damping is always greater than zero. An oscillation that never dies out would require a system with no energy dissipation at all, and no biological system is like that.
 
-# Physical limits
+# The actual sensorimotor delay and other physical stuffs
 
 Maintaining a handstand is not only a mechanical problem but also a timing problem.
 
