@@ -119,7 +119,7 @@ To get a feel for the numbers, take illustrative values $$m = 70$$ kg and a cent
 The model also has limits. The torque at the wrists is bounded by the size of the contact area under the hands: the centre of pressure cannot leave the hands, so large perturbations cannot always be recovered and the linear model stops being valid. And the wrists are not alone. Yeadon and Trewartha (2003) found that a fixed-configuration strategy accounted for 86% of the variance of both shoulder and hip torques, while Blenkinsop et al. (2017) found the wrist strategy to be the most prevalent in handstand (more than 75% of the time), with strategies used one at a time rather than together. In the next post we will build a more accurate model to capture how the other joints contribute to balance.
 
 This post is part of *[the rigid body hypothesis](https://www.slowconvergence.com/blog/series/)*.
-[Next post →](https://www.slowconvergence.com/handstand-control-law/)
+[Next: Outside in: embody the theory, take control→](https://www.slowconvergence.com/handstand-control-law/)
 
 ### Toolbox: nuts and bolts
 
