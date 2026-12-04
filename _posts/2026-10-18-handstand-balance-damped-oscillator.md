@@ -33,12 +33,6 @@ A [spring-like force](#note-stiff){:#ref-stiff .note-ref} is a force acting oppo
 
 Damping describes a force that opposes how fast the body is moving, whatever its position. Unlike stiffness, damping receives no contribution from gravity, because gravity depends on the tilt angle ($$\theta$$), not on its speed ($$\dot{\theta}$$).
 
-In handbalancing, spring stiffness and damping are produced actively by the muscles. The body stays upright only if:
-
-* the effective stiffness is positive
-* there is some damping
-{: style="display: block; margin-left: 30px;"}
-
 The control law describing this mechanism is a linear Proportional-Derivative (PD) feedback rule
 
 $$\tau = -k_p\theta - k_d\dot{\theta}$$
@@ -53,7 +47,7 @@ $$I\ddot{\theta} + k_d\dot{\theta} + (k_p - mgh)\theta = 0$$
 
 which is the equation of a damped harmonic oscillator with effective stiffness $$k_p - mgh$$. 
 
-# Why proprioception is important 
+# Proprioception and experience, in formulas
 
 Its *natural frequency*, the rate at which the body would sway back and forth on its own if it were nudged away from the handstand and then left alone, is: 
 
@@ -90,9 +84,15 @@ Here $$k_d$$ is the actual damping, while the denominator is the critical dampin
 
 Motor learning resides here—that is, the ability to apply a very fine correction instead of a coarser one. This sensitivity is not innate; only specific training allows us to develop and grow it.
 
-# Stability conditions of the handstands model
+# Stability conditions of handbalancing
 
-For the upright position ($$\theta = 0$$, $$\dot{\theta} = 0$$) to be asymptotically stable (meaning that the body returns to it after a small disturbance), the gains must satisfy
+In handbalancing, spring stiffness and damping are produced actively by the muscles. The body stays upright only if:
+
+* the effective stiffness is positive
+* there is some damping
+{: style="display: block; margin-left: 30px;"
+
+meaning the gains must satisfy:
 
 $$k_d > 0 \qquad \text{and} \qquad k_p > mgh$$
 
