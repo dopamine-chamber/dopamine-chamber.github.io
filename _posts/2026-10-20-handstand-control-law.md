@@ -6,6 +6,7 @@ tags: [handstand, biomechanics, inverted pendulum, control theory, embodiment]
 categories: [rigid-body, handstand]
 image: /assets/img/cop/og_outside_in.png
 date: 2026-10-20
+last_modofied_at: 2026-12-03
 series_order: 5
 published: true
 ---
