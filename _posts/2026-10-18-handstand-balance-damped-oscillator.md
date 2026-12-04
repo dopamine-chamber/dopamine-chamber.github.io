@@ -57,7 +57,7 @@ which is the equation of a damped harmonic oscillator with effective stiffness $
 
 Its *natural frequency*, the rate at which the body would sway back and forth on its own if it were nudged away from the handstand and then left alone, is: 
 
-$$\omega_n = \sqrt{\frac{k_p - mgh}{I}}, \qquad$$
+$$\omega_n = \sqrt{\frac{k_p - mgh}{I}} \qquad$$
 
 [As we saw](https://www.slowconvergence.com/energy-perspective-handstand-balance/), gravity pushes the body away from the handstand, and the further it tilts, the harder it pushes.
 
