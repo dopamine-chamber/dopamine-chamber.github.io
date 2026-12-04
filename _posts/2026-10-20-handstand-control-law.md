@@ -93,7 +93,7 @@ Start with the white square in the middle of the map. It defines the entire regi
 
 * To correct a **fall towards the fingers**, the CoP must move in front of the CoM by pressing through the fingers
 * To correct a **fall towards the palm**, the CoP must move behind the CoM by loading the heel of the hand
-{: style="text-align: left;"}
+{: style="display: block; margin-left: 30px;"}
 
 Whether you actually have that correction available depends on how much physical room remains between your CoM and the edges of your hand: this geometric boundary turns out to be even more limiting than the raw magnitude of the forces themselves.
 
