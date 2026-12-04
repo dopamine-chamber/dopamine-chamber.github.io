@@ -59,7 +59,7 @@ Now we can say this behavior is a spring with negative stiffness that opposes th
 
 The wrists must therefore provide a spring ($$k_p$$) stiff enough to win this contest, so that the [net stiffness](#note-net){:#ref-net .note-ref} ($$k_p - mgh$$) stays positive.
 
-We also saw that gravity depends on the position (the displacement), so the wrists must sense what configuration the body is occupying within the gravitational field to provide this correction - this is the role of the proprioceptive ability. 
+We also saw that gravity depends on the position (the displacement from handstand, *the error*), so the wrists must sense what configuration the body is occupying within the gravitational field to provide this correction - this is the role of the proprioceptive ability. 
 
 <figure>
   <img src="/assets/img/damped_oscillator/fig2_net_stiffness.svg" alt="A ball on a hill when k_p is smaller than mgh and in a bowl when it is larger, with two bars comparing mgh and k_p">
