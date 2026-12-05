@@ -6,7 +6,7 @@ tags: [handstand, biomechanics, inverted pendulum, control theory, embodiment]
 categories: [rigid-body, handstand]
 image: /assets/img/cop/og_outside_in.png
 date: 2026-10-20
-last_modofied_at: 2026-12-03
+last_modified_at: 2026-12-05
 series_order: 5
 published: true
 ---
@@ -23,7 +23,7 @@ $$
 
 This is a reasonable result but not the whole picture. Let’s give all this unapologetically mathematical talk a deep, individual, neuromuscular meaning. 
 
-Maintain balance means control the *[centre of pressure](#note-cop){:#ref-cop .note-ref}* (CoP, which is the point of application where all the ground reaction forces from the floor converge. 
+Maintain balance means control the *[centre of pressure](#note-cop){:#ref-cop .note-ref}* (CoP), which is the point of application where all the ground reaction forces from the floor converge. 
 
 The centre of pressure comes out of gait analysis and postural studies, but it applies just as well to the handstand. It's the point of contact with the world, the point of passage from passive to active, where gravity goes from being something you endure to something you manage.
 
@@ -117,7 +117,7 @@ $$
 M = \frac{mg}{2}c \approx 3.4\ \text{N·m per cm of } c.
 $$
 
-Putting the CoP at 9 cm gives about 30.9 N·m per wrist, whereas pushing all the way to the fingertips (18 cm) roughly doubles that to 62 N·m. On the map, the lines of equal wrist moment run vertically. That tells us the wrist moment depends primarily on the CoP position itself, so even when perfectly balanced, holding farther toward the fingers directly increases the torque your wrists and forearm muscles have to sustain.
+Putting the CoP at 9 cm gives about 30.9 N·m per wrist, whereas pushing all the way to the fingertips (18 cm) roughly doubles that to 62 N·m. On the map, the lines of equal wrist moment run horizontally. That tells us the wrist moment depends primarily on the CoP position itself, so even when perfectly balanced, holding farther toward the fingers directly increases the torque your wrists and forearm muscles have to sustain.
 
 #### 3. Away from equilibrium, shear force takes over
 {: style="text-align: left;"}
@@ -221,9 +221,57 @@ Once again, the trade-off is clear: *lower wrist load and wider balance margins 
 
 In the handbalancing world, ask whether taller people struggle more with handstands and the answer arrives almost before the question finishes—obvious, settled, woven into gym lore. This brings us back to the quiet thread running beneath the whole article: does body height really matter, or are we just looking at a different kind of weather?
 
-As someone who loves learning through experience, I need to measure this rather than merely inherit it. So let’s trace the balance map again through my own coordinates: 47 kg, 150 cm tall, CoM at 0.86 m from the wrist, and a 13 cm hand footprint (from roughly -1.3 cm behind the wrist to +11.7 cm at the fingertips).
+As someone who loves learning through experience, I need to measure this rather than merely inherit it. So let’s trace the balance space again through my own coordinates: 47 kg, 150 cm tall, CoM at 0.86 m from the wrist, and a 15 cm hand, measured from the base of the palm to the tip of the middle finger. Keeping the proportions of the reference model, the wrist sits 1.5 cm from the heel, so the footprint goes from −1.5 cm behind the wrist to +13.5 cm at the fingertips. Figure 5 puts the two balance spaces side by side, on the same scale.
 
-On the force side, the discount is immediate: static vertical load drops to around 230 N per wrist, and even reaching all the way to the fingertips (11.7 cm) costs roughly 27 N·m of wrist moment—less than what the 70 kg model pays near mid-hand. At the same time, the white square narrows to a 13 cm window (only 6.5 cm of symmetric margin from its center at 5.2 cm), and a lower CoM means faster angular acceleration whenever you drift. The result is a handstand that is physically much more economical, yet geometrically much more demanding than the 70 kg model. Put simply, your handstand lives in a regime where strength costs almost nothing, but precision is everything.
+<figure>
+  <img src="/assets/img/cop/fig5_balance_space_compare.svg" alt="Two maps of the balance space on the same scale, for a 70 kg athlete with a 20 cm hand and a 47 kg athlete with a 15 cm hand, with the white square of the hand footprint, the wrist moment as shading, and a 5 cm offset line with its shear force">
+  <figcaption>Figure 5 - The balance space of the two athletes, on the same scale. The white square is the hand footprint, the shading is the wrist moment (same scale for both), the thin magenta lines mark 20 and 40 N·m, and the two dotted lines mark a 5 cm offset between CoM and CoP, with the shear force it produces.</figcaption>
+</figure>
+
+On the force side, the discount is immediate: static vertical load drops to around 230 N per wrist, and even reaching all the way to the fingertips (13.5 cm) costs roughly 31 N·m of wrist moment, half of the 62 N·m the 70 kg model pays at its own fingertips. The shear force follows: every centimetre of offset between CoM and CoP adds about 1.8 N per wrist instead of 2.7. At the same time, the white square narrows to a 15 cm window, with 7.5 cm of margin on each side of its centre at 6 cm, and the recovery margins shrink with it (Table 2). A lower CoM also makes the fall take off slightly faster whenever you drift.
+
+<table style="width: 100%; border-collapse: collapse; background-color: #ffffff; color: #111111; margin: 1.5em 0;">
+  <thead>
+    <tr style="background-color: #ffffff; border-bottom: 1.5px solid #222222;">
+      <th style="text-align: left; padding: 8px 4px; background-color: #ffffff;">Reference CoM</th>
+      <th style="text-align: left; padding: 8px 4px; background-color: #ffffff;">Max recovery towards the fingers</th>
+      <th style="text-align: left; padding: 8px 4px; background-color: #ffffff;">Max recovery towards the palm</th>
+      <th style="text-align: left; padding: 8px 4px; background-color: #ffffff;">Wrist moment at reference</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr style="background-color: #ffffff; border-bottom: 1px solid #eeeeee;">
+      <td style="padding: 8px 4px; background-color: #ffffff;">2 cm</td>
+      <td style="padding: 8px 4px; background-color: #ffffff;">11.5 cm</td>
+      <td style="padding: 8px 4px; background-color: #ffffff;">3.5 cm</td>
+      <td style="padding: 8px 4px; background-color: #ffffff;">4.6 N·m</td>
+    </tr>
+    <tr style="background-color: #ffffff; border-bottom: 1px solid #eeeeee;">
+      <td style="padding: 8px 4px; background-color: #ffffff;">6 cm (mid-hand)</td>
+      <td style="padding: 8px 4px; background-color: #ffffff;">7.5 cm</td>
+      <td style="padding: 8px 4px; background-color: #ffffff;">7.5 cm</td>
+      <td style="padding: 8px 4px; background-color: #ffffff;">13.8 N·m</td>
+    </tr>
+    <tr style="background-color: #ffffff; border-bottom: 1px solid #eeeeee;">
+      <td style="padding: 8px 4px; background-color: #ffffff;">7 cm</td>
+      <td style="padding: 8px 4px; background-color: #ffffff;">6.5 cm</td>
+      <td style="padding: 8px 4px; background-color: #ffffff;">8.5 cm</td>
+      <td style="padding: 8px 4px; background-color: #ffffff;">16.1 N·m</td>
+    </tr>
+    <tr style="background-color: #ffffff; border-bottom: 1.5px solid #222222;">
+      <td style="padding: 8px 4px; background-color: #ffffff;">11 cm</td>
+      <td style="padding: 8px 4px; background-color: #ffffff;">2.5 cm</td>
+      <td style="padding: 8px 4px; background-color: #ffffff;">12.5 cm</td>
+      <td style="padding: 8px 4px; background-color: #ffffff;">25.4 N·m</td>
+    </tr>
+  </tbody>
+</table>
+
+<p style="font-size: 0.9em; color: #555555; margin-top: -0.8em; margin-bottom: 1.5em;">
+  <strong>Table 2.</strong> Same as Table 1 for the 47 kg model, with the footprint from −1.5 to 13.5 cm. The reference CoM positions are those of Table 1 scaled to the shorter hand.
+</p>
+
+The rule is the same, only the hand is smaller: the margin towards the fingers is still the distance from the reference CoM to the fingertips, and the margin towards the palm the distance to the heel. At mid-hand each is 7.5 cm instead of 10 cm, for a wrist moment of 13.8 N·m instead of 27.5 N·m. The result is a handstand that is physically much more economical, yet geometrically much more demanding than the 70 kg model. Put simply, your handstand lives in a regime where strength costs almost nothing, but precision is everything.
 
 Wander from that small frame into the math of height and the picture shifts subtly. Gravitational torque scales with the distance $$h$$ between the wrist and the centre of mass:
 
@@ -263,7 +311,7 @@ $$
 \frac{g}{h}\theta,
 $$
 
-and a characteristic instability rate (the [instability rate](#note-lam){:#ref-lam .note-ref}) of
+and a characteristic [instability rate](#note-lam){:#ref-lam .note-ref} of
 
 $$
 \lambda
@@ -271,14 +319,20 @@ $$
 \sqrt{\frac{g}{h}}.
 $$
 
-As $$h$$ increases, that rate softens: a taller athlete does not necessarily fall faster in angular terms, because rotational inertia grows faster than gravitational torque. What shrinks is not the clock ticking down your reaction, but the angular range that wrist strategy alone can reclaim. Height, then, reshapes the geometry of control more than the speed of the fall itself (Figure 5).
+As $$h$$ increases, that rate softens: a taller athlete does not necessarily fall faster in angular terms, because rotational inertia grows faster than gravitational torque. What shrinks is not the clock ticking down your reaction, but the angular range that wrist strategy alone can reclaim. Height, then, reshapes the geometry of control more than the speed of the fall itself (Figure 6).
 
 <figure>
-  <img src="/assets/img/cop/fig5_height_range.svg" alt="Two bodies of different height, with the same hand, tilting at the same speed; the taller one reaches the fingertip line first">
-  <figcaption>Figure 5 - Same hand, different height. Both tilt at the same speed, but the CoM of the taller body leaves the hand at a smaller angle, θ_max ≈ L/h.</figcaption>
+  <img src="/assets/img/cop/fig6_height_range.svg" alt="Two bodies of different height, with the same hand, tilting at the same speed; the taller one reaches the fingertip line first">
+  <figcaption>Figure 6 - Same hand, different height. Both tilt at the same speed, but the CoM of the taller body leaves the hand at a smaller angle, θ_max ≈ L/h.</figcaption>
 </figure>
 
-So it’s not that one person has to work harder to control the handstand than the other—it’s that they have to do a different kind of work. We need to understand our own model and adopt control strategies that fit it: build good hypotheses about our world, and interact with it using the most efficient tools.
+So it’s not that one person has to work harder than the other: the two models pay a different bill.
+
+The 70 kg model pays in strength. At its fingertips the wrists carry 62 N·m instead of 31, and each wrist supports 343 N instead of 230. In exchange it has room to move: a 20 cm hand, 10 cm of recovery margin on each side at mid-hand, and about 11.5° of tilt before the CoM leaves the hand ($$L_{\text{hand}}/h$$).
+
+The 47 kg model pays in precision. Strength costs almost nothing, but the hand is 15 cm, the margin at mid-hand is 7.5 cm, the tilt range is about 10°, and the fall takes off a little faster: its time constant is 0.30 s instead of 0.32 s, leaving slightly less time for a correction that, as we saw in the previous post, already arrives about 0.2 s late.
+
+This is why advice cannot simply be copied from one body to another: “push harder” and “be more precise” are different jobs. We need to understand our own model, measure our own numbers (mass, distance of the CoM, size of the hand) and adopt control strategies that fit them: build good hypotheses about our world, and test them with the most efficient tools we have.
 
 This post is part of [*the rigid body hypothesis*](https://www.slowconvergence.com/blog/series/).
 [Next post →] Coming soon
@@ -333,4 +387,4 @@ This post is part of [*the rigid body hypothesis*](https://www.slowconvergence.c
 
 - Medicine & Science in Sports & Exercise - [*Strategies for maintaining a handstand in the anterior-posterior direction*](https://pubmed.ncbi.nlm.nih.gov/11445766/){:target="_blank" rel="noopener noreferrer"}
 - Loughborough repository - [*Control strategy for a hand balance*](https://repository.lboro.ac.uk/articles/journal_contribution/Control_strategy_for_a_hand_balance/9630269){:target="_blank" rel="noopener noreferrer"}
-- Figures 1–5: *Generated with Claude (Anthropic) for* [*Slow Convergence*](https://www.slowconvergence.com/){:target="_blank" rel="noopener noreferrer"}
+- Figures 1–6: *Generated with Claude (Anthropic) for* [*Slow Convergence*](https://www.slowconvergence.com/){:target="_blank" rel="noopener noreferrer"}
