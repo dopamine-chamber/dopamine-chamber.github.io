@@ -16,7 +16,7 @@ published: true
 
 To manage gravity, the body uses joint strategies depending on how gross the movement we need to correct is, relying on the ankles, hips and knees. In the case of the handstand, of course, the joint most called upon is the wrists, and this strategy is called **[the wrist strategy](#note-wrist){:#ref-wrist .note-ref}** among several studies of the handstand itself, which have examined how balance is maintained and controlled in the anterior–posterior direction.
 
-So far, we have treated hands as a single point in the space, ignoring their geometry, producing a torque that depends on the [tilt](#note-theta){:#ref-theta .note-ref} $$\theta$$ and on the [distance](#note-h){:#ref-h .note-ref} $$h$$ of the [centre of mass](#note-com){:#ref-com .note-ref} from the wrists, measured along the body. Which means it also depends on how tall you are:
+So far, we have ignored hands grometry, treating them as a single point in the space producing a torque that depends on the [tilt](#note-theta){:#ref-theta .note-ref} $$\theta$$ and on the [distance](#note-h){:#ref-h .note-ref} $$h$$ of the [centre of mass](#note-com){:#ref-com .note-ref} from the wrists, measured along the body. Which means it also depends on how tall you are:
 
 $$
 |\tau| = mgh\sin\theta
