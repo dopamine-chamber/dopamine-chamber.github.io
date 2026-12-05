@@ -1,8 +1,7 @@
 ---
 layout: post
 title: "Outside in: embody the theory, take control"
-description: "Maintain balance means controlling the centre of pressure, which is the point of application where all the ground reaction forces from the floor converge.
-It can only lie within the hand footprint: balance is no longer only about where the body is, but also about where the body is able to push against the ground. The question is: where handstand collapses?"
+description: "Control theory and the wrist strategy: where handstand collapses?"
 tags: [handstand, biomechanics, inverted pendulum, control theory, embodiment]
 categories: [rigid-body, handstand]
 image: /assets/img/cop/og_outside_in.png
@@ -24,7 +23,7 @@ $$
 
 This is a reasonable result but not the whole picture. Let’s give all this unapologetically mathematical talk a deep, individual, neuromuscular meaning. 
 
-Maintain balance means controlling the *[centre of pressure](#note-cop){:#ref-cop .note-ref}* (CoP), which is the point of application where all the ground reaction forces from the floor converge. 
+Maintain balance means control the *[centre of pressure](#note-cop){:#ref-cop .note-ref}* (CoP), which is the point of application where all the ground reaction forces from the floor converge. 
 
 The centre of pressure comes out of gait analysis and postural studies, but it applies just as well to the handstand. It's the point of contact with the world, the point of passage from passive to active, where gravity goes from being something you endure to something you manage.
 
@@ -274,66 +273,26 @@ On the force side, the discount is immediate: static vertical load drops to arou
 
 The rule is the same, only the hand is smaller: the margin towards the fingers is still the distance from the reference CoM to the fingertips, and the margin towards the palm the distance to the heel. At mid-hand each is 7.5 cm instead of 10 cm, for a wrist moment of 13.8 N·m instead of 27.5 N·m. The result is a handstand that is physically much more economical, yet geometrically much more demanding than the 70 kg model. Put simply, your handstand lives in a regime where strength costs almost nothing, but precision is everything.
 
-Wander from that small frame into the math of height and the picture shifts subtly. Gravitational torque scales with the distance $$h$$ between the wrist and the centre of mass:
+Wander from that small frame into the math of height and the picture shifts subtly. The first effect we have already met at the beginning: the torque of gravity about the wrists grows with the distance $$h$$, so a taller body asks more of them. That confirms the gym wisdom. But height also changes how fast the fall takes off, and in the opposite direction.
+
+Left alone, a small tilt does not stay small: it grows exponentially, like $$e^{\lambda t}$$, where the [instability rate](#note-lam){:#ref-lam .note-ref} is
 
 $$
-\tau_g
-=
-mgh\sin\theta.
+\lambda = \sqrt{\frac{g}{h}}.
 $$
 
-For the same lean angle, a larger $$h$$ asks for more torque. For small angles, horizontal CoM displacement is approximately
-
-$$
-d \approx h\theta,
-$$
-
-so the same tilt carries the centre of mass farther out when the body is taller. Because the hand footprint remains roughly fixed, a given CoP travel corresponds to a narrower angular span:
-
-$$
-\theta_{\max}
-\approx
-\frac{L_{\text{hand}}}{h},
-$$
-
-where $$L_{\text{hand}}$$ is the effective range available to the centre of pressure.
-
-At first glance, this confirms the gym wisdom that tall bodies face a steeper climb. Yet rotational dynamics wander into a slightly different truth. Rotational inertia grows with height as
-
-$$
-I_O \approx mh^2.
-$$
-
-Combining gravitational torque and inertia gives
-
-$$
-\ddot{\theta}
-=
-\frac{g}{h}\theta,
-$$
-
-and a characteristic [instability rate](#note-lam){:#ref-lam .note-ref} of
-
-$$
-\lambda
-=
-\sqrt{\frac{g}{h}}.
-$$
-
-As $$h$$ increases, that rate softens: a taller athlete does not necessarily fall faster in angular terms, because rotational inertia grows faster than gravitational torque. What shrinks is not the clock ticking down your reaction, but the angular range that wrist strategy alone can reclaim. Height, then, reshapes the geometry of control more than the speed of the fall itself (Figure 6).
+The larger $$h$$, the smaller $$\lambda$$: a tall body feels a larger gravitational torque, but it also has much more rotational inertia to move, and inertia grows faster than torque. With $$h = 1.00$$ m, $$\lambda \approx 3.1\ \mathrm{s^{-1}}$$ and a small tilt grows by a factor $$e$$ every 0.32 s. With $$h = 0.86$$ m, $$\lambda \approx 3.4\ \mathrm{s^{-1}}$$ and it happens every 0.30 s. So a taller athlete does not necessarily fall faster in angular terms. What shrinks is not the clock ticking down your reaction, but the angular range that wrist strategy alone can reclaim: the hand stays the same size while the body gets longer, so the CoM leaves it at a smaller tilt. Height, then, reshapes the geometry of control more than the speed of the fall itself (Figure 6).
 
 <figure>
   <img src="/assets/img/cop/fig6_height_range.svg" alt="Two bodies of different height, with the same hand, tilting at the same speed; the taller one reaches the fingertip line first">
-  <figcaption>Figure 6 - Same hand, different height. Both tilt at the same speed, but the CoM of the taller body leaves the hand at a smaller angle, θ_max ≈ L/h.</figcaption>
+  <figcaption>Figure 6 - Same hand, different height. Both tilt at the same speed, but the CoM of the taller body leaves the hand at a smaller angle, θ_max ≈ L/h, where L is the reach of the hand.</figcaption>
 </figure>
 
-So it’s not that one person has to work harder than the other: the two models pay a different bill.
+So it’s not that one of us has to work harder than the other: we pay in different currencies.
 
-The 70 kg model pays in strength. At its fingertips the wrists carry 62 N·m instead of 31, and each wrist supports 343 N instead of 230. In exchange it has room to move: a 20 cm hand, 10 cm of recovery margin on each side at mid-hand, and about 11.5° of tilt before the CoM leaves the hand ($$L_{\text{hand}}/h$$).
+A 70 kg body pays in strength. At the fingertips its wrists carry 62 N·m, mine 31. In exchange it has room: a bigger hand, and more centimetres of margin before the CoM leaves it. A 47 kg body like mine pays in precision. Strength costs almost nothing, but I have 7.5 cm of margin instead of 10, and a fall that takes off a little faster, while my correction still arrives 0.2 s late.
 
-The 47 kg model pays in precision. Strength costs almost nothing, but the hand is 15 cm, the margin at mid-hand is 7.5 cm, the tilt range is about 10°, and the fall takes off a little faster: its time constant is 0.30 s instead of 0.32 s, leaving slightly less time for a correction that, as we saw in the previous post, already arrives about 0.2 s late.
-
-This is why advice cannot simply be copied from one body to another: “push harder” and “be more precise” are different jobs. We need to understand our own model, measure our own numbers (mass, distance of the CoM, size of the hand) and adopt control strategies that fit them: build good hypotheses about our world, and test them with the most efficient tools we have.
+That is why I distrust advice that just says “push harder” or “be more precise”: they are different jobs, and which one is yours depends on your numbers. So measure them (mass, distance of the CoM, size of your hands) and build your handstand on your own model. A hypothesis about your world, tested on your own wrists.
 
 This post is part of [*the rigid body hypothesis*](https://www.slowconvergence.com/blog/series/).
 [Next post →] Coming soon
@@ -365,7 +324,7 @@ This post is part of [*the rigid body hypothesis*](https://www.slowconvergence.c
 </div>
 
 <div class="note" id="note-i" markdown="1">
-**Moment of inertia ($$I_O$$).** How much the body resists changes in its rotation about a point, here the wrists, in kg·m²: the rotational counterpart of mass. It depends not only on how much mass there is but on how far it sits from the pivot. In the rotational equation it is the factor that turns a net torque into an angular acceleration. For a point mass at distance $$h$$ it is approximately $$mh^2$$, a simplification used in the last section. [↩](#ref-i){:.note-back aria-label="Back to the text"}
+**Moment of inertia ($$I_O$$).** How much the body resists changes in its rotation about a point, here the wrists, in kg·m²: the rotational counterpart of mass. It depends not only on how much mass there is but on how far it sits from the pivot. In the rotational equation it is the factor that turns a net torque into an angular acceleration. For a point mass at distance $$h$$ it is approximately $$mh^2$$: it grows with the square of the distance, which is why height matters in the last section. [↩](#ref-i){:.note-back aria-label="Back to the text"}
 </div>
 
 <div class="note" id="note-forces" markdown="1">
@@ -381,7 +340,7 @@ This post is part of [*the rigid body hypothesis*](https://www.slowconvergence.c
 </div>
 
 <div class="note" id="note-lam" markdown="1">
-**Instability rate ($$\lambda$$).** For a point mass at distance $$h$$ with no control, a small tilt grows as $$e^{\lambda t}$$, with $$\lambda = \sqrt{g/h}$$ in s⁻¹: it is the rate at which the fall takes off. It is not the natural frequency $$\omega_n$$ of the controlled body met in the previous post. Since $$\lambda$$ decreases as $$h$$ grows, a taller athlete does not fall faster in angular terms. [↩](#ref-lam){:.note-back aria-label="Back to the text"}
+**Instability rate ($$\lambda$$).** For a point mass at distance $$h$$ with no control, a small tilt grows as $$e^{\lambda t}$$, with $$\lambda = \sqrt{g/h}$$ in s⁻¹: it is the rate at which the fall takes off. It comes from dividing the gravitational torque, which grows with $$h$$, by the moment of inertia, which grows with $$h^2$$: what survives is $$g/h$$ under a square root. It is not the natural frequency $$\omega_n$$ of the controlled body met in the previous post. Since $$\lambda$$ decreases as $$h$$ grows, a taller athlete does not fall faster in angular terms. [↩](#ref-lam){:.note-back aria-label="Back to the text"}
 </div>
 
 #### Sources and references
