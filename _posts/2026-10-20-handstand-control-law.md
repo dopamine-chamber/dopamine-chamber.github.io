@@ -1,7 +1,8 @@
 ---
 layout: post
 title: "Outside in: embody the theory, take control"
-description: "Control theory and the wrist strategy: where handstand collapses?"
+description: "Maintain balance means controlling the centre of pressure, which is the point of application where all the ground reaction forces from the floor converge.
+It can only lie within the hand footprint: balance is no longer only about where the body is, but also about where the body is able to push against the ground. The question is: where handstand collapses?"
 tags: [handstand, biomechanics, inverted pendulum, control theory, embodiment]
 categories: [rigid-body, handstand]
 image: /assets/img/cop/og_outside_in.png
@@ -23,7 +24,7 @@ $$
 
 This is a reasonable result but not the whole picture. Let’s give all this unapologetically mathematical talk a deep, individual, neuromuscular meaning. 
 
-Maintain balance means control the *[centre of pressure](#note-cop){:#ref-cop .note-ref}* (CoP), which is the point of application where all the ground reaction forces from the floor converge. 
+Maintain balance means controlling the *[centre of pressure](#note-cop){:#ref-cop .note-ref}* (CoP), which is the point of application where all the ground reaction forces from the floor converge. 
 
 The centre of pressure comes out of gait analysis and postural studies, but it applies just as well to the handstand. It's the point of contact with the world, the point of passage from passive to active, where gravity goes from being something you endure to something you manage.
 
