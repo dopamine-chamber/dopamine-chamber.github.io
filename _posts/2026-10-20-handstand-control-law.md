@@ -1,7 +1,8 @@
 ---
 layout: post
 title: "Outside in: embody the theory, take control"
-description: "Control theory and the wrist strategy: where handstand collapses?"
+description: "Maintain balance means controlling the centre of pressure, which is the point of application where all the ground reaction forces from the floor converge. 
+It can only lie within the hand footprint, so hand geometry is also a thing. From this point of view, where handstand collapses?"
 tags: [handstand, biomechanics, inverted pendulum, control theory, embodiment]
 categories: [rigid-body, handstand]
 image: /assets/img/cop/og_outside_in.png
