@@ -1,13 +1,45 @@
 ---
 layout: post
-title: "The human body is a multi-joint system"
-date: 2026-10-21
+title: "The multi-joint system"
+date: 2026-12-08
 published: false
 ---
 
+# Pausa di riflessione
+
+Fino ad adesso abbiamo definito un modello che funziona:
+
+* su due braccia 
+* per una straight handstand a gambe unite
+* nell'ipotesi di corpo non articolato, ovvero trascurando i momenti indotti dalle altre articolazioni.
+
+Pausa di riflessione.
+
+Cosa succede al nostro modello se una di queste ipotesi viene meno?
+
+# Simmetria 
+
+Ci possono essere diverse situazioni che rendono una verticale non simmetrica sul piano frontale, la più comune è quella di un braccio che spinge più dell'altro. Non è un atteggiamento fisiologico, ma una risposta alla fatica: questo atteggiamento tende infatti a manifestarsi a fatica, perché il braccio più debole si stancherà prima dell'altro e la verticale assume un'inclinazione verso questo. Non essendo un comportamento fisiologico della verticale, la risposta non è di tipo meccanico ma deve risiedere nell'allenamento. 
+
+Per quanto riguarda le altre articolazioni che prendono parte al processo della handstand, possiamo riassumere che questo avviene in due casi:
+
+* la tecnica non pulita
+* la configurazione non è quella di una straight handstand a gambe unite 
+
+# Caso 1: tecnica non pulita 
+
+In the [first post](https://www.slowconvergence.com/handstand-balance-model/) we introduced the idea of articulated body. Cosa vuol dire? 
+
+Che per tenere una verticale tutte le articolazioni prendono parte all'esercizio. Nell'ultimo post abbiamo già visto che in realtà la mano, dapprima semplificata ad un punto, ha una sua geometria e che considerarla porta a definire una dimensione in più per le forze e un centro di pressione, dove tutte le reazioni vincolari che si oppongono alla gravità convergono.
+
+In ogni caso, nel fare questo, stiamo ancora considerando la mano come elemento piatto e privo di articolazioni. In realtà la mano comprende: 
+
+* carpometacarpal (CMC) joints
+* metacarpophalangeal (MCP) joints 
+
 At the macroscopic level, we can represent the human body as an articulated system: a collection of connected segments that can rotate relative to one another at the wrists, elbows, shoulders, hips, knees and ankles.
 
-Let’s return to the straight handstand. Maintaining this position requires coordinated control of the body’s joint configuration, expressed through a beautiful alternation between flexion and extension:
+Se esplicitassimo le articolazioni di tutto il corpo, otteniamo  la configurazione expressed through a beautiful alternation between flexion and extension:
 
 - toes are plantar flexed
 - ankles are plantar flexed
@@ -17,10 +49,14 @@ Let’s return to the straight handstand. Maintaining this position requires coo
 - shoulders are flexed
 - elbows are extended
 - wrists are extended
-- carpometacarpal (CMC) joints are flexed
-- metacarpophalangeal (MCP) joints are flexed
 
-Note: The CMC and MCP joints are actually in an extended position. However, when weight is placed on the fingers, the muscles contract to push the floor away, generating active force. We will explore this mechanism in detail in a dedicated article.
+Per le articolazioni della mano, il discorso è un po' più complicato, siccome non hanno una buona prassi, ma sono soggette a sostenere tutti gli adattamenti.
+
+# Non sei in full a gambe unite
+
+Ovviamente quando avazi il modello viene meno perché non passerai tutta la vita in full, anche se è la verticale per eccellenza.
+
+
 
 Behind this mathematically fascinating symmetry, each joint contributes to the body’s overall mechanical behavior. Muscles generate forces and joint torques that help maintain the configuration, while the contact forces at the hands provide the external support needed to balance against gravity. When you change your shape in a handstand — for example, by opening your shoulders or arching your back — you change the positions of your body segments. This alters the distribution of mass relative to the joints and changes the torques required to control the movement.
 
