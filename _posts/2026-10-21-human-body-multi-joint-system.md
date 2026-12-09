@@ -74,9 +74,9 @@ Tuttavia il baricentro si è abbassato molto, che è un vantaggio dal punto di v
 
 Se l'addome si allunga però, ciò che c'è dietro si accorcerà: si avrà la sensazione di maggiore fatica sulla schiena e sulle spalle, che si troveranno ad aprirsi leggermente per bilanciare geometricamente la configurazione e il centro delle pressioni si sposterà leggermente verso le dita.
 
-A questo punto noterai che anche lo sguardo si sposta, in direzione opposta a quella del centro di pressione.
-
 In pratica, behind this mathematically fascinating symmetry, each joint contributes to the body’s overall mechanical behavior. Muscles generate forces and joint torques that help maintain the configuration, while the contact forces at the hands provide the external support needed to balance against gravity. 
 
 ## Eyesight 
+
+Quando cambi configurazione, si nota che anche lo sguardo si sposta, in direzione opposta a quella del centro delle pressioni. 
 
