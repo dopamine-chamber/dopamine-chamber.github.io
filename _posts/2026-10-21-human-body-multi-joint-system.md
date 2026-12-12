@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "The multi-joint system"
+title: "Disassembling handstand"
 date: 2026-12-08
 published: false
 ---
@@ -31,7 +31,7 @@ Per quanto riguarda le altre articolazioni che prendono parte al processo della 
 * la tecnica non pulita
 * la configurazione ricercata non è quella di una straight handstand a gambe unite 
 
-# Caso 1: tecnica non pulita 
+# Caso 1: stai spezzando la linea
 
 Sei ancora nella fase 0 della pratica, ovvero prima di costruire il pendolo. Oltre all'asimmetria dovuta alla forza non pari tra i due arti, anche gli altri muscoli possono essere più o meno bravi e allenati a tenere ferme le altre articolazioni. Tu vuoi stare fermo, lì, in verticale a gambe unite, ma i muscoli mollano la presa: e allora le anche si chiudono, la schiena si apre (il core smette di stabilizzare e il torace si estende, meaning your belly si apre, si perde la retroversione e... come lo dite voi, questo concetto?)
 
