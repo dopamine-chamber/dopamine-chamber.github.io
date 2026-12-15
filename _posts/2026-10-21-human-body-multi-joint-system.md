@@ -26,12 +26,28 @@ Sei nella fase 0 della pratica. Qui si verificano diverse situazioni che rendono
 
 Non essendo un comportamento fisiologico della verticale, la risposta non è di tipo meccanico: deve risiedere nell'allenamento. 
 
+Mettiamolo quindi da parte e analizziamo le altre articolazioni.
+
 Per quanto riguarda le altre articolazioni che prendono parte al processo della handstand, questo avviene sommariamente in due casi:
 
-* la tecnica non pulita
 * la configurazione ricercata non è quella di una straight handstand a gambe unite 
+* stai sporcando la tecnica 
 
-# Caso 1: stai spezzando la linea
+# Non sei in full a gambe unite
+
+Come ha fatto fatica ad emergere, questo modello non dura per sempre. Quando avazi nella pratica, il modello viene meno perché approcciando le altre figure della disciplina del verticalismo, bisogna necessariamente tenere conto dei momenti indotti dalle altre articolazioni. 
+
+Si pensi ad una tuck, dove si passa dall'estensione totale alla flessione delle più importanti articolazioni coinvolte. Cambia quindi la configurazione delle leve più importanti e soprattutto, la posizione del centro di massa, che risiede vicino al bacino (la parte più pesante del corpo). 
+
+Questo introduce il concetto di corpo articolato: un sistema in cui le distanze tra alcuni segmenti sono dipendenti dalle distanze tra altri segmenti. 
+
+Per tornare all'esempio della tuck handstand, concettualmente otteniamo la posizione semplicemente flettendo le ginocchia e le anche. Ma facendo questo, anche altre lunghezze subiscono l'effetto di questa perturbazione. L'addome passa da una posizione di tenuta in accorciamento a una posizione di tenuta isometrica più in allungamento, e questo avrà un effetto sul posizionamento delle costole e l'attivazione quindi di flessione del torace che caratterizza una full handstand. Non sto dicendo che la verticale tuck vada eseguita a petto aperto, sto dicendo che in quella configurazione, sarà più difficile tenere le attivazioni richieste per la full. Questo perché il centro di massa si è spostato verso la schiena.
+
+Tuttavia il baricentro si è abbassato molto, che è un vantaggio dal punto di vista del torque generato dall'effetto della gravità.
+
+Se l'addome si allunga però, ciò che c'è dietro si accorcerà: si avrà la sensazione di maggiore fatica sulla schiena e sulle spalle, che si troveranno ad aprirsi leggermente per bilanciare geometricamente la configurazione e il centro delle pressioni si sposterà leggermente verso le dita.
+
+# stai spezzando la linea
 
 Sei ancora nella fase 0 della pratica, ovvero prima di costruire il pendolo. Oltre all'asimmetria dovuta alla forza non pari tra i due arti, anche gli altri muscoli possono essere più o meno bravi e allenati a tenere ferme le altre articolazioni. Tu vuoi stare fermo, lì, in verticale a gambe unite, ma i muscoli mollano la presa: e allora le anche si chiudono, la schiena si apre (il core smette di stabilizzare e il torace si estende, meaning your belly si apre, si perde la retroversione e... come lo dite voi, questo concetto?)
 
@@ -45,7 +61,9 @@ Adesso facciamo ancora un passo in più, andando a spacchettare la mano nei suoi
 * metacarpophalangeal (MCP) joints 
 * palmo
 
-Estendendo il concetto a tutto il corpo, we can represent the human body as a collection of connected segments that can rotate relative to one another at the wrists, elbows, shoulders, hips, knees and ankles.
+Estendendo il concetto a tutto il corpo, possiamo fare un discorso simile per tutte le articolazioni del corpo. 
+
+we can represent the human body as a collection of connected segments that can rotate relative to one another at the wrists, elbows, shoulders, hips, knees and ankles.
 
 In verticale, queste articolazioni si esprimono through a beautiful alternation between flexion and extension:
 
@@ -59,22 +77,6 @@ In verticale, queste articolazioni si esprimono through a beautiful alternation 
 - wrists are extended
 
 Per le articolazioni della mano, il discorso è un po' più complicato, siccome non hanno una prassi, ma sono soggette a sostenere tutti gli adattamenti.
-
-# Non sei in full a gambe unite
-
-Come ha fatto fatica ad emergere, questo modello difficilmente dura per sempre. Quando avazi nella pratica, il modello viene meno perché approcciando le altre figure della disciplina del verticalismo, bisogna necessariamente tenere conto dei momenti indotti dalle altre articolazioni. 
-
-Si pensi ad una tuck, dove si passa dall'estensione totale alla flessione delle più importanti articolazioni coinvolte. Cambia quindi la configurazione delle leve più importanti e soprattutto, la posizione del centro di massa, che risiede vicino al bacino (la parte più pesante del corpo). 
-
-Questo introduce il concetto di corpo articolato: un sistema in cui le distanze tra alcuni segmenti sono dipendenti dalle distanze tra altri segmenti. 
-
-Per tornare all'esempio della tuck handstand, concettualmente otteniamo la posizione semplicemente flettendo le ginocchia e le anche. Ma facendo questo, anche altre lunghezze subiscono l'effetto di questa perturbazione. L'addome passa da una posizione di tenuta in accorciamento a una posizione di tenuta isometrica più in allungamento, e questo avrà un effetto sul posizionamento delle costole e l'attivazione quindi di flessione del torace che caratterizza una full handstand. Non sto dicendo che la verticale tuck vada eseguita a petto aperto, sto dicendo che in quella configurazione, sarà più difficile tenere le attivazioni richieste per la full. Questo perché il centro di massa si è spostato verso la schiena.
-
-Tuttavia il baricentro si è abbassato molto, che è un vantaggio dal punto di vista del torque generato dall'effetto della gravità.
-
-Se l'addome si allunga però, ciò che c'è dietro si accorcerà: si avrà la sensazione di maggiore fatica sulla schiena e sulle spalle, che si troveranno ad aprirsi leggermente per bilanciare geometricamente la configurazione e il centro delle pressioni si sposterà leggermente verso le dita.
-
-In pratica, behind this mathematically fascinating symmetry, each joint contributes to the body’s overall mechanical behavior. Muscles generate forces and joint torques that help maintain the configuration, while the contact forces at the hands provide the external support needed to balance against gravity. 
 
 ## Eyesight 
 
