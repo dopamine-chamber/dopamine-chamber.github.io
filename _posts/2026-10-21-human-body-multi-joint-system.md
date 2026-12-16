@@ -5,18 +5,16 @@ date: 2026-12-08
 published: false
 ---
 
-# Pausa di riflessione
+# Quando il pendolo inverso non basta più?
 
-Il modello descritto fino ad adesso, il pendolo inverso, ha dei limiti. Questa presa di coscienza è 
+A un certo punto il modello del pendolo inverso non basta più. E questa presa di coscienza è 
 * teorica, perché è un modello e in quanto tale funziona solo all'interno del suo dominio
-* empirica, perché anche nella realtà, a un certo punto, esci da quel dominio applicativo inizialmente rappresentato, studiato e analizzato come un pendolo inverso.
+* empirica, perché anche nella realtà, a un certo punto, esci da quel dominio applicativo inizialmente rappresentato, studiato e analizzato come un pendolo inverso
 
 Il pendolo inverso funziona infatti molto bene:
 
 * su due braccia 
 * nell'ipotesi di corpo non articolato, ovvero trascurando i momenti indotti dalle altre articolazioni
-
-Praticamente, fino ad oggi abbiamo considerato nullo il costo di tenere ferme tutte le altre articolazioni del corpo che contribuiscono alla verticale a gambe unite, relegando il concetto di torque solo al polso. In realtà, verificare queste condizioni - soprattutto la seconda - ha un certo costo. Condizionare il corpo a quel tipo di stabilità richiede anni di pratica: è difficile costruire un buon pendolo con il proprio corpo. Si sperimenta spesso quello che matematicamente succede al modello se usciamo fuori dal suo dominio: quello che sappiamo sulla verticale non funziona più.
 
 Cosa succede in pratica al modello se una di queste ipotesi viene meno?
 
@@ -28,14 +26,18 @@ Non essendo un comportamento fisiologico della verticale, la risposta non è di 
 
 Mettiamolo quindi da parte e analizziamo le altre articolazioni.
 
-Per quanto riguarda le altre articolazioni che prendono parte al processo della handstand, questo avviene sommariamente in due casi:
+# Quanto costa stare fermi?
+
+Fino ad oggi abbiamo considerato nullo il costo di tenere ferme tutte le altre articolazioni del corpo che contribuiscono alla verticale a gambe unite, relegando il concetto di torque solo al polso. In realtà, verificare questa condizione, ha un certo costo. Condizionare il corpo a questa stabilità richiede anni di pratica: è difficile costruire un buon pendolo con il proprio corpo. Si sperimenta spesso quello che matematicamente succede al modello se usciamo fuori dal suo dominio: quello che sappiamo sulla verticale non funziona più.
+
+Ma quando è che usciamo dal dominio? Sommariamente in due casi:
 
 * la configurazione ricercata non è quella di una straight handstand a gambe unite 
 * stai sporcando la tecnica 
 
 # Non sei in full a gambe unite
 
-Come ha fatto fatica ad emergere, questo modello non dura per sempre. Quando avazi nella pratica, il modello viene meno perché approcciando le altre figure della disciplina del verticalismo, bisogna necessariamente tenere conto dei momenti indotti dalle altre articolazioni. 
+Come ha fatto fatica ad emergere, questo modello non dura per sempre. Quando avanzi nella pratica, il modello viene meno perché approcciando le altre figure della disciplina del verticalismo, bisogna necessariamente tenere conto dei momenti indotti dalle altre articolazioni. 
 
 Si pensi ad una tuck, dove si passa dall'estensione totale alla flessione delle più importanti articolazioni coinvolte. Cambia quindi la configurazione delle leve più importanti e soprattutto, la posizione del centro di massa, che risiede vicino al bacino (la parte più pesante del corpo). 
 
@@ -67,14 +69,34 @@ we can represent the human body as a collection of connected segments that can r
 
 In verticale, queste articolazioni si esprimono through a beautiful alternation between flexion and extension:
 
-- toes are plantar flexed
-- ankles are plantar flexed
-- knees are extended
-- hips are extended
-- thorax is flexed
-- shoulders are flexed
-- elbows are extended
+
 - wrists are extended
+
+I polsi sono l'articolazione più sollecitata, il primo punto di contatto con il suolo. Nel nostro primo modello, erano punti di rotazione di tutte le forze. Il polso si prende una gran fetta del lavoro: deve mantenere le spalle sopra le mani. Un angolo troppo acuto da cadere verso la pancia. Un angolo troppo ottuso fa cadere verso la schiena. Non deve essere perfettamente perpendicolare: deve essere giusto. 
+
+- elbows are extended
+
+I gomiti tesi sono la parola d'ordine delle verticali. L'estensione del gomito è un compito del tricipite. Oltre all'estensione, i gomiti devono essere extraruotati, in pratica devono guardare verso ciò che è di fronte a te. questo attiva ancora di più il tricipite, ma soprattutto non potrebbe accadere senza una corretta attivazione delle spalle.
+
+- shoulder are flexed 
+
+Le spalle. Le spalle sono aperte: non troppo, non troppo poco. Sono aperte, respirano, ma sono attive. Bisogna spingere verso l'alto per far respirare l'articolazione e creare spazio, ma non poggiarsi totalmente sulla totale mobilità che uno ha: questo non fa molto bene all'articolazione, soprattutto se non si ha abbastanza forza per reggere la mobilità. 
+
+- thorax is flexed
+
+L'attivazione del plesso solare 
+
+- hips are extended
+
+e leggermente extraruotate
+
+- knees are extended 
+
+gambe tese 
+
+- ankles and toes are plantar flexed
+
+in gergo, il piede è puntato. 
 
 Per le articolazioni della mano, il discorso è un po' più complicato, siccome non hanno una prassi, ma sono soggette a sostenere tutti gli adattamenti.
 
