@@ -18,14 +18,17 @@ series_order: 1
 
 Just like everything else on Earth, handstands are bound by gravity, and being upside down makes it way more annoying.
 
-In my early years, my approach to the practice was very mechanical: I wanted to understand handstands as if they were a physics problem to solve - a problem of finding the right configuration within the gravitational field. It won’t come as a surprise to say that understanding the physics behind a handstand wasn’t much help in understanding how to actually learn it. Maybe, since I couldn’t rely on experience, I wanted to make sense of it intellectually first.
+In my early years, my approach to the practice was very mechanical: I wanted to understand handstands as if they were a physics problem to solve - a problem of finding the right configuration within the gravitational field. It won’t come as a surprise to say that understanding the physics behind a handstand wasn’t much help in understanding how to actually learn it. 
 
-Yet, what people generally say about handstands sound similar to what my Physics I professor said on the first day of the course:
-*"Sorry if this first lecture may sound complicated. Physics has no beginner level."*
+The point is that, initially, since I didn't have enough experience in the field to rely on, I wanted to understand it intellectually.
 
-Like in physics, in handbalancing the barrier to entry is high, and progress demands an immediate reckoning with your capabilities: if you’re not confident with the exercise demand, the initial gap between where you are and your goal is huge, and closing that gap usually takes a very long time. Maybe that was the point of contact that, subconsciously, pushed me to adopt the same lens for both things.
+Yet, the things handstand practitioners say to each other are actually similar to what you hear in the lecture halls of an engineering course.
 
-Therefore, the aim of this blog is neither to provide a method for practicing handstands nor to teach how to perform them. What follows is a diary of the conceptual rabbit hole I have been exploring during the journey.
+I remember that one day, during the first lecture of the course, physics professor started out with: *"Sorry if this sounds a bit complicated. There isn't really a beginner level in physics."*
+
+Here it's a similar story. Just as in physics, in handstands, the barrier to entry and the dropout rate are high: progress requires an immediate confrontation with your own abilities, the gap between starting out and the final goal is huge, and closing that gap takes a very long time.
+
+Therefore, the aim of this blog is neither to provide a method for practicing handstands nor to teach how to perform them. What follows is a diary of the *conceptual rabbit hole* I have been exploring during the journey.
 
 Sure, observing the phenomenon and describing the underlying principles that make it possible can be somewhat reassuring. Although my mind doesn't love them, formulas help a lot to support and clarify what often exists only in our mind as a confused cloud. I tend to be an anxious person, and when irrational fears creep into my mind, I like to keep them in check by using numbers to anchor myself in reality. Almost always, I find that the anxiety was only in my head, not in the facts. 
 
@@ -73,9 +76,9 @@ The point is not to define that this torque from wrists exist, but to understand
 
 In a first mainstream simplification, we say that when we're falling toward our back, we press with our fingers to generate a force opposite to the fall, and when we're falling toward our stomach, we press with our palms for the same goal. How hard, for how long, and with which exact spot on the hand are all the questions that essentially describe the art of handbalancing.
 
-This is what moves us from a purely explanatory level to the actual experience of how you work with your hands, and on your hands and it makes the work more captivating. This is the deeply experiential, not spelled out part, and complexity is part of the game.
+This is what moves us from a purely explanatory level to the actual experience of how you work *with your hands, and on your hands*, and it makes the work more captivating, since it takes us into the realm of complexity.
 
-Actually, being upside down is not what we evolved for, and I'm fascinated by its ability to reorganize and adapt, even when faced with such an unusual, functionally useless, mentally draining and frustrating task.
+We didn't evolve to handbalance, which is why I'm fascinated by the human body's ability to reorganize and adapt—even when faced with a task that is so unusual, functionally pointless, and mentally exhausting.
 
 # Understanding models 
 
