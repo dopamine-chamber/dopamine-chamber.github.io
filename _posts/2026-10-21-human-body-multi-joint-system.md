@@ -1,7 +1,13 @@
 ---
 layout: post
 title: "Disassembling handstand"
-date: 2026-12-08
+description: ""
+tags: [handstand, biomechanics, inverted pendulum, control theory, embodiment]
+categories: [articulated-body, handstand]
+image: 
+date: 2026-12-17
+last_modified_at: 2026-12-17
+series_order: 5
 published: false
 ---
 
