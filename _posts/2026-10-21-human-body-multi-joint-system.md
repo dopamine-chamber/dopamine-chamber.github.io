@@ -22,7 +22,7 @@ Cosa succede in pratica al modello se una di queste ipotesi viene meno?
 
 Sei nella fase 0 della pratica. Qui si verificano diverse situazioni che rendono una verticale non simmetrica sul piano frontale, la più comune è quella di un braccio che spinge più dell'altro. Non è un atteggiamento fisiologico, ma una risposta alla fatica: questo atteggiamento tende infatti a manifestarsi a fatica, perché il braccio più debole si stancherà prima dell'altro e la verticale assume un'inclinazione verso questo. Qui il sistema collassa, perché usciamo fuori dalle due condizioni di esistenza: *il comportamento della verticale non è più prevedibile*.
 
-Non essendo un comportamento fisiologico della verticale, la risposta non è di tipo meccanico: deve risiedere nell'allenamento. 
+Non essendo un comportamento fisiologico della verticale, la risposta non è di tipo meccanico: deve risiedere nell'allenamento e nel consolidamento della corretta postura che permette di resistere alla fatica della verticale.
 
 Mettiamolo quindi da parte e analizziamo le altre articolazioni.
 
@@ -76,11 +76,11 @@ I polsi sono l'articolazione più sollecitata, il primo punto di contatto con il
 
 - elbows are extended
 
-I gomiti tesi sono la parola d'ordine delle verticali. L'estensione del gomito è un compito del tricipite. Oltre all'estensione, i gomiti devono essere extraruotati, in pratica devono guardare verso ciò che è di fronte a te. questo attiva ancora di più il tricipite, ma soprattutto non potrebbe accadere senza una corretta attivazione delle spalle.
+I gomiti tesi sono la parola d'ordine delle verticali. L'estensione del gomito è un compito del tricipite. Oltre all'estensione, i gomiti devono essere extraruotati, in pratica devono guardare verso ciò che è di fronte a te. Questo attiva ancora di più il tricipite, ma soprattutto non potrebbe accadere senza una corretta attivazione delle spalle.
 
 - shoulder are flexed 
 
-Le spalle. Le spalle sono aperte: non troppo, non troppo poco. Sono aperte, respirano, ma sono attive. Bisogna spingere verso l'alto per far respirare l'articolazione e creare spazio, ma non poggiarsi totalmente sulla totale mobilità che uno ha: questo non fa molto bene all'articolazione, soprattutto se non si ha abbastanza forza per reggere la mobilità. 
+Le spalle sono aperte: non troppo, non troppo poco. Sono aperte, respirano, ma sono attive. Bisogna spingere verso l'alto per far respirare l'articolazione e creare spazio, ma non poggiarsi totalmente sulla totale mobilità che uno ha: questo non fa molto bene all'articolazione, soprattutto se non si ha abbastanza forza per reggere la mobilità. 
 
 - thorax is flexed
 
