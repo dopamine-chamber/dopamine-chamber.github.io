@@ -18,12 +18,12 @@ published: true
 
 # When the inverted pendulum is not enough
 
-At some point the inverted pendulum stops being enough. The realisation is both *theoretical* - because a model only works inside its domain - and *empirical*, because in practice you eventually step outside the domain of an inverted pendulum.
+At some point the **inverted pendulum** stops being enough. The realisation is both *theoretical* - because a model only works inside its domain - and *empirical*, because in practice you eventually step outside the domain of an inverted pendulum.
 
 In the [first introductory post](https://www.slowconvergence.com/handstand-balance-model/) the pendulum works under strict conditions:
 
 * two arms pushing the floor **symmetrically**
-* the body is **one rigid stick**: the [other joints](#note-joints){:#ref-joints .note-ref} are assumed to be held still, so that the torques they could produce stay out of the equations, meaning the handstand you are holding is a two arms straight handstand shape
+* the body is **one rigid stick**: the [other joints](#note-joints){:#ref-joints .note-ref} are assumed to be held still, so that the torques they could produce stay out of the equations, meaning the handstand you are holding is a **two arms straight handstand** shape
 {: style="display: block; margin-left: 30px;"}
 
 But, as told in the first article, building a body that behaves like a good pendulum takes years of practice. What happens to the model when one of these conditions falls? 
@@ -32,7 +32,7 @@ But, as told in the first article, building a body that behaves like a good pend
 
 Imagine to move to frontal plane and can finally see both hands. And you notice that one arm pushing more than the other (Figure 1). The weaker arm gives in first and the whole body leans toward the side that carries more. 
 
-This is the cost of having a real body: human body is not a symmetrical apparatus. Training is necessary to compensate for these individual tendencies. When fatigue sets in, the errors that reflect each person's characteristics start to emerge.
+This is the cost of having a real body: human body is **not a symmetrical apparatus**. Training is necessary to compensate for these individual tendencies. When fatigue sets in, the errors that reflect each person's characteristics start to emerge.
 
 Before getting into handstands, I used to train powerlifting lifts, and one of the training strategies used with me was precisely to push me to the point of fatigue to see which errors would emerge and identify where there was room for individual improvement.
 
@@ -51,13 +51,13 @@ So far we assumed that holding all the other joints still costs nothing, and we 
 
 One example: the core stops stabilising, the pelvis tilts forward (an [anterior tilt](#note-tilt){:#ref-tilt .note-ref}), the ribs open ([rib flare](#note-flare){:#ref-flare .note-ref}) and the body curves into what handbalancers call the *banana handstand*. In this case, the contribution of the other joints is made explicit.
 
-In the first post we introduced the idea of an [articulated body](#note-artic){:#ref-artic .note-ref}: a set of segments, each approximated as rigid, connected by joints. The distances between points of the *same* segment stay constant; the distances between points of *different* segments change with the joint angles. 
+In the first post we introduced the idea of an **[articulated body](#note-artic){:#ref-artic .note-ref}**: a set of segments, each approximated as rigid, connected by joints. The distances between points of the *same* segment stay constant; the distances between points of *different* segments change with the joint angles. 
 
 And since the centre of mass is the weighted average of the segments, it moves every time a joint does.
 
 # The articulated body: the balancing chain
 
-[Here](https://www.slowconvergence.com/handstand-control-law/) we discovered how the the hand, first reduced to a point, has its own geometry, and that this adds a dimension to the forces and defines a centre of pressure. 
+[Here](https://www.slowconvergence.com/handstand-control-law/) we discovered how the the hand, first reduced to a point, has its own geometry, and that this adds a dimension to the forces and defines a **centre of pressure**. 
 
 Now we go one step further and take the body apart, joint by joint. Seen as a chain of segments, the body is connected at the wrists, elbows, shoulders, hips, knees and ankles. In a handstand, these joints take part in a beautiful alternation of flexion and extension. 
 
@@ -71,7 +71,7 @@ Under the wrist, the hand is a small mechanism of its own, made of:
 * the palm itself.
 {: style="display: block; margin-left: 30px;"}
 
-The fingers are what makes pushing toward the back possible, and the palm what makes pushing toward the belly possible. The centre of pressure can travel only as far as this structure lets it (Figure 2). 
+The fingers are what makes pushing toward the back possible, and the palm what makes pushing toward the belly possible. The **centre of pressure** can travel only as far as this structure lets it (Figure 2). 
 
 The hand joints have no single "correct" position in a handstand: they are the ones that absorb all the adaptations of the rest of the body.
 
@@ -84,7 +84,7 @@ The hand joints have no single "correct" position in a handstand: they are the o
 
 The wrists are the most loaded joint and the first contact with the floor. In our first model, they were the pivot for all the forces. Their job is to keep the shoulders over the hands.
 
-What decides the fall is not the wrist angle alone, but where the centre of mass sits relative to the base of support. If it drifts toward the fingers, you answer by pressing the fingers; if it drifts toward the palm, by pressing the palm (Figure 3). 
+What decides the fall is not the wrist angle alone, but where the **centre of mass** sits relative to the *base of support*. If it drifts toward the fingers, you answer by pressing the fingers; if it drifts toward the palm, by pressing the palm (Figure 3). 
 
 By "wrist angle" I mean the angle between the forearm and the hand, in the sagittal plane: a more open angle shifts the shoulders toward the back, a more closed one toward the belly. It does not have to be perfectly perpendicular, it has to be right.
 
@@ -95,7 +95,7 @@ By "wrist angle" I mean the angle between the forearm and the hand, in the sagit
 
 ## The elbows: extended
 
-Straight elbows are the watchword of handstands. When the elbow bends, it moves away from the line between wrist and shoulder, and that distance becomes a lever arm the triceps has to hold (Figure 4).
+**Straight elbows** are the watchword of handstands. When the elbow bends, it moves away from the line between wrist and shoulder, and that distance becomes a lever arm the triceps has to hold (Figure 4).
 
 The elbows also point forward, in the direction you are facing.
 
@@ -108,7 +108,7 @@ The elbows also point forward, in the direction you are facing.
 
 The shoulders are open - not too much, not too little: you push up through the ground to create space in the joint, without leaning on all the mobility you have, which is not that good for the joints - especially if you do not have enough strength to hold it.
 
-In terms of the model, the shoulder angle decides where the trunk and the legs sit relative to the arms. If the shoulders close, the trunk goes toward the belly; if they open past the line, it goes toward the back. In both cases the centre of mass moves (Figure 5), and with it the point where you have to push.
+In terms of the model, the **shoulder angle** decides where the trunk and the legs sit relative to the arms. If the shoulders close, the trunk goes toward the belly; if they open past the line, it goes toward the back. In both cases the centre of mass moves (Figure 5), and with it the point where you have to push.
 
 <figure>
   <img src="/assets/img/articulated/fig04_shoulder.svg" width="580" height="392" alt="Three bodies with vertical arms: shoulder closed (centre of mass toward the belly), in line (over the hands) and past the line (toward the back).">
@@ -117,7 +117,7 @@ In terms of the model, the shoulder angle decides where the trunk and the legs s
 
 ## The thorax
 
-The trunk is not a joint, but it is not a rigid link either. What matters in a handstand is the position of the ribcage relative to the spine (Figure 6).
+The trunk is not a joint, but it is not a rigid link either. What matters in a handstand is the *position of the ribcage* relative to the spine (Figure 6).
 
 <figure>
   <img src="/assets/img/articulated/fig05_thorax.svg" width="580" height="424" alt="Close-up of the trunk. Left: ribs held in line by the abdominals. Right: lower ribs open toward the belly side and the back arches.">
@@ -126,7 +126,7 @@ The trunk is not a joint, but it is not a rigid link either. What matters in a h
 
 ## The pelvis and the hips
 
-The pelvis is the link between trunk and legs, and its tilt decides whether the line stays straight. With a posterior tilt, trunk and legs share one line; with an anterior tilt, the lower back arches, the ribs follow and the banana appears (Figure 7).
+The pelvis is the link between trunk and legs, and its tilt decides whether the line stays straight. With a posterior tilt, trunk and legs share one line; with an **anterior tilt**, the lower back arches, the ribs follow and the banana appears (Figure 7).
 
 <figure>
   <img src="/assets/img/articulated/fig06_pelvis.svg" width="580" height="414" alt="Close-up of the pelvis as a tilted bar through the hip. Left: posterior tilt, trunk and legs in one line. Right: anterior tilt, the lower back arches.">
@@ -162,7 +162,7 @@ In handstand jargon, *point the foot* (Figure 10).
 
 As the practice progresses, the model fails for a second reason: the other figures of the discipline require you to account for the torques of the other joints.
 
-Think of a tuck, where you go from total extension to flexion of the main joints (Figure 11). The configuration of the levers changes, and above all the position of the centre of mass, which sits near the pelvis, the heaviest part of the body.
+Think of a **tuck**, where you go from total extension to flexion of the main joints (Figure 11). The configuration of the levers changes, and above all the position of the centre of mass, which sits near the pelvis, the heaviest part of the body.
 
 <figure>
   <img src="/assets/img/articulated/fig10_tuck.svg" width="580" height="392" alt="A full handstand and a tuck handstand side by side. In the tuck the hips and knees fold, the hips travel back and the centre of mass is closer to the wrists: the distance h gets shorter.">
@@ -175,13 +175,13 @@ $$
 \lambda = \sqrt{\frac{g}{h}}
 $$
 
-so a smaller $$h$$ means a larger $$\lambda$$: the body falls faster. A tuck needs less torque, but leaves you less time to react.
+so a smaller $$h$$ means a larger $$\lambda$$: the body falls faster. **A tuck needs less torque, but leaves you less time to react.**
 
 In my experience a tuck also changes what the rest of the body has to do. The abdominals go from being held shortened to being held isometrically in a more lengthened position, and that makes it harder to keep the rib control of the full handstand. I am not saying a tuck should be done with open ribs: only that, in that configuration, the activations of the full are harder to keep. What is behind the abdomen shortens, and I feel more effort in the back and shoulders, which tend to open slightly to balance the configuration geometrically. These are my sensations, not a result from the literature.
 
 # Eyesight
 
-We can also include gaze among all these components, since changing where we look can influence what happens during a handstand. Gaze is closely linked to neck position, and the literature is clear on two points: neck flexion impairs handstand performance, and closing the eyes decreases stability.
+We can also include gaze among all these components, since changing where we look can influence what happens during a handstand. Gaze is closely linked to neck position, and the literature is clear on two points: **neck flexion impairs handstand performance**, and closing the eyes decreases stability.
 
 For example, if you try to look straight ahead while in a handstand, flexing your neck in the process, your entire body alignment will be affected, making the position harder to maintain. Even without considering other factors, such as balance control and the vestibular system, simply changing the configuration of your joints has consequences. The change might be small, but in a handstand, small changes matter. This is one of the reasons why performing a head-in handstand is so difficult.
 
