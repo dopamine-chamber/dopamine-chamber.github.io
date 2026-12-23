@@ -21,50 +21,56 @@ published: false
 At some point the inverted pendulum stops being enough. The realisation is twofold:
 
 * *theoretical*, because a model only works inside its domain;
-* *empirical*, because in practice you eventually step outside that domain, the one in which the handstand was represented, studied and analysed as an inverted pendulum.
+* *empirical*, because in practice you eventually step outside the domain of an inverted pendulum.
 
 The pendulum works very well under two conditions:
 
-* the weight is shared by **two arms**, symmetrically;
+* two arms pushing the floor **symmetrically**;
 * the body is **one rigid stick**: the [other joints](#note-joints){:#ref-joints .note-ref} are assumed to be held still, so that the torques they could produce stay out of the equations.
 {: style="display: block; margin-left: 30px;"}
 
-What happens to the model when one of these conditions no longer holds? A well-known study of twelve experienced gymnasts gives a sense of how far the pendulum goes: the wrist strategy alone covered about 88% of the time in an unperturbed handstand and about 76% when the gymnasts were perturbed, with the elbow taking most of the rest (Blenkinsop et al., 2017). The pendulum is a very good first approximation. It is not the whole story.
+What happens to the model when one of these conditions falls? 
 
-# Symmetry: one hypothesis, not two
+# Symmetry
 
-The first condition to fall is symmetry. The model lives in the sagittal plane, the side view, and it cannot say anything about what happens between the two hands.
+Imagine to move to frontal plane and can finally see both hands. And you notice that one arm pushing more than the other (Figure 1). 
 
-The most common case is one arm pushing more than the other (Figure 1). In my practice it shows up most when I am tired: the weaker arm gives in first and the whole body leans toward the side that carries more. I do not have a source for the cause, and I would not reduce it to fatigue alone: handedness and habit are likely candidates too.
+In my practice it shows up most when I am tired: the weaker arm gives in first and the whole body leans toward the side that carries more. 
 
-What is certain is that the model is not suddenly unpredictable. It simply says nothing: the problem has moved to the frontal plane, which a sagittal model cannot describe.
+This one is not solved with mechanics, but with training, building the posture that lets you resist fatigue. 
+
+So let us set it aside.
 
 <figure>
   <img src="/assets/img/articulated/fig11_asymmetry.svg" width="580" height="392" alt="Front view of a handstand. Left: equal forces from the floor on the two hands. Right: the body leans to one side and that hand takes a larger force.">
   <figcaption>Figure 1. Front view. When one arm takes more of the load the body leans toward that side: a situation the sagittal model cannot describe.</figcaption>
 </figure>
 
-This one is not solved with mechanics but with training: building the posture that lets you resist fatigue. So let us set it aside, and look at the joints.
-
-# What does it cost to stay still?
+# The articulated body: struggling for stillness
 
 So far we assumed that holding all the other joints still costs nothing, and we kept the concept of torque only at the wrists. The rigid body model does not say that the other joint torques are zero. It says that the muscles manage to lock the joints and that we do not care how much that costs.
 
-That cost is real. Building a body that behaves like a good pendulum takes years of practice, and the model starts to fail in two situations:
+But, as told in the first article, building a body that behaves like a good pendulum takes years of practice, and the model starts to fail in two situations:
 
-* the shape you are looking for is not the straight handstand with legs together;
-* you are letting the technique get dirty.
+* your technique is getting dirty
+* the shape you are looking for is not the straight handstand with legs together
 {: style="display: block; margin-left: 30px;"}
 
-# Breaking the line
+In this last case, the muscles that hold the joints stop doing their job. One example: the core stops stabilising, the pelvis tilts forward (an [anterior tilt](#note-tilt){:#ref-tilt .note-ref}), the ribs open ([rib flare](#note-flare){:#ref-flare .note-ref}) and the body curves into what handbalancers call the *banana*.
 
-Here the muscles that hold the joints stop doing their job. The hips close, the back opens: the core stops stabilising, the pelvis tilts forward (an [anterior tilt](#note-tilt){:#ref-tilt .note-ref}), the lower ribs open ([rib flare](#note-flare){:#ref-flare .note-ref}) and the body curves into what handstanders call the *banana*.
+In the first post we introduced the idea of an [articulated body](#note-artic){:#ref-artic .note-ref}: a set of segments, each approximated as rigid, connected by joints. The distances between points of the *same* segment stay constant; the distances between points of *different* segments change with the joint angles. 
 
-In the first post we introduced the idea of an [articulated body](#note-artic){:#ref-artic .note-ref}: a set of segments, each approximated as rigid, connected by joints. The distances between points of the *same* segment stay constant; the distances between points of *different* segments change with the joint angles. And since the centre of mass is the weighted average of the segments, it moves every time a joint does.
+And since the centre of mass is the weighted average of the segments, it moves every time a joint does.
 
-In the last post we already saw that the hand, first reduced to a point, has its own geometry, and that this adds a dimension to the forces and defines a centre of pressure. Now we go one step further and take the body apart, joint by joint. Seen as a chain of segments, the body is connected at the wrists, elbows, shoulders, hips, knees and ankles, with the trunk acting as a flexible link between shoulders and hips.
+# The balancing chain 
 
-In a handstand, these joints take part in a neat alternation of flexion and extension. Let us go through them from the ground up.
+In the last post we already saw that the hand, first reduced to a point, has its own geometry, and that this adds a dimension to the forces and defines a centre of pressure. 
+
+Now we go one step further and take the body apart, joint by joint. 
+
+Seen as a chain of segments, the body is connected at the wrists, elbows, shoulders, hips, knees and ankles.
+
+In a handstand, these joints take part in a beautiful alternation of flexion and extension. 
 
 ## The hand
 
@@ -76,7 +82,9 @@ Under the wrist, the hand is a small mechanism of its own, made of:
 * the palm itself.
 {: style="display: block; margin-left: 30px;"}
 
-The fingers are what makes pushing toward the back possible, and the palm what makes pushing toward the belly possible. The centre of pressure can travel only as far as this structure lets it (Figure 2). The hand joints have no single "correct" position in a handstand: they are the ones that absorb all the adaptations of the rest of the body.
+The fingers are what makes pushing toward the back possible, and the palm what makes pushing toward the belly possible. The centre of pressure can travel only as far as this structure lets it (Figure 2). 
+
+The hand joints have no single "correct" position in a handstand: they are the ones that absorb all the adaptations of the rest of the body.
 
 <figure>
   <img src="/assets/img/articulated/fig01_hand.svg" width="580" height="330" alt="Side view of a hand on the floor with the CMC, MCP, PIP and DIP joints highlighted, and the range of travel of the centre of pressure from the palm to the fingertips.">
@@ -85,9 +93,11 @@ The fingers are what makes pushing toward the back possible, and the palm what m
 
 ## The wrist: extended
 
-The wrists are the most loaded joint and the first contact with the floor. In our first model they were the pivot for all the forces. Their job is to keep the shoulders over the hands.
+The wrists are the most loaded joint and the first contact with the floor. In our first model, they were the pivot for all the forces. Their job is to keep the shoulders over the hands.
 
-What decides the fall is not the wrist angle alone, but where the centre of mass sits relative to the base of support. If it drifts toward the fingers, you answer by pressing the fingers; if it drifts toward the palm, by pressing the palm (Figure 3). By "wrist angle" I mean the angle between the forearm and the hand, in the sagittal plane: a more open angle shifts the shoulders toward the back, a more closed one toward the belly. It does not have to be perfectly perpendicular, it has to be right.
+What decides the fall is not the wrist angle alone, but where the centre of mass sits relative to the base of support. If it drifts toward the fingers, you answer by pressing the fingers; if it drifts toward the palm, by pressing the palm (Figure 3). 
+
+By "wrist angle" I mean the angle between the forearm and the hand, in the sagittal plane: a more open angle shifts the shoulders toward the back, a more closed one toward the belly. It does not have to be perfectly perpendicular, it has to be right.
 
 <figure>
   <img src="/assets/img/articulated/fig02_wrist.svg" width="580" height="392" alt="Three straight bodies pivoting at the highlighted wrist: centre of mass toward the belly, over the hands and toward the back, with the answering torque of the wrist.">
@@ -96,9 +106,9 @@ What decides the fall is not the wrist angle alone, but where the centre of mass
 
 ## The elbows: extended
 
-Straight elbows are the watchword of handstands. Extending the elbow is a job for the triceps, but a straight arm also lets the load go through the bones instead of the muscles. When the elbow bends, it moves away from the line between wrist and shoulder, and that distance becomes a lever arm the triceps has to hold (Figure 4).
+Straight elbows are the watchword of handstands. When the elbow bends, it moves away from the line between wrist and shoulder, and that distance becomes a lever arm the triceps has to hold (Figure 4).
 
-The elbows also point forward, in the direction you are facing. That rotation does not happen at the elbow: it is an external rotation of the humerus, at the shoulder, and the elbow crease simply follows. It is the shoulder, not the elbow, that makes it possible.
+The elbows also point forward, in the direction you are facing.
 
 <figure>
   <img src="/assets/img/articulated/fig03_elbow.svg" width="580" height="370" alt="Left: extended elbow with the load through the bones. Middle: flexed elbow with a lever arm the triceps must hold. Right: front view of the arms, with the external rotation starting at the shoulders.">
@@ -107,7 +117,7 @@ The elbows also point forward, in the direction you are facing. That rotation do
 
 ## The shoulders: flexed
 
-The shoulders are open: not too much, not too little. Open means a shoulder flexion close to 180°, with the arms beside the ears. They are open, they breathe, but they are active. You push up through the ground to create space in the joint, without leaning on all the mobility you have: that does not do the joint any good, especially if you do not have enough strength to hold it.
+The shoulders are open - not too much, not too little: you push up through the ground to create space in the joint, without leaning on all the mobility you have, which is not that good for the joints - especially if you do not have enough strength to hold it.
 
 In terms of the model, the shoulder angle decides where the trunk and the legs sit relative to the arms. If the shoulders close, the trunk goes toward the belly; if they open past the line, it goes toward the back. In both cases the centre of mass moves (Figure 5), and with it the point where you have to push.
 
@@ -116,11 +126,9 @@ In terms of the model, the shoulder angle decides where the trunk and the legs s
   <figcaption>Figure 5. The shoulder. Closing or opening the angle tilts the trunk and legs relative to the arms, and the centre of mass goes with them.</figcaption>
 </figure>
 
-A note on the centre of pressure. In quasi-static equilibrium the centre of pressure sits right under the centre of mass. If the shoulders open to compensate for the legs, the centre of pressure does not necessarily move toward the fingers: that happens only if the projection of the centre of mass moves forward.
-
 ## The thorax
 
-The trunk is not a joint, but it is not a rigid link either. What matters in a handstand is the position of the ribcage relative to the spine. Here the abdominals do the work: they keep the ribs down and in, so that the trunk does not arch. When they let go, the ribs open (rib flare) and the lower back arches (Figure 6).
+The trunk is not a joint, but it is not a rigid link either. What matters in a handstand is the position of the ribcage relative to the spine (Figure 6).
 
 <figure>
   <img src="/assets/img/articulated/fig05_thorax.svg" width="580" height="424" alt="Close-up of the trunk. Left: ribs held in line by the abdominals. Right: lower ribs open toward the belly side and the back arches.">
@@ -154,16 +162,16 @@ Straight legs. When the knees bend, the feet go toward the back and the lower le
 
 ## Ankles and toes: plantar flexed
 
-In handstand jargon, the foot is pointed. It is the joint farthest from the ground, so its effect on the centre of mass is the smallest: a flexed foot changes the position of the centre of mass only slightly (Figure 10). It matters mostly for the line, and for how the legs feel.
+In handstand jargon, *point the foot* (Figure 10).
 
 <figure>
   <img src="/assets/img/articulated/fig09_ankle.svg" width="580" height="420" alt="Close-up of the lower leg and foot. Left: pointed foot continuing the leg. Right: flexed foot folded toward the belly.">
   <figcaption>Figure 10. The ankle. Pointed or flexed, the effect on the centre of mass is small: the foot is light and far from the pivot.</figcaption>
 </figure>
 
-# Not in a full, legs together
+# Another cause for leaving the model
 
-As the practice progresses, the model fails for a second reason: the other figures of the discipline *require* you to account for the torques of the other joints.
+As the practice progresses, the model fails for a second reason: the other figures of the discipline require you to account for the torques of the other joints.
 
 Think of a tuck, where you go from total extension to flexion of the main joints (Figure 11). The configuration of the levers changes, and above all the position of the centre of mass, which sits near the pelvis, the heaviest part of the body.
 
@@ -184,11 +192,11 @@ In my experience a tuck also changes what the rest of the body has to do. The ab
 
 # Eyesight
 
-There is one more thing that changes with the configuration: the gaze. The literature is clear on two points: neck flexion impairs handstand performance, and closing the eyes decreases stability (McDonald et al., 2025, summarising Asseman and Gahéry and other studies). Beyond that, I notice that when I change configuration my gaze moves too, apparently in the opposite direction of the centre of pressure. That is only my own observation, I have not found any study that supports or contradicts it, and it deserves a proper test.
+There is one more thing that changes with the configuration: the gaze. The literature is clear on two points: neck flexion impairs handstand performance, and closing the eyes decreases stability.
 
 # What is next
 
-Taking the handstand apart shows what the pendulum was hiding: not a stick, but a chain of joints, each one with its own job and its own cost, all of them contributing to where the centre of mass sits. The next step is to build a model that keeps that chain.
+Taking the handstand apart shows that the pendulum was hiding not just a stick, but a chain of joints, each one with its own job and its own cost, all of them contributing to where the centre of mass sits. The next step is to build a model that keeps that chain.
 
 This post is the first of *[the articulated body hypothesis](https://www.slowconvergence.com/blog/series/#part-b)*, Part B of the series, which picks up where [the rigid body hypothesis](https://www.slowconvergence.com/blog/series/#part-a) ends.
 [Next post →] Coming soon
