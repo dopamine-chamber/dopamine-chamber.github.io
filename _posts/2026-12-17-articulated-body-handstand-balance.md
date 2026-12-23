@@ -57,13 +57,7 @@ And since the centre of mass is the weighted average of the segments, it moves e
 
 # The articulated body: the balancing chain
 
-[Here](https://www.slowconvergence.com/handstand-control-law/) we discovered how the the hand, first reduced to a point, has its own geometry, and that this adds a dimension to the forces and defines a **centre of pressure**. 
-
-Now we go one step further and take the body apart, joint by joint. Seen as a chain of segments, the body is connected at the wrists, elbows, shoulders, hips, knees and ankles. In a handstand, these joints take part in a beautiful alternation of flexion and extension. 
-
-## The hand
-
-Under the wrist, the hand is a small mechanism of its own, made of:
+[Here](https://www.slowconvergence.com/handstand-control-law/) we discovered how the the hand, first reduced to a point, has its own geometry, and that this adds a dimension to the forces and defines a **centre of pressure**. This small mechanism is made of:
 
 * the carpometacarpal (CMC) joints, at the base of the palm;
 * the metacarpophalangeal (MCP) joints, the knuckles;
@@ -79,6 +73,8 @@ The hand joints have no single "correct" position in a handstand: they are the o
   <img src="/assets/img/articulated/fig01_hand.svg" width="580" height="330" alt="Side view of a hand on the floor with the CMC, MCP, PIP and DIP joints highlighted, and the range of travel of the centre of pressure from the palm to the fingertips.">
   <figcaption>Figure 2. The hand, taken apart. The centre of pressure can move between the heel of the hand and the fingertips: the joints highlighted are the ones that make that travel possible.</figcaption>
 </figure>
+
+Now we go one step further and take the body apart, joint by joint. Seen as a chain of segments, the body is connected at the wrists, elbows, shoulders, hips, knees and ankles. In a handstand, these joints take part in a beautiful alternation of flexion and extension. 
 
 ## The wrist: extended
 
@@ -115,7 +111,7 @@ In terms of the model, the **shoulder angle** decides where the trunk and the le
   <figcaption>Figure 5. The shoulder. Closing or opening the angle tilts the trunk and legs relative to the arms, and the centre of mass goes with them.</figcaption>
 </figure>
 
-## The thorax
+## The thorax and the ribs positioning
 
 The trunk is not a joint, but it is not a rigid link either. What matters in a handstand is the *position of the ribcage* relative to the spine (Figure 6).
 
