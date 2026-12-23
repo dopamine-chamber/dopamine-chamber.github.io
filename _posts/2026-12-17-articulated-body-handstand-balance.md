@@ -18,24 +18,23 @@ published: true
 
 # When the inverted pendulum is not enough
 
-At some point the inverted pendulum stops being enough. The realisation is twofold:
+At some point the inverted pendulum stops being enough. The realisation is both *theoretical* - because a model only works inside its domain - and *empirical*, because in practice you eventually step outside the domain of an inverted pendulum.
 
-* *theoretical*, because a model only works inside its domain;
-* *empirical*, because in practice you eventually step outside the domain of an inverted pendulum.
+In the [first introductory post](https://www.slowconvergence.com/handstand-balance-model/) the pendulum works under strict conditions:
 
-The pendulum works very well under two conditions:
-
-* two arms pushing the floor **symmetrically**;
-* the body is **one rigid stick**: the [other joints](#note-joints){:#ref-joints .note-ref} are assumed to be held still, so that the torques they could produce stay out of the equations.
+* two arms pushing the floor **symmetrically**
+* the body is **one rigid stick**: the [other joints](#note-joints){:#ref-joints .note-ref} are assumed to be held still, so that the torques they could produce stay out of the equations, meaning the handstand you are holding is a two arms straight handstand shape
 {: style="display: block; margin-left: 30px;"}
 
-What happens to the model when one of these conditions falls? 
+But, as told in the first article, building a body that behaves like a good pendulum takes years of practice. What happens to the model when one of these conditions falls? 
 
-# Symmetry
+# Dealing with symmetry: the cost of having a real body
 
-Imagine to move to frontal plane and can finally see both hands. And you notice that one arm pushing more than the other (Figure 1). 
+Imagine to move to frontal plane and can finally see both hands. And you notice that one arm pushing more than the other (Figure 1). The weaker arm gives in first and the whole body leans toward the side that carries more. 
 
-In my practice it shows up most when I am tired: the weaker arm gives in first and the whole body leans toward the side that carries more. 
+This is the cost of having a real body: human body is not a symmetrical apparatus. Training is necessary to compensate for these individual tendencies. When fatigue sets in, the errors that reflect each person's characteristics start to emerge.
+
+Before getting into handstands, I used to train powerlifting lifts, and one of the training strategies used with me was precisely to push me to the point of fatigue to see which errors would emerge and identify where there was room for individual improvement.
 
 This one is not solved with mechanics, but with training, building the posture that lets you resist fatigue. 
 
@@ -46,31 +45,21 @@ So let us set it aside.
   <figcaption>Figure 1. Front view. When one arm takes more of the load the body leans toward that side: a situation the sagittal model cannot describe.</figcaption>
 </figure>
 
-# The articulated body: struggling for stillness
+# Struggling for stillness: your technique is getting sloppy
 
-So far we assumed that holding all the other joints still costs nothing, and we kept the concept of torque only at the wrists. The rigid body model does not say that the other joint torques are zero. It says that the muscles manage to lock the joints and that we do not care how much that costs.
+So far we assumed that holding all the other joints still costs nothing, and we kept the concept of torque only at the wrists. The rigid body model does not say that the other joint torques are zero. It says that the muscles manage to lock the joints and that we do not care how much that costs. But what if the muscles that hold the joints stop doing their job. 
 
-But, as told in the first article, building a body that behaves like a good pendulum takes years of practice, and the model starts to fail in two situations:
-
-* your technique is getting dirty
-* the shape you are looking for is not the straight handstand with legs together
-{: style="display: block; margin-left: 30px;"}
-
-In this last case, the muscles that hold the joints stop doing their job. One example: the core stops stabilising, the pelvis tilts forward (an [anterior tilt](#note-tilt){:#ref-tilt .note-ref}), the ribs open ([rib flare](#note-flare){:#ref-flare .note-ref}) and the body curves into what handbalancers call the *banana*.
+One example: the core stops stabilising, the pelvis tilts forward (an [anterior tilt](#note-tilt){:#ref-tilt .note-ref}), the ribs open ([rib flare](#note-flare){:#ref-flare .note-ref}) and the body curves into what handbalancers call the *banana handstand*. In this case, the contribution of the other joints is made explicit.
 
 In the first post we introduced the idea of an [articulated body](#note-artic){:#ref-artic .note-ref}: a set of segments, each approximated as rigid, connected by joints. The distances between points of the *same* segment stay constant; the distances between points of *different* segments change with the joint angles. 
 
 And since the centre of mass is the weighted average of the segments, it moves every time a joint does.
 
-# The balancing chain 
+# The articulated body: the balancing chain
 
-In the last post we already saw that the hand, first reduced to a point, has its own geometry, and that this adds a dimension to the forces and defines a centre of pressure. 
+[Here](https://www.slowconvergence.com/handstand-control-law/) we discovered how the the hand, first reduced to a point, has its own geometry, and that this adds a dimension to the forces and defines a centre of pressure. 
 
-Now we go one step further and take the body apart, joint by joint. 
-
-Seen as a chain of segments, the body is connected at the wrists, elbows, shoulders, hips, knees and ankles.
-
-In a handstand, these joints take part in a beautiful alternation of flexion and extension. 
+Now we go one step further and take the body apart, joint by joint. Seen as a chain of segments, the body is connected at the wrists, elbows, shoulders, hips, knees and ankles. In a handstand, these joints take part in a beautiful alternation of flexion and extension. 
 
 ## The hand
 
@@ -192,9 +181,17 @@ In my experience a tuck also changes what the rest of the body has to do. The ab
 
 # Eyesight
 
-There is one more thing that changes with the configuration: the gaze. The literature is clear on two points: neck flexion impairs handstand performance, and closing the eyes decreases stability.
+We can also include gaze among all these components, since changing where we look can influence what happens during a handstand. Gaze is closely linked to neck position, and the literature is clear on two points: neck flexion impairs handstand performance, and closing the eyes decreases stability.
 
-# What is next
+For example, if you try to look straight ahead while in a handstand, flexing your neck in the process, your entire body alignment will be affected, making the position harder to maintain. Even without considering other factors, such as balance control and the vestibular system, simply changing the configuration of your joints has consequences. The change might be small, but in a handstand, small changes matter. This is one of the reasons why performing a head-in handstand is so difficult.
+
+Where to direct your gaze is one of the hot topics in non-specialist handbalancing communities, almost as if it were some kind of trade secret. However, gaze can indeed be a useful tool, especially during transitions.
+
+Think about moving from a straight handstand with your legs together into a tuck or straddle position. As your shoulders open, your head may tend to move further between your arms, shifting your gaze backward. To some extent, this is exactly what we want, since a certain degree of shoulder opening is natural in positions such as the tuck and straddle.
+
+However, even here, it is important to counteract the effects of gravity. Depending on the rotational tendency that develops as your body changes configuration, consciously controlling where you direct your gaze may help you counteract these changes, rather than simply following them passively.
+
+In my own experience, paying attention to where I directed my gaze as my weight distribution shifted helped me maintain clean technique. However, I was overlooking other factors at the time, so I cannot confidently say which of these elements was actually responsible for the improvement.
 
 Taking the handstand apart shows that the pendulum was hiding not just a stick, but a chain of joints, each one with its own job and its own cost, all of them contributing to where the centre of mass sits. The next step is to build a model that keeps that chain.
 
