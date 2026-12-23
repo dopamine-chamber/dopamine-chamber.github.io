@@ -13,7 +13,7 @@ date: 2026-12-17
 last_modified_at: 2026-12-17
 series_part: B
 series_order: 1
-published: false
+published: true
 ---
 
 # When the inverted pendulum is not enough
